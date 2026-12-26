@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xrpl-logistics"
+version = "0.1.0"
+description = "Co-signed handoff records for trucking on the XRP Ledger. Research code, test networks only."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ace Capital Group" }]
+requires-python = ">=3.9"
+dependencies = ["xrpl-py>=4.5.0,<5"]
+
+[tool.setuptools]
+packages = ["xrpl_logistics"]
