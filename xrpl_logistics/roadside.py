@@ -147,8 +147,36 @@ def encode_payload(network: str, tx_hash: str, kind: str, ref: str,
     return text
 
 
+MAX_DEPTH = 32      # far more than a payload needs
+
+
+def _too_deep(raw: bytes) -> bool:
+    """True if raw opens more than MAX_DEPTH lists and objects inside one another."""
+    depth, in_string, escaped = 0, False, False
+    for byte in raw:
+        if in_string:
+            if escaped:
+                escaped = False
+            elif byte == 0x5C:          # backslash
+                escaped = True
+            elif byte == 0x22:          # quote
+                in_string = False
+        elif byte == 0x22:
+            in_string = True
+        elif byte in (0x5B, 0x7B):      # [ {
+            depth += 1
+            if depth > MAX_DEPTH:
+                return True
+        elif byte in (0x5D, 0x7D):      # ] }
+            depth -= 1
+    return False
+
+
 def _read_json(raw: bytes) -> Any:
     """json.loads(), with one plain reason in place of the parser's own."""
+    # Counted here, since how deep the parser itself will go differs by Python version.
+    if _too_deep(raw):
+        raise ValueError("it is nested too deeply")
     try:
         return json.loads(raw.decode("utf-8"))
     except ValueError:

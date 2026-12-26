@@ -105,7 +105,9 @@ class _OwnServer(JsonRpcClient):
     async def _request_impl(self, request: Request, **options: Any) -> Any:
         # Every request goes through here, xrpl-py's own helpers included.
         if request.method not in READ_METHODS:
-            raise SystemExit(f"Refusing to run: {request.method} is not a read. A client from "
+            # .value, since newer Pythons print the enum's name in an f-string.
+            method = getattr(request.method, "value", request.method)
+            raise SystemExit(f"Refusing to run: {method} is not a read. A client from "
                              "connect_own() is for checks only.")
         return await super()._request_impl(request, **options)
 
