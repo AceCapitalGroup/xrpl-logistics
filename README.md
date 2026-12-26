@@ -24,6 +24,9 @@ status, use FMCSA's own systems.
 >   [docs/PRIVACY.md](docs/PRIVACY.md) and
 >   [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md).
 
+The article that explains this model and where it could fail:
+[Verifiable Freight: A Distributed-Ledger Model for Logistics](https://medium.com/@AceX47/verifiable-freight-a-distributed-ledger-model-for-logistics-c387c25b92dc).
+
 Ace Capital Group is exploring what a public
 ledger can do for trucking and logistics: bills of lading, factoring, payment
 on delivery, signed records at pickup and delivery, and checking who a
