@@ -1,0 +1,436 @@
+{
+  "name": "02_tender",
+  "network": "testnet",
+  "note": "Every name, number and document in this run is fake.",
+  "wallets": {
+    "broker": "rJG9uNc7TyXrzRwCtnErF4aaHagv6Ms6b2",
+    "hired_carrier": "rGNzLdzb3KCpW76byooXb9P9eUm1YGkx6C",
+    "outsider": "r4fmnoQBewJzgYmGw9xinwiYTrXbxhDDzX",
+    "helper": "rKoFy9p3ZnTnykVUSau46xQ79HCkomPXL6"
+  },
+  "packet_root": "57a5235e34afea6c24a5d6b22df6e4ef29851b2eeabc6b62fad5edbc827cbb95",
+  "ref": "load-5b9ed1c2b659",
+  "tender_nft": "00010000BD57CEBE9E0A5FF92CC76D347EAA7AD8BF8C0AFB72AB9F2C000C3491",
+  "result_codes": {
+    "an outsider accepts the offer made to the carrier": "tecNO_PERMISSION",
+    "the carrier gives it to an outsider": "tefNFTOKEN_IS_NOT_TRANSFERABLE",
+    "the carrier sells it to an outsider for 1 XRP": "tefNFTOKEN_IS_NOT_TRANSFERABLE",
+    "the carrier offers it to anyone": "tefNFTOKEN_IS_NOT_TRANSFERABLE",
+    "the carrier offers it back to the broker": "tefNFTOKEN_IS_NOT_TRANSFERABLE",
+    "an outsider makes a buy offer": "tefNFTOKEN_IS_NOT_TRANSFERABLE",
+    "the carrier accepts the buy offer that was refused": "tecOBJECT_NOT_FOUND",
+    "brokered mode: the carrier's sell offer": "tefNFTOKEN_IS_NOT_TRANSFERABLE",
+    "brokered mode: the outsider's buy offer": "tefNFTOKEN_IS_NOT_TRANSFERABLE",
+    "brokered mode: the helper matches the two": "tecOBJECT_NOT_FOUND",
+    "an outsider burns it": "tecNO_PERMISSION"
+  },
+  "objects_owned": {
+    "tender offered": {
+      "broker": 2,
+      "carrier": 0
+    },
+    "tender accepted": {
+      "broker": 0,
+      "carrier": 1
+    },
+    "tender given back": {
+      "broker": 1,
+      "carrier": 0
+    },
+    "tender burned": {
+      "broker": 0,
+      "carrier": 0
+    }
+  },
+  "steps": [
+    {
+      "step": "tender 1: broker mints and offers",
+      "hash": "C591012845597442908A47562564C6D3EE262A3762BACD4C78F28C5067EC5301",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799894,
+      "link": "https://testnet.xrpl.org/transactions/C591012845597442908A47562564C6D3EE262A3762BACD4C78F28C5067EC5301"
+    },
+    {
+      "step": "an outsider accepts the offer made to the carrier",
+      "hash": "04A3B8C734DE082C3C64BB79C5D7BA1C156B2FAB6916C4F5D761CBB8A8CEFA49",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 799896,
+      "link": "https://testnet.xrpl.org/transactions/04A3B8C734DE082C3C64BB79C5D7BA1C156B2FAB6916C4F5D761CBB8A8CEFA49"
+    },
+    {
+      "step": "tender 1: carrier accepts",
+      "hash": "F8220A4554DC8844D25677EA78601AFFC6D4B62829983FEA70B50C98257690BD",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799898,
+      "link": "https://testnet.xrpl.org/transactions/F8220A4554DC8844D25677EA78601AFFC6D4B62829983FEA70B50C98257690BD"
+    },
+    {
+      "step": "rate confirmation co-signed",
+      "hash": "A4EE9B92C238AEC843C08EEFAC2F677E7DC5A2B95FA4452087FB77E7793A4F1E",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 799900,
+      "link": "https://testnet.xrpl.org/transactions/A4EE9B92C238AEC843C08EEFAC2F677E7DC5A2B95FA4452087FB77E7793A4F1E"
+    },
+    {
+      "step": "carrier publishes its driver list",
+      "hash": "F6BD832F05CC5520D035D06F82739EC186E11E10B1370A64BDC5DD6EEA694037",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799907,
+      "link": "https://testnet.xrpl.org/transactions/F6BD832F05CC5520D035D06F82739EC186E11E10B1370A64BDC5DD6EEA694037"
+    },
+    {
+      "step": "outsider mints a look-alike",
+      "hash": "2BFEFC44D8230078DA245E6B07DA456833640A8C6D2D4D8F1D66390EACBC3DF3",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799919,
+      "link": "https://testnet.xrpl.org/transactions/2BFEFC44D8230078DA245E6B07DA456833640A8C6D2D4D8F1D66390EACBC3DF3"
+    },
+    {
+      "step": "the carrier accepts the buy offer that was refused",
+      "hash": "13209B2B1CF4521D1B3D6CF590434C7ED1A31AAD46AAF8A057CDECB59A4FF568",
+      "result": "tecOBJECT_NOT_FOUND",
+      "fee_drops": 10,
+      "ledger_index": 799928,
+      "link": "https://testnet.xrpl.org/transactions/13209B2B1CF4521D1B3D6CF590434C7ED1A31AAD46AAF8A057CDECB59A4FF568"
+    },
+    {
+      "step": "brokered mode: the helper matches the two",
+      "hash": "363FDEE7C4A466F597251261E0F241986F0D04497447C0F3838F1FF1D7B3B114",
+      "result": "tecOBJECT_NOT_FOUND",
+      "fee_drops": 10,
+      "ledger_index": 799931,
+      "link": "https://testnet.xrpl.org/transactions/363FDEE7C4A466F597251261E0F241986F0D04497447C0F3838F1FF1D7B3B114"
+    },
+    {
+      "step": "an outsider burns it",
+      "hash": "4FEAAA9194326A2B1BC3A6C79CE152745298EBE554339E68D07D51E4F33B34AF",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 799933,
+      "link": "https://testnet.xrpl.org/transactions/4FEAAA9194326A2B1BC3A6C79CE152745298EBE554339E68D07D51E4F33B34AF"
+    },
+    {
+      "step": "broker offers 1 drop to take it back",
+      "hash": "FE0A29F5740902AEAD9F1BD7CAD82686387706EE2F3455D32A786272030FD525",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799935,
+      "link": "https://testnet.xrpl.org/transactions/FE0A29F5740902AEAD9F1BD7CAD82686387706EE2F3455D32A786272030FD525"
+    },
+    {
+      "step": "carrier accepts, tender goes back",
+      "hash": "29128CFEB9B45BA62E68F43EBC35A2FCEC1F084B4E4A1C43F0F3C8FEC7CDA972",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799937,
+      "link": "https://testnet.xrpl.org/transactions/29128CFEB9B45BA62E68F43EBC35A2FCEC1F084B4E4A1C43F0F3C8FEC7CDA972"
+    },
+    {
+      "step": "broker burns the returned tender",
+      "hash": "161228F09E5D91FAC7B7CF2BAC46B41089285A127A7371488F9EFB54657429C3",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799944,
+      "link": "https://testnet.xrpl.org/transactions/161228F09E5D91FAC7B7CF2BAC46B41089285A127A7371488F9EFB54657429C3"
+    },
+    {
+      "step": "tender 2: broker mints and offers",
+      "hash": "D7CB4538F5D759190A732206EDBF252AC258928F2D7BA58ADEE76A43E4C07BCF",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799946,
+      "link": "https://testnet.xrpl.org/transactions/D7CB4538F5D759190A732206EDBF252AC258928F2D7BA58ADEE76A43E4C07BCF"
+    },
+    {
+      "step": "tender 2: carrier accepts",
+      "hash": "BD4B3B134D74A38878DD6D0CDE6C258B00B879FE076B76E8D1680C0B8DD61516",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799948,
+      "link": "https://testnet.xrpl.org/transactions/BD4B3B134D74A38878DD6D0CDE6C258B00B879FE076B76E8D1680C0B8DD61516"
+    },
+    {
+      "step": "broker cancels tender 2",
+      "hash": "3F85FA31093E58028B4CC3F8CCA375906F7E2CCC2D33B1A3C2BAA771572BAB2F",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799955,
+      "link": "https://testnet.xrpl.org/transactions/3F85FA31093E58028B4CC3F8CCA375906F7E2CCC2D33B1A3C2BAA771572BAB2F"
+    },
+    {
+      "step": "tender 3: broker mints and offers",
+      "hash": "A553F122EBF6CDB8EDEEF1B15B3D73794E7258C93CC2D084E4D61B3F5D3708DC",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799962,
+      "link": "https://testnet.xrpl.org/transactions/A553F122EBF6CDB8EDEEF1B15B3D73794E7258C93CC2D084E4D61B3F5D3708DC"
+    },
+    {
+      "step": "tender 3: carrier accepts",
+      "hash": "578CE68D46AA12E9B215F5C026C1A2EFF30E239A27E409E4073CC86C07BC4E76",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799964,
+      "link": "https://testnet.xrpl.org/transactions/578CE68D46AA12E9B215F5C026C1A2EFF30E239A27E409E4073CC86C07BC4E76"
+    },
+    {
+      "step": "carrier burns tender 3",
+      "hash": "BA45C15302E60B450ECAE3778841EFF92040C609D257BF300960BE9AF8A78DEF",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799966,
+      "link": "https://testnet.xrpl.org/transactions/BA45C15302E60B450ECAE3778841EFF92040C609D257BF300960BE9AF8A78DEF"
+    },
+    {
+      "step": "broker names the helper its minter",
+      "hash": "D8FB58C7C4EDA2E7B769F19B7EA0B346DAC9B2E9BE25FBE5E52B271FE94825BE",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799968,
+      "link": "https://testnet.xrpl.org/transactions/D8FB58C7C4EDA2E7B769F19B7EA0B346DAC9B2E9BE25FBE5E52B271FE94825BE"
+    },
+    {
+      "step": "tender 4: broker mints and offers",
+      "hash": "4BE5D7677AADCDFD88F8973A556CE3781FC70751BCB99EC9C9C56F0B9B0F88E0",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799970,
+      "link": "https://testnet.xrpl.org/transactions/4BE5D7677AADCDFD88F8973A556CE3781FC70751BCB99EC9C9C56F0B9B0F88E0"
+    },
+    {
+      "step": "tender 4: carrier accepts",
+      "hash": "7A6EC53F7602C30CDAD59E6119C66D6995B613F6F7D4477AEA7F90354D93E757",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799972,
+      "link": "https://testnet.xrpl.org/transactions/7A6EC53F7602C30CDAD59E6119C66D6995B613F6F7D4477AEA7F90354D93E757"
+    },
+    {
+      "step": "minter makes a buy offer",
+      "hash": "17939871A25ACCB1B11221BEB56EFDD9B37FF91E384C6D878C2B3D779672F345",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799974,
+      "link": "https://testnet.xrpl.org/transactions/17939871A25ACCB1B11221BEB56EFDD9B37FF91E384C6D878C2B3D779672F345"
+    },
+    {
+      "step": "carrier accepts, minter takes it",
+      "hash": "EBE9EE0A39692C7ECF340B08F77A19050127151A13CE8E52A28A4A5F3794F7B4",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799976,
+      "link": "https://testnet.xrpl.org/transactions/EBE9EE0A39692C7ECF340B08F77A19050127151A13CE8E52A28A4A5F3794F7B4"
+    },
+    {
+      "step": "minter offers it to the outsider",
+      "hash": "68AAA40B0E2FB4A0F9B487FCB2945DF29EDF72F0BE2C701A91BBF350394397D6",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799984,
+      "link": "https://testnet.xrpl.org/transactions/68AAA40B0E2FB4A0F9B487FCB2945DF29EDF72F0BE2C701A91BBF350394397D6"
+    },
+    {
+      "step": "outsider accepts, tender moves again",
+      "hash": "A0E68A118CD42EF28A5D224DA5BA8F05F6DA95F5FEA6531788AC9F51B3D2941B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799986,
+      "link": "https://testnet.xrpl.org/transactions/A0E68A118CD42EF28A5D224DA5BA8F05F6DA95F5FEA6531788AC9F51B3D2941B"
+    },
+    {
+      "step": "broker cancels tender 4",
+      "hash": "61F0F31393E5B13C6502572D21E5BF42085B28CFCD262413975DA6AAB462EB30",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799993,
+      "link": "https://testnet.xrpl.org/transactions/61F0F31393E5B13C6502572D21E5BF42085B28CFCD262413975DA6AAB462EB30"
+    },
+    {
+      "step": "minter mints it again as the broker's",
+      "hash": "15F745B42936050AF4FEE0B271D1A1A1555C565584CC56DACBA6AA506571FC23",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799995,
+      "link": "https://testnet.xrpl.org/transactions/15F745B42936050AF4FEE0B271D1A1A1555C565584CC56DACBA6AA506571FC23"
+    },
+    {
+      "step": "carrier accepts the minter's tender",
+      "hash": "49D5BCA235CD7F5CF2D90C7D49E87E9F79CEE693500A616178F2CB7A9150EF67",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799997,
+      "link": "https://testnet.xrpl.org/transactions/49D5BCA235CD7F5CF2D90C7D49E87E9F79CEE693500A616178F2CB7A9150EF67"
+    },
+    {
+      "step": "broker burns the minter's tender",
+      "hash": "6419B7158C49FD63E876933671E06248D22B08DF9B51416049616E0D412644F2",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800004,
+      "link": "https://testnet.xrpl.org/transactions/6419B7158C49FD63E876933671E06248D22B08DF9B51416049616E0D412644F2"
+    }
+  ],
+  "checks": [
+    {
+      "check": "an outsider accepts the offer made to the carrier",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    },
+    {
+      "check": "the hired carrier at the dock",
+      "outcome": "verified",
+      "reason": "rGNzLdzb3KCpW76byooXb9P9eUm1YGkx6C holds the tender as of 2026-12-26T04:28:31Z, co-signed with the broker at 2026-12-26T04:28:13Z"
+    },
+    {
+      "check": "the hired carrier's driver, in the truck on the rate confirmation",
+      "outcome": "verified",
+      "reason": "rGNzLdzb3KCpW76byooXb9P9eUm1YGkx6C holds the tender as of 2026-12-26T04:28:52Z, co-signed with the broker at 2026-12-26T04:28:13Z. The driver's key is on the carrier's roster, and the truck matches the rate confirmation on trailer_number, usdot"
+    },
+    {
+      "check": "the carrier answers, and the trailer at the door is another one",
+      "outcome": "refused",
+      "reason": "the trailer_number on the truck is 'TRL-OTHER-0001', and the rate confirmation says 'TRL-TEST-0002'"
+    },
+    {
+      "check": "the carrier answers, and the driver is not on its list",
+      "outcome": "refused",
+      "reason": "the driver: the proof is not for r4fmnoQBewJzgYmGw9xinwiYTrXbxhDDzX"
+    },
+    {
+      "check": "an outsider, under its own account",
+      "outcome": "refused",
+      "reason": "this account does not hold the tender"
+    },
+    {
+      "check": "an outsider claiming to be the carrier",
+      "outcome": "refused",
+      "reason": "the dock's code was not answered: the key is neither the signer's master key nor its regular key"
+    },
+    {
+      "check": "an outsider replaying the carrier's old answer",
+      "outcome": "refused",
+      "reason": "the dock's code was not answered: the ref is 'dock-64014a346dc8978152c110fc1b30be50', not 'dock-7128c4f16174cedca897e20ad0b71add'"
+    },
+    {
+      "check": "the hired carrier, for another load",
+      "outcome": "refused",
+      "reason": "the rate confirmation was refused: the ref is 'load-5b9ed1c2b659', not 'load-5b9ed1c2b659-other'"
+    },
+    {
+      "check": "the hired carrier, for another broker",
+      "outcome": "refused",
+      "reason": "the tender was issued by rJG9uNc7TyXrzRwCtnErF4aaHagv6Ms6b2, not by rKoFy9p3ZnTnykVUSau46xQ79HCkomPXL6"
+    },
+    {
+      "check": "an outsider holding a look-alike tender",
+      "outcome": "refused",
+      "reason": "the tender was issued by r4fmnoQBewJzgYmGw9xinwiYTrXbxhDDzX, not by rJG9uNc7TyXrzRwCtnErF4aaHagv6Ms6b2"
+    },
+    {
+      "check": "the carrier gives it to an outsider",
+      "outcome": "refused",
+      "reason": "tefNFTOKEN_IS_NOT_TRANSFERABLE (in no ledger, no fee)"
+    },
+    {
+      "check": "the carrier sells it to an outsider for 1 XRP",
+      "outcome": "refused",
+      "reason": "tefNFTOKEN_IS_NOT_TRANSFERABLE (in no ledger, no fee)"
+    },
+    {
+      "check": "the carrier offers it to anyone",
+      "outcome": "refused",
+      "reason": "tefNFTOKEN_IS_NOT_TRANSFERABLE (in no ledger, no fee)"
+    },
+    {
+      "check": "the carrier offers it back to the broker",
+      "outcome": "refused",
+      "reason": "tefNFTOKEN_IS_NOT_TRANSFERABLE (in no ledger, no fee)"
+    },
+    {
+      "check": "an outsider makes a buy offer",
+      "outcome": "refused",
+      "reason": "tefNFTOKEN_IS_NOT_TRANSFERABLE (in no ledger, no fee)"
+    },
+    {
+      "check": "the carrier accepts the buy offer that was refused",
+      "outcome": "refused",
+      "reason": "tecOBJECT_NOT_FOUND (in a ledger, fee charged)"
+    },
+    {
+      "check": "brokered mode: the carrier's sell offer",
+      "outcome": "refused",
+      "reason": "tefNFTOKEN_IS_NOT_TRANSFERABLE (in no ledger, no fee)"
+    },
+    {
+      "check": "brokered mode: the outsider's buy offer",
+      "outcome": "refused",
+      "reason": "tefNFTOKEN_IS_NOT_TRANSFERABLE (in no ledger, no fee)"
+    },
+    {
+      "check": "brokered mode: the helper matches the two",
+      "outcome": "refused",
+      "reason": "tecOBJECT_NOT_FOUND (in a ledger, fee charged)"
+    },
+    {
+      "check": "an outsider burns it",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    },
+    {
+      "check": "the hired carrier still holds it after all that",
+      "outcome": "verified",
+      "reason": "rGNzLdzb3KCpW76byooXb9P9eUm1YGkx6C holds the tender as of 2026-12-26T04:30:01Z, co-signed with the broker at 2026-12-26T04:28:13Z"
+    },
+    {
+      "check": "the carrier, after giving the tender back",
+      "outcome": "refused",
+      "reason": "this account does not hold the tender"
+    },
+    {
+      "check": "the carrier, with a new tender for the same terms",
+      "outcome": "verified",
+      "reason": "rGNzLdzb3KCpW76byooXb9P9eUm1YGkx6C holds the tender as of 2026-12-26T04:31:00Z, co-signed with the broker at 2026-12-26T04:28:13Z"
+    },
+    {
+      "check": "the carrier, after the broker cancelled",
+      "outcome": "refused",
+      "reason": "this account does not hold the tender"
+    },
+    {
+      "check": "tender 4 left the carrier for a third account",
+      "outcome": "verified",
+      "reason": "the minter holds it: the ledger allowed this one"
+    },
+    {
+      "check": "the minter, holding a real tender",
+      "outcome": "refused",
+      "reason": "the rate confirmation was refused: not signed by rKoFy9p3ZnTnykVUSau46xQ79HCkomPXL6"
+    },
+    {
+      "check": "the carrier, who let it go",
+      "outcome": "refused",
+      "reason": "this account does not hold the tender"
+    },
+    {
+      "check": "the outsider, who got a real tender from the minter",
+      "outcome": "refused",
+      "reason": "the rate confirmation was refused: not signed by r4fmnoQBewJzgYmGw9xinwiYTrXbxhDDzX"
+    },
+    {
+      "check": "a gap: the carrier, cancelled, with a tender from the minter",
+      "outcome": "verified",
+      "reason": "rGNzLdzb3KCpW76byooXb9P9eUm1YGkx6C holds the tender as of 2026-12-26T04:33:23Z, co-signed with the broker at 2026-12-26T04:28:13Z"
+    },
+    {
+      "check": "the attempts turned away at the door never landed",
+      "outcome": "verified",
+      "reason": "none of the 7 is on the ledger, and their last ledger has passed"
+    }
+  ]
+}

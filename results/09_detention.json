@@ -1,0 +1,804 @@
+{
+  "name": "09_detention",
+  "network": "testnet",
+  "note": "The token is a test token, worth nothing. Every name and number is fake. Time is compressed: 20 seconds free, then 1,800 an hour.",
+  "wallets": {
+    "issuer": "rMwvZHSYbQDyVTPixrtf3uvBQJ3usdxUAb",
+    "shipper": "rwGcmAuXV9eg3oCwJPiY8fgbRq62QWCVye",
+    "facility": "rfvVSb1tLWqbufd7FxDL3HGHhkr4rpyWHZ",
+    "carrier": "rsWfDSC1bwmdZeqphny7CMHx2QxgRKZmtK",
+    "driver": "rJQw8eqsnj3aLMQLgUrKNQY2hz9NgGgqsa",
+    "other_dock": "rJegYCdBJ8Fp2NzL2t1HW8jo7c7rXNveYv",
+    "arbiter": "rapUoY783AdvGQ8y2fSaMVG4pBzrdqLX4E",
+    "fund_seven": "rDcChusxTUixPiVwRJwBPmMygwVb9xA2wm",
+    "fund_eight": "r4jsc4V7qDkdzasqhPodrGjKnApSvyUZuQ"
+  },
+  "appointments": {
+    "one": "appt-3a7418f18f6e",
+    "four": "appt-218da7bf206c",
+    "five": "appt-940b567d3765",
+    "six": "appt-056f560d4359",
+    "seven": "appt-f97025c5f681",
+    "eight": "appt-f91057f6ce41"
+  },
+  "wait_one": {
+    "waited_seconds": 41,
+    "on_time": true,
+    "billable_seconds": 21,
+    "billable_minutes": "0.35",
+    "before_cap": "10.50",
+    "amount": "10.50",
+    "capped": false,
+    "arrived": "2026-12-26T04:51:21Z",
+    "departed": "2026-12-26T04:52:02Z",
+    "arrive": "106DC0846616D28C0A7FF1FD9CA940B6A977198B6DB5E09D876EE1F75E70BCBA",
+    "depart": "ADEC47C6905FDDB481CA8418BCE47E999C51A8E52D04EF98817BB23667C617C3",
+    "signed_by_the_driver_alone": []
+  },
+  "wait_seven": {
+    "waited_seconds": 42,
+    "on_time": true,
+    "billable_seconds": 22,
+    "billable_minutes": "0.37",
+    "before_cap": "11.00",
+    "amount": "11.00",
+    "capped": false,
+    "arrived": "2026-12-26T04:59:41Z",
+    "departed": "2026-12-26T05:00:23Z",
+    "arrive": "062077F70781F2F49069D0485C58DAD38C912439886A7E445D7815AADD429D68",
+    "depart": "E2A8140F1C054CADA9BC47E3B4DF56A182A87845E916FD30BE15FBF1FBA7C605",
+    "signed_by_the_driver_alone": []
+  },
+  "balances": {
+    "shipper": "4989.5",
+    "carrier": "5010.5"
+  },
+  "measured": {
+    "one_stop_clock_only": {
+      "transactions": 2,
+      "fees_drops": 100
+    },
+    "one_stop_clock_and_check": {
+      "transactions": 4,
+      "fees_drops": 120
+    },
+    "one_stop_clock_check_and_deposits": {
+      "transactions": 7,
+      "fees_drops": 930
+    },
+    "one_no_show_with_deposits": {
+      "transactions": 3,
+      "fees_drops": 80
+    },
+    "fund_set_up_and_paid_in": {
+      "transactions": 4,
+      "fees_drops": 40
+    },
+    "one_stop_clock_and_fund": {
+      "transactions": 8,
+      "fees_drops": 200
+    },
+    "objects_the_fund_account_keeps": 2,
+    "objects_reserved_while_open": {
+      "shipper": 2,
+      "carrier": 1
+    },
+    "owner_reserve_xrp": 0.2
+  },
+  "steps": [
+    {
+      "step": "issuer sets Default Ripple",
+      "hash": "E0D2D33CD735D5B2BD94221190E4E75F4472E36A302D1E26C855758A587995D9",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800328,
+      "link": "https://testnet.xrpl.org/transactions/E0D2D33CD735D5B2BD94221190E4E75F4472E36A302D1E26C855758A587995D9"
+    },
+    {
+      "step": "issuer allows locking",
+      "hash": "B64E89D62CA6BA55558C8A831067F959EB3A5631BEEB5E203081519877A6A2B0",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800330,
+      "link": "https://testnet.xrpl.org/transactions/B64E89D62CA6BA55558C8A831067F959EB3A5631BEEB5E203081519877A6A2B0"
+    },
+    {
+      "step": "shipper opens a trust line",
+      "hash": "2EE6A93537DE655B9ED1BB39D526DA02AAA3ACA70CA600AD47B37568CE065A9C",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800332,
+      "link": "https://testnet.xrpl.org/transactions/2EE6A93537DE655B9ED1BB39D526DA02AAA3ACA70CA600AD47B37568CE065A9C"
+    },
+    {
+      "step": "issuer pays the shipper 5000",
+      "hash": "2FBC218FCDE214A8613F163B817CCF1DCE0920C88CB1AB732AA4C5655897E4C2",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800334,
+      "link": "https://testnet.xrpl.org/transactions/2FBC218FCDE214A8613F163B817CCF1DCE0920C88CB1AB732AA4C5655897E4C2"
+    },
+    {
+      "step": "carrier opens a trust line",
+      "hash": "10EF98F175F4B266B192D4208811F22F382E6A8B305BF3AB8B49C2F55E2BAEA1",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800336,
+      "link": "https://testnet.xrpl.org/transactions/10EF98F175F4B266B192D4208811F22F382E6A8B305BF3AB8B49C2F55E2BAEA1"
+    },
+    {
+      "step": "issuer pays the carrier 5000",
+      "hash": "EC7D8C2C4EAD1B51555E0BD4C05EF0D02D0ED9D01109019001DCA23E9F0D9A6F",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800338,
+      "link": "https://testnet.xrpl.org/transactions/EC7D8C2C4EAD1B51555E0BD4C05EF0D02D0ED9D01109019001DCA23E9F0D9A6F"
+    },
+    {
+      "step": "one: both deposits",
+      "hash": "C7F33D0F25DF7E42B4170A83965603B7774DCE69CC53DE191DE4C17B5DAAD8C4",
+      "result": "tesSUCCESS",
+      "fee_drops": 60,
+      "ledger_index": 800341,
+      "link": "https://testnet.xrpl.org/transactions/C7F33D0F25DF7E42B4170A83965603B7774DCE69CC53DE191DE4C17B5DAAD8C4"
+    },
+    {
+      "step": "one: shipper writes a Check",
+      "hash": "E2DB07A72F615114EE216CE661AA6F45DFDF5A8B2068B9048165C103685DA60C",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800343,
+      "link": "https://testnet.xrpl.org/transactions/E2DB07A72F615114EE216CE661AA6F45DFDF5A8B2068B9048165C103685DA60C"
+    },
+    {
+      "step": "one: arrive co-signed",
+      "hash": "106DC0846616D28C0A7FF1FD9CA940B6A977198B6DB5E09D876EE1F75E70BCBA",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800346,
+      "link": "https://testnet.xrpl.org/transactions/106DC0846616D28C0A7FF1FD9CA940B6A977198B6DB5E09D876EE1F75E70BCBA"
+    },
+    {
+      "step": "one: arrive lock opened with its code",
+      "hash": "7D465F1B844C0CE1C09F28A2A7762D901FD53696B89D0C8008497976F957691E",
+      "result": "tesSUCCESS",
+      "fee_drops": 375,
+      "ledger_index": 800348,
+      "link": "https://testnet.xrpl.org/transactions/7D465F1B844C0CE1C09F28A2A7762D901FD53696B89D0C8008497976F957691E"
+    },
+    {
+      "step": "one: depart co-signed",
+      "hash": "ADEC47C6905FDDB481CA8418BCE47E999C51A8E52D04EF98817BB23667C617C3",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800360,
+      "link": "https://testnet.xrpl.org/transactions/ADEC47C6905FDDB481CA8418BCE47E999C51A8E52D04EF98817BB23667C617C3"
+    },
+    {
+      "step": "one: depart lock opened with its code",
+      "hash": "A7552449E61DC26048496C103FEEEB0AEB035A46D503C52DE8A3FD728449780C",
+      "result": "tesSUCCESS",
+      "fee_drops": 375,
+      "ledger_index": 800362,
+      "link": "https://testnet.xrpl.org/transactions/A7552449E61DC26048496C103FEEEB0AEB035A46D503C52DE8A3FD728449780C"
+    },
+    {
+      "step": "one: the carrier tries to cash a cent more than the cap",
+      "hash": "2B56CA3DCEA5AAA82493B7A1687E6CA48B06B4785EBE9B6C7360A21A7ADC74F6",
+      "result": "tecPATH_PARTIAL",
+      "fee_drops": 10,
+      "ledger_index": 800365,
+      "link": "https://testnet.xrpl.org/transactions/2B56CA3DCEA5AAA82493B7A1687E6CA48B06B4785EBE9B6C7360A21A7ADC74F6"
+    },
+    {
+      "step": "one: carrier cashes what is due",
+      "hash": "F92E1587DD8AD657985717FF9C0E1E5BA46D081A1092453314C50741E4A176BE",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800367,
+      "link": "https://testnet.xrpl.org/transactions/F92E1587DD8AD657985717FF9C0E1E5BA46D081A1092453314C50741E4A176BE"
+    },
+    {
+      "step": "four: both deposits",
+      "hash": "E212FE4689407CBE9AA4CDC5831CAF2F0884C4A7D65D198C9DAB4344083EF9ED",
+      "result": "tesSUCCESS",
+      "fee_drops": 60,
+      "ledger_index": 800372,
+      "link": "https://testnet.xrpl.org/transactions/E212FE4689407CBE9AA4CDC5831CAF2F0884C4A7D65D198C9DAB4344083EF9ED"
+    },
+    {
+      "step": "five: both deposits",
+      "hash": "E21B2DDE4284729C15A6AE33174DF739ADCEDDD79ED536EE28D2F9B319F09D82",
+      "result": "tesSUCCESS",
+      "fee_drops": 60,
+      "ledger_index": 800375,
+      "link": "https://testnet.xrpl.org/transactions/E21B2DDE4284729C15A6AE33174DF739ADCEDDD79ED536EE28D2F9B319F09D82"
+    },
+    {
+      "step": "six: both deposits",
+      "hash": "FD7660E0D08A314E864AE29D6D14FFDEA1ADC52BB8ED384E26C015083CE826DD",
+      "result": "tesSUCCESS",
+      "fee_drops": 60,
+      "ledger_index": 800378,
+      "link": "https://testnet.xrpl.org/transactions/FD7660E0D08A314E864AE29D6D14FFDEA1ADC52BB8ED384E26C015083CE826DD"
+    },
+    {
+      "step": "five: arrive co-signed",
+      "hash": "CD06A4FA0A6AE2EB3786A86489CF9CBED3201A8F311F1BF244059180974C71CC",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800381,
+      "link": "https://testnet.xrpl.org/transactions/CD06A4FA0A6AE2EB3786A86489CF9CBED3201A8F311F1BF244059180974C71CC"
+    },
+    {
+      "step": "five: arrive lock opened with its code",
+      "hash": "3A882405347F3C215DC766724DFC70D77B66BECE1CCE3A82DD1FC3A6F67B90CE",
+      "result": "tesSUCCESS",
+      "fee_drops": 375,
+      "ledger_index": 800383,
+      "link": "https://testnet.xrpl.org/transactions/3A882405347F3C215DC766724DFC70D77B66BECE1CCE3A82DD1FC3A6F67B90CE"
+    },
+    {
+      "step": "six: driver stamps the arrival alone",
+      "hash": "EE22474EF8DC5841E9FF83BA79D49441D91A733A945D006F98CA4E8E03A2A5DA",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800385,
+      "link": "https://testnet.xrpl.org/transactions/EE22474EF8DC5841E9FF83BA79D49441D91A733A945D006F98CA4E8E03A2A5DA"
+    },
+    {
+      "step": "four: shipper writes a Check",
+      "hash": "0EF6AAC256861C89B733761A58E327BDD125C6518E04E1B0E14D7892C96826E2",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800387,
+      "link": "https://testnet.xrpl.org/transactions/0EF6AAC256861C89B733761A58E327BDD125C6518E04E1B0E14D7892C96826E2"
+    },
+    {
+      "step": "four: shipper claims the no-show early",
+      "hash": "1EB602EFF8CF9977C152405F7A5110595CD6C85F3E78B57C5BEBBCC2EDCBF16A",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 800389,
+      "link": "https://testnet.xrpl.org/transactions/1EB602EFF8CF9977C152405F7A5110595CD6C85F3E78B57C5BEBBCC2EDCBF16A"
+    },
+    {
+      "step": "five: carrier claims the delay early",
+      "hash": "230BCC82801F498973BB2655428C26670B3F6FF7AAFC9C3A3B8FCE35004723F1",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 800391,
+      "link": "https://testnet.xrpl.org/transactions/230BCC82801F498973BB2655428C26670B3F6FF7AAFC9C3A3B8FCE35004723F1"
+    },
+    {
+      "step": "two: shipper writes a Check",
+      "hash": "ED367EBE035D1A52A11220328D93612838B7F3D7394B0B0427372ACCF8E83984",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800393,
+      "link": "https://testnet.xrpl.org/transactions/ED367EBE035D1A52A11220328D93612838B7F3D7394B0B0427372ACCF8E83984"
+    },
+    {
+      "step": "two: arrive co-signed",
+      "hash": "431302F3DB454C4172B8321D6E4CC83EA4B6729BD30DE2B9CB1A071CBBD9946E",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800396,
+      "link": "https://testnet.xrpl.org/transactions/431302F3DB454C4172B8321D6E4CC83EA4B6729BD30DE2B9CB1A071CBBD9946E"
+    },
+    {
+      "step": "two: depart co-signed",
+      "hash": "6E49C453D7B99FB16393A8F2489EECCE582D94C42F1D9F050EA95081D084143F",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800398,
+      "link": "https://testnet.xrpl.org/transactions/6E49C453D7B99FB16393A8F2489EECCE582D94C42F1D9F050EA95081D084143F"
+    },
+    {
+      "step": "two: signed out a second time",
+      "hash": "AA761CE8EE5B457E2FAD2A72C015550E3481D29A3F9D18C12C193B8A772A80F2",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800401,
+      "link": "https://testnet.xrpl.org/transactions/AA761CE8EE5B457E2FAD2A72C015550E3481D29A3F9D18C12C193B8A772A80F2"
+    },
+    {
+      "step": "two: carrier cashes 39 regardless",
+      "hash": "FBDCEA54A087649DAED433EC85386CECDC0863E57603B284ED6EF6CA60891F53",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800405,
+      "link": "https://testnet.xrpl.org/transactions/FBDCEA54A087649DAED433EC85386CECDC0863E57603B284ED6EF6CA60891F53"
+    },
+    {
+      "step": "three: arrive, with another dock",
+      "hash": "14878D04F2CFCDD6CFC2A63BEA4D6438E024BCA88F4272C84722916D59D4C0BB",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800408,
+      "link": "https://testnet.xrpl.org/transactions/14878D04F2CFCDD6CFC2A63BEA4D6438E024BCA88F4272C84722916D59D4C0BB"
+    },
+    {
+      "step": "three: depart co-signed",
+      "hash": "A9C874240DD72CF3D5F859DC8E08742DE435A83492D9AB43728215165D6728AB",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800411,
+      "link": "https://testnet.xrpl.org/transactions/A9C874240DD72CF3D5F859DC8E08742DE435A83492D9AB43728215165D6728AB"
+    },
+    {
+      "step": "three: arrive co-signed",
+      "hash": "A215622A3F6D696FC1E3D85B1DD7D1D3E7C858032A1A5B8E075832DF0C56D4F1",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800413,
+      "link": "https://testnet.xrpl.org/transactions/A215622A3F6D696FC1E3D85B1DD7D1D3E7C858032A1A5B8E075832DF0C56D4F1"
+    },
+    {
+      "step": "six: carrier uses the dock's code too late",
+      "hash": "1DA716718DC3680C95944F1857F976A49691AA0160B320CB64AD93D845222771",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 375,
+      "ledger_index": 800440,
+      "link": "https://testnet.xrpl.org/transactions/1DA716718DC3680C95944F1857F976A49691AA0160B320CB64AD93D845222771"
+    },
+    {
+      "step": "four: arrive lock sent back",
+      "hash": "22F8F5A7765295AA579F359AAB6CE8ED1D62F7241A346361434DDF1887EE2DF3",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800442,
+      "link": "https://testnet.xrpl.org/transactions/22F8F5A7765295AA579F359AAB6CE8ED1D62F7241A346361434DDF1887EE2DF3"
+    },
+    {
+      "step": "six: arrive lock sent back",
+      "hash": "E6A30FFC88BC7ADAA820F4F1E3044DE28B61470DF37813D87445CB6480066C94",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800444,
+      "link": "https://testnet.xrpl.org/transactions/E6A30FFC88BC7ADAA820F4F1E3044DE28B61470DF37813D87445CB6480066C94"
+    },
+    {
+      "step": "four: shipper cancels the Check",
+      "hash": "6BB5CCA37BE626A87AE761CFF4A7F485855327E61229DDA7B0033E5E32C0CF8E",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800446,
+      "link": "https://testnet.xrpl.org/transactions/6BB5CCA37BE626A87AE761CFF4A7F485855327E61229DDA7B0033E5E32C0CF8E"
+    },
+    {
+      "step": "four: carrier tries to cash it",
+      "hash": "C1527F59C5C5385D0BC8DADC5145473F5B8B4639529B1146D35265DF688A192F",
+      "result": "tecNO_ENTRY",
+      "fee_drops": 10,
+      "ledger_index": 800450,
+      "link": "https://testnet.xrpl.org/transactions/C1527F59C5C5385D0BC8DADC5145473F5B8B4639529B1146D35265DF688A192F"
+    },
+    {
+      "step": "four: depart lock sent back",
+      "hash": "2D2DBE88A4543D731FF4A2384DEBCA79BB767586A196BCBA2405875A2E2E175A",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800459,
+      "link": "https://testnet.xrpl.org/transactions/2D2DBE88A4543D731FF4A2384DEBCA79BB767586A196BCBA2405875A2E2E175A"
+    },
+    {
+      "step": "five: depart lock sent back",
+      "hash": "8BAA7D848A27078461E00803C6E4D8792F2D63236EFD350EDD58773242DB9EB9",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800461,
+      "link": "https://testnet.xrpl.org/transactions/8BAA7D848A27078461E00803C6E4D8792F2D63236EFD350EDD58773242DB9EB9"
+    },
+    {
+      "step": "five: driver stamps the departure alone",
+      "hash": "3D48A15457CB972FF1C0B19C21D005D42EB190125F7ACE289F3DD461DB2E26C6",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800463,
+      "link": "https://testnet.xrpl.org/transactions/3D48A15457CB972FF1C0B19C21D005D42EB190125F7ACE289F3DD461DB2E26C6"
+    },
+    {
+      "step": "six: depart lock sent back",
+      "hash": "941631E2976076764C4018DA5D217F2E0380AF018189B1CB39B67468C2BA7097",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800465,
+      "link": "https://testnet.xrpl.org/transactions/941631E2976076764C4018DA5D217F2E0380AF018189B1CB39B67468C2BA7097"
+    },
+    {
+      "step": "six: driver stamps the departure alone",
+      "hash": "0E4A93C9EA6C2E2B573CF901A29DF085D1AADAEC27FD9356EC370838CBC68066",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800467,
+      "link": "https://testnet.xrpl.org/transactions/0E4A93C9EA6C2E2B573CF901A29DF085D1AADAEC27FD9356EC370838CBC68066"
+    },
+    {
+      "step": "eight: fund opens a trust line",
+      "hash": "796454BEF4522D9B271F10893515BC9FB195CE502DAF1BEEB01CAADCD083E842",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800472,
+      "link": "https://testnet.xrpl.org/transactions/796454BEF4522D9B271F10893515BC9FB195CE502DAF1BEEB01CAADCD083E842"
+    },
+    {
+      "step": "eight: fund sets its signer list",
+      "hash": "2D2736B00908BE57336DFBE3858755B35F083537FFDF164D86E811A8B006EC8E",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800474,
+      "link": "https://testnet.xrpl.org/transactions/2D2736B00908BE57336DFBE3858755B35F083537FFDF164D86E811A8B006EC8E"
+    },
+    {
+      "step": "eight: fund switches off its own key",
+      "hash": "19E60DB82A3939801EBF4B9A1C45C8050784F8688119E8BFA60CFCC0303C44D0",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800476,
+      "link": "https://testnet.xrpl.org/transactions/19E60DB82A3939801EBF4B9A1C45C8050784F8688119E8BFA60CFCC0303C44D0"
+    },
+    {
+      "step": "eight: shipper locks the cap",
+      "hash": "972788333C42D0CAB4AAD7E8E419753A6FB1C846B760DEBB3D86BC015C35E70D",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800482,
+      "link": "https://testnet.xrpl.org/transactions/972788333C42D0CAB4AAD7E8E419753A6FB1C846B760DEBB3D86BC015C35E70D"
+    },
+    {
+      "step": "seven: fund opens a trust line",
+      "hash": "F25FA688B0FD2F3D20654EA0AC81F7AD58132A9DBCF9059E0E7F157703863F2F",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800489,
+      "link": "https://testnet.xrpl.org/transactions/F25FA688B0FD2F3D20654EA0AC81F7AD58132A9DBCF9059E0E7F157703863F2F"
+    },
+    {
+      "step": "seven: fund sets its signer list",
+      "hash": "C6D9C745EF078B0BF8BF689425616E6EA4386F92A8C6813EB7BDE33D9BE04EA8",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800491,
+      "link": "https://testnet.xrpl.org/transactions/C6D9C745EF078B0BF8BF689425616E6EA4386F92A8C6813EB7BDE33D9BE04EA8"
+    },
+    {
+      "step": "seven: fund switches off its own key",
+      "hash": "A6E4EA0A3A0197B2046846AA8F52B69AC6E41D296498CBB2B6F398F6D72C4871",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800493,
+      "link": "https://testnet.xrpl.org/transactions/A6E4EA0A3A0197B2046846AA8F52B69AC6E41D296498CBB2B6F398F6D72C4871"
+    },
+    {
+      "step": "seven: shipper locks the cap",
+      "hash": "1566EC4EA2172A371C28A0C84BEB2A0C569E8D4071513740D7F97870819578C0",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800499,
+      "link": "https://testnet.xrpl.org/transactions/1566EC4EA2172A371C28A0C84BEB2A0C569E8D4071513740D7F97870819578C0"
+    },
+    {
+      "step": "seven: arrive co-signed",
+      "hash": "062077F70781F2F49069D0485C58DAD38C912439886A7E445D7815AADD429D68",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800506,
+      "link": "https://testnet.xrpl.org/transactions/062077F70781F2F49069D0485C58DAD38C912439886A7E445D7815AADD429D68"
+    },
+    {
+      "step": "seven: depart co-signed",
+      "hash": "E2A8140F1C054CADA9BC47E3B4DF56A182A87845E916FD30BE15FBF1FBA7C605",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800520,
+      "link": "https://testnet.xrpl.org/transactions/E2A8140F1C054CADA9BC47E3B4DF56A182A87845E916FD30BE15FBF1FBA7C605"
+    },
+    {
+      "step": "seven: carrier and arbiter release what is due",
+      "hash": "2561C2124169B3E44FB9FCC97032CA74EEEF17D700CEFA75C36B72E379C8A845",
+      "result": "tesSUCCESS",
+      "fee_drops": 30,
+      "ledger_index": 800532,
+      "link": "https://testnet.xrpl.org/transactions/2561C2124169B3E44FB9FCC97032CA74EEEF17D700CEFA75C36B72E379C8A845"
+    },
+    {
+      "step": "seven: shipper and arbiter release the rest",
+      "hash": "D8CE5C56BA7DAEE0967B292B7B0498A0ECB8437895B7A2F8FA3807B1B7C738FC",
+      "result": "tesSUCCESS",
+      "fee_drops": 30,
+      "ledger_index": 800540,
+      "link": "https://testnet.xrpl.org/transactions/D8CE5C56BA7DAEE0967B292B7B0498A0ECB8437895B7A2F8FA3807B1B7C738FC"
+    },
+    {
+      "step": "eight: shipper and arbiter release all of it",
+      "hash": "97899B8C575D53C0BB04A71BAD28969AFED53AD0D3721DFB50CACF888E9C53D8",
+      "result": "tesSUCCESS",
+      "fee_drops": 30,
+      "ledger_index": 800548,
+      "link": "https://testnet.xrpl.org/transactions/97899B8C575D53C0BB04A71BAD28969AFED53AD0D3721DFB50CACF888E9C53D8"
+    }
+  ],
+  "checks": [
+    {
+      "check": "the terms, with the rate doubled afterwards",
+      "outcome": "refused",
+      "reason": "the terms are not in this record: field 'detention_terms' does not match the root"
+    },
+    {
+      "check": "a deposit Batch with a payment by the carrier hidden in it",
+      "outcome": "refused",
+      "reason": "the Batch holds 4 transactions, not 3"
+    },
+    {
+      "check": "one: the carrier's look at the deposit Batch",
+      "outcome": "verified",
+      "reason": "the agreed deposits, nothing else"
+    },
+    {
+      "check": "one: both deposits, from the ledger",
+      "outcome": "verified",
+      "reason": "both deposits locked at 2026-12-26T04:51:10Z"
+    },
+    {
+      "check": "one: the Check, seen by the carrier",
+      "outcome": "verified",
+      "reason": "a Check for at most 40.00 USD. A promise, not a lock: the shipper holds 4750 now and can cancel it"
+    },
+    {
+      "check": "one: the dock's code, tried on the driver's phone",
+      "outcome": "verified",
+      "reason": "it fits the lock"
+    },
+    {
+      "check": "one: how the deposits ended",
+      "outcome": "verified",
+      "reason": "both deposits went back. Carrier +0.00, shipper +0.00 USD"
+    },
+    {
+      "check": "one: the wait, and what is due",
+      "outcome": "verified",
+      "reason": "co-signed: 41 seconds at the dock, 21 billable, 10.50 USD due"
+    },
+    {
+      "check": "one: the carrier tries to cash a cent more than the cap",
+      "outcome": "refused",
+      "reason": "tecPATH_PARTIAL (in a ledger, fee charged)"
+    },
+    {
+      "check": "one: the payment",
+      "outcome": "verified",
+      "reason": "10.50 USD paid at 2026-12-26T04:52:30Z, exactly what was due"
+    },
+    {
+      "check": "the wait, offered for another appointment",
+      "outcome": "refused",
+      "reason": "arrive: the ref is 'appt-3a7418f18f6e', not 'appt-3a7418f18f6e-other'"
+    },
+    {
+      "check": "the two events, the wrong way round",
+      "outcome": "refused",
+      "reason": "arrive: the kind is 'depart', not 'arrive'"
+    },
+    {
+      "check": "the arrival, offered as the departure too",
+      "outcome": "refused",
+      "reason": "depart: the kind is 'arrive', not 'depart'"
+    },
+    {
+      "check": "four: the carrier's look at the deposit Batch",
+      "outcome": "verified",
+      "reason": "the agreed deposits, nothing else"
+    },
+    {
+      "check": "four: both deposits, from the ledger",
+      "outcome": "verified",
+      "reason": "both deposits locked at 2026-12-26T04:52:41Z"
+    },
+    {
+      "check": "five: the carrier's look at the deposit Batch",
+      "outcome": "verified",
+      "reason": "the agreed deposits, nothing else"
+    },
+    {
+      "check": "five: both deposits, from the ledger",
+      "outcome": "verified",
+      "reason": "both deposits locked at 2026-12-26T04:52:51Z"
+    },
+    {
+      "check": "six: the carrier's look at the deposit Batch",
+      "outcome": "verified",
+      "reason": "the agreed deposits, nothing else"
+    },
+    {
+      "check": "six: both deposits, from the ledger",
+      "outcome": "verified",
+      "reason": "both deposits locked at 2026-12-26T04:53:01Z"
+    },
+    {
+      "check": "four: the Check, seen by the carrier",
+      "outcome": "verified",
+      "reason": "a Check for at most 40.00 USD. A promise, not a lock: the shipper holds 4239.5 now and can cancel it"
+    },
+    {
+      "check": "four: shipper claims the no-show early",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    },
+    {
+      "check": "five: carrier claims the delay early",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    },
+    {
+      "check": "two: the wait",
+      "outcome": "verified",
+      "reason": "co-signed: 2 seconds at the dock, 0 billable, 0.00 USD due"
+    },
+    {
+      "check": "two: the wait up to the second sign-out",
+      "outcome": "refused",
+      "reason": "there is an earlier depart for this appointment, in ledger 800398. The first one counts"
+    },
+    {
+      "check": "two: that payment",
+      "outcome": "refused",
+      "reason": "39 was taken, and 0.00 USD was due"
+    },
+    {
+      "check": "an amount above the cap, before anything is sent",
+      "outcome": "refused",
+      "reason": "40.01 is above the cap of 40.00"
+    },
+    {
+      "check": "three: an arrival signed by a dock nobody agreed on",
+      "outcome": "refused",
+      "reason": "arrive: not signed by rfvVSb1tLWqbufd7FxDL3HGHhkr4rpyWHZ"
+    },
+    {
+      "check": "three: a departure from before the arrival",
+      "outcome": "refused",
+      "reason": "the departure, at 2026-12-26T04:54:42Z, is not after the arrival, at 2026-12-26T04:54:50Z"
+    },
+    {
+      "check": "six: carrier uses the dock's code too late",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    },
+    {
+      "check": "four: the Check, looked at again",
+      "outcome": "refused",
+      "reason": "the Check is gone: cashed or cancelled"
+    },
+    {
+      "check": "four: carrier tries to cash it",
+      "outcome": "refused",
+      "reason": "tecNO_ENTRY (in a ledger, fee charged)"
+    },
+    {
+      "check": "four: how the deposits ended",
+      "outcome": "verified",
+      "reason": "the carrier lost its deposit. Carrier -150.00, shipper +150.00 USD"
+    },
+    {
+      "check": "five: how the deposits ended",
+      "outcome": "verified",
+      "reason": "the shipper lost its deposit. Carrier +250.00, shipper -250.00 USD"
+    },
+    {
+      "check": "six: how the deposits ended",
+      "outcome": "verified",
+      "reason": "the carrier lost its deposit. Carrier -150.00, shipper +150.00 USD"
+    },
+    {
+      "check": "five: the driver's claim",
+      "outcome": "verified",
+      "reason": "ONE-SIDED CLAIM, the dock did not sign the depart: 251 seconds at the dock, 231 billable, would be 40.00 USD"
+    },
+    {
+      "check": "five: that claim, offered as an agreed wait",
+      "outcome": "refused",
+      "reason": "depart: the transaction is not an all-or-nothing Batch"
+    },
+    {
+      "check": "six: the driver's claim",
+      "outcome": "verified",
+      "reason": "ONE-SIDED CLAIM, the dock did not sign the arrive or the depart: 258 seconds at the dock, 238 billable, would be 40.00 USD"
+    },
+    {
+      "check": "six: that claim, offered as an agreed wait",
+      "outcome": "refused",
+      "reason": "arrive: the transaction is not an all-or-nothing Batch"
+    },
+    {
+      "check": "eight: the fund, before the cap is in it",
+      "outcome": "refused",
+      "reason": "it holds 0 USD, and the cap is 40.00"
+    },
+    {
+      "check": "eight: the fund, seen by the carrier",
+      "outcome": "verified",
+      "reason": "40 USD locked, for a cap of 40.00. It takes two of the three to move it"
+    },
+    {
+      "check": "eight: the cap back to the shipper, before the deadline",
+      "outcome": "refused",
+      "reason": "no wait is co-signed, and without one nothing goes back before 2026-12-26T05:00:40Z"
+    },
+    {
+      "check": "seven: the fund, before the cap is in it",
+      "outcome": "refused",
+      "reason": "it holds 0 USD, and the cap is 40.00"
+    },
+    {
+      "check": "seven: the fund, seen by the carrier",
+      "outcome": "verified",
+      "reason": "40 USD locked, for a cap of 40.00. It takes two of the three to move it"
+    },
+    {
+      "check": "seven: the same fund, offered for another appointment",
+      "outcome": "refused",
+      "reason": "the fund is shared: rwGcmAuXV9eg3oCwJPiY8fgbRq62QWCVye paid in for another appointment. Use one fund for each"
+    },
+    {
+      "check": "seven: the wait, and what is due",
+      "outcome": "verified",
+      "reason": "co-signed: 42 seconds at the dock, 22 billable, 11.00 USD due"
+    },
+    {
+      "check": "seven: the whole cap for the carrier",
+      "outcome": "refused",
+      "reason": "it pays 40, and 11.00 USD is right"
+    },
+    {
+      "check": "seven: the amount due, for the arbiter",
+      "outcome": "refused",
+      "reason": "it pays rapUoY783AdvGQ8y2fSaMVG4pBzrdqLX4E, not rsWfDSC1bwmdZeqphny7CMHx2QxgRKZmtK. Money leaves the fund for the carrier first, then for the shipper, and for nobody else"
+    },
+    {
+      "check": "seven: the arbiter signs that alone",
+      "outcome": "refused",
+      "reason": "tefBAD_QUORUM (in no ledger, no fee)"
+    },
+    {
+      "check": "seven: all of it back to the shipper, before the carrier is paid",
+      "outcome": "refused",
+      "reason": "11.00 USD is due to the carrier, and it was paid 0"
+    },
+    {
+      "check": "seven: the amount due, for the carrier",
+      "outcome": "verified",
+      "reason": "11.00 USD to the carrier, exactly what is due, and nothing else"
+    },
+    {
+      "check": "seven: the same release, proposed again",
+      "outcome": "refused",
+      "reason": "money has left the fund before, in 2561C2124169B3E44FB9FCC97032CA74EEEF17D700CEFA75C36B72E379C8A845"
+    },
+    {
+      "check": "seven: the rest, for the shipper",
+      "outcome": "verified",
+      "reason": "29 USD back to the shipper, all that is left: the carrier was paid the 11.00 it was due"
+    },
+    {
+      "check": "seven: where the cap went",
+      "outcome": "verified",
+      "reason": "11 USD to the carrier, exactly what was due, and 29 back to the shipper"
+    },
+    {
+      "check": "eight: the cap back to the shipper, after the deadline",
+      "outcome": "verified",
+      "reason": "40 USD back to the shipper, all that is left: no wait was co-signed by the deadline"
+    },
+    {
+      "check": "eight: where the cap went",
+      "outcome": "verified",
+      "reason": "0 USD to the carrier, exactly what was due, and 40 back to the shipper"
+    },
+    {
+      "check": "every dollar is where the checks above say it is",
+      "outcome": "verified",
+      "reason": "shipper 4989.5, carrier 5010.5"
+    }
+  ]
+}

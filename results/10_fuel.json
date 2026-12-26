@@ -1,0 +1,367 @@
+{
+  "name": "10_fuel",
+  "network": "testnet",
+  "note": "The diesel prices in this run are synthetic. The token is worth nothing.",
+  "wallets": {
+    "publisher": "rsSpyu77t2qUP32foJqmXroFokAoaHFDoe",
+    "broker": "rfeZjf8aWuuvWC79EnvSuh7AccP4yL6kPB",
+    "carrier": "rPbv91nToPFAnMyWM4HMNdAj2zewNAEceH",
+    "dock": "rN5Eutc2gmBRWNHtNpdg2wQn8DwfpxqPyM",
+    "driver": "razpuZj1Y7j7PehFk6Ycjd5Lvype68SjVt",
+    "station": "r1rzgwuon1rPfNGFKNd1vdYRqkeCTwj88",
+    "stranger": "rB6NGBg4UYfNHetdzrj54FkewT1JmwMLzS"
+  },
+  "surcharge": {
+    "price": "4.230",
+    "week": "2026-12-14",
+    "posting": "BB66E53E479B705035948B5749D747E7083EA141B5F59A203CE5F530E0B4F65F",
+    "pickup_ledger": 769929,
+    "cents_per_mile": "20",
+    "amount": "124.00"
+  },
+  "settlement": {
+    "issued": "600.00",
+    "spent": "412.50",
+    "returned": "10.00",
+    "clawed_back": "177.50",
+    "left": "0.00"
+  },
+  "objects_with_a_reserve": {
+    "while_open": {
+      "publisher": 1,
+      "broker": 1,
+      "driver": 1,
+      "station": 1
+    },
+    "after": {
+      "publisher": 1,
+      "broker": 0,
+      "driver": 0,
+      "station": 0
+    }
+  },
+  "steps": [
+    {
+      "step": "publisher posts 4.230",
+      "hash": "BB66E53E479B705035948B5749D747E7083EA141B5F59A203CE5F530E0B4F65F",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769924,
+      "link": "https://testnet.xrpl.org/transactions/BB66E53E479B705035948B5749D747E7083EA141B5F59A203CE5F530E0B4F65F"
+    },
+    {
+      "step": "rate confirmation co-sign",
+      "hash": "3FC25529BDEE12AA430BD2E1C20249F5E34B82D34BCC17F183A5255829AE657F",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769927,
+      "link": "https://testnet.xrpl.org/transactions/3FC25529BDEE12AA430BD2E1C20249F5E34B82D34BCC17F183A5255829AE657F"
+    },
+    {
+      "step": "pickup co-sign",
+      "hash": "1AACA2C5E5BF9F3F2EB766E1FFC48B86E05BBDF237518073F12F270103A1CFDD",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769929,
+      "link": "https://testnet.xrpl.org/transactions/1AACA2C5E5BF9F3F2EB766E1FFC48B86E05BBDF237518073F12F270103A1CFDD"
+    },
+    {
+      "step": "publisher posts 4.410",
+      "hash": "F59A39336B685EB0621FB0BCC92616ACD6F65EB96DC8C524B11419C80C6B158F",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769932,
+      "link": "https://testnet.xrpl.org/transactions/F59A39336B685EB0621FB0BCC92616ACD6F65EB96DC8C524B11419C80C6B158F"
+    },
+    {
+      "step": "dock and driver sign pickup again",
+      "hash": "7549787AA18EBA6F6EBE9CE998B54F2EFBB3ACE50607485FCA40EE272003BB0C",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769937,
+      "link": "https://testnet.xrpl.org/transactions/7549787AA18EBA6F6EBE9CE998B54F2EFBB3ACE50607485FCA40EE272003BB0C"
+    },
+    {
+      "step": "stranger posts 5.910, same feed name",
+      "hash": "FD8EA240CC902C3DDDA409E135007400E37835B5AC85FAFE34457E36ABE27D29",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769940,
+      "link": "https://testnet.xrpl.org/transactions/FD8EA240CC902C3DDDA409E135007400E37835B5AC85FAFE34457E36ABE27D29"
+    },
+    {
+      "step": "a price backdated by an hour",
+      "hash": "A0FB8203785545054C3411CC87CFB1590ED391218C41BB4771203782C995A423",
+      "result": "tecINVALID_UPDATE_TIME",
+      "fee_drops": 10,
+      "ledger_index": 769945,
+      "link": "https://testnet.xrpl.org/transactions/A0FB8203785545054C3411CC87CFB1590ED391218C41BB4771203782C995A423"
+    },
+    {
+      "step": "broker makes the fuel token",
+      "hash": "065AD900E88DCC15CD1F9BBC7C1F0AD26AC7E8E613BB79D2EC4DF0EC0ACAC654",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769947,
+      "link": "https://testnet.xrpl.org/transactions/065AD900E88DCC15CD1F9BBC7C1F0AD26AC7E8E613BB79D2EC4DF0EC0ACAC654"
+    },
+    {
+      "step": "station opts in",
+      "hash": "50AF6D898041B4558D61C843A2996329FCB57EF3B2311761811CFB3A9FD2DFC0",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769949,
+      "link": "https://testnet.xrpl.org/transactions/50AF6D898041B4558D61C843A2996329FCB57EF3B2311761811CFB3A9FD2DFC0"
+    },
+    {
+      "step": "broker approves the station",
+      "hash": "BC7922229FC7030BEB4B65B0894A1E9E996EDC175154286845EAA57DEBF85350",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769951,
+      "link": "https://testnet.xrpl.org/transactions/BC7922229FC7030BEB4B65B0894A1E9E996EDC175154286845EAA57DEBF85350"
+    },
+    {
+      "step": "driver opts in",
+      "hash": "2AD159080F53E0B04B90E30E6BB48ADA9979CF85DE43D509DE3EE0C749D95653",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769953,
+      "link": "https://testnet.xrpl.org/transactions/2AD159080F53E0B04B90E30E6BB48ADA9979CF85DE43D509DE3EE0C749D95653"
+    },
+    {
+      "step": "broker approves the driver",
+      "hash": "304633CA8D44D08F4187A6AE5DEC7B19BA8BEA3665F8F5E1B58A5339D37D7051",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769955,
+      "link": "https://testnet.xrpl.org/transactions/304633CA8D44D08F4187A6AE5DEC7B19BA8BEA3665F8F5E1B58A5339D37D7051"
+    },
+    {
+      "step": "broker pays out 600.00",
+      "hash": "A222BFFAF9BB22CB533289C4D78BEC1DDEC15435E0AF39D67CD9CDFFE210C082",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769958,
+      "link": "https://testnet.xrpl.org/transactions/A222BFFAF9BB22CB533289C4D78BEC1DDEC15435E0AF39D67CD9CDFFE210C082"
+    },
+    {
+      "step": "driver pays the truck stop 412.50",
+      "hash": "70D4B124F45A1A8360DDFF65DA9016AA5EDE29396669101254602B945D364188",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769960,
+      "link": "https://testnet.xrpl.org/transactions/70D4B124F45A1A8360DDFF65DA9016AA5EDE29396669101254602B945D364188"
+    },
+    {
+      "step": "driver pays a stranger",
+      "hash": "2779FAD9219B2F8BC103F77B3B692BE7B30DB46A5DBFA974365D326C6D15B79D",
+      "result": "tecNO_AUTH",
+      "fee_drops": 10,
+      "ledger_index": 769963,
+      "link": "https://testnet.xrpl.org/transactions/2779FAD9219B2F8BC103F77B3B692BE7B30DB46A5DBFA974365D326C6D15B79D"
+    },
+    {
+      "step": "stranger opts in by itself",
+      "hash": "90365E24F0690FDE0AACB4CF63931D25DF898443E9C037F7066B388F6DCB1C73",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769965,
+      "link": "https://testnet.xrpl.org/transactions/90365E24F0690FDE0AACB4CF63931D25DF898443E9C037F7066B388F6DCB1C73"
+    },
+    {
+      "step": "driver pays the stranger again",
+      "hash": "21EBB818D50CD9D1756BE8B3B413A4DC814726015816290A1E369A7FADC5C1A4",
+      "result": "tecNO_AUTH",
+      "fee_drops": 10,
+      "ledger_index": 769967,
+      "link": "https://testnet.xrpl.org/transactions/21EBB818D50CD9D1756BE8B3B413A4DC814726015816290A1E369A7FADC5C1A4"
+    },
+    {
+      "step": "broker locks the driver",
+      "hash": "C3ED2433E50162CAB863FEF9A16C6BBA85FD32603D5CC4EF8A89C3AC0C8D264B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769969,
+      "link": "https://testnet.xrpl.org/transactions/C3ED2433E50162CAB863FEF9A16C6BBA85FD32603D5CC4EF8A89C3AC0C8D264B"
+    },
+    {
+      "step": "locked driver pays the truck stop",
+      "hash": "52946F604BB67B91C33A34E35B71FB0AECAEE74207BEA3EB52E94DEB3487912C",
+      "result": "tecLOCKED",
+      "fee_drops": 10,
+      "ledger_index": 769971,
+      "link": "https://testnet.xrpl.org/transactions/52946F604BB67B91C33A34E35B71FB0AECAEE74207BEA3EB52E94DEB3487912C"
+    },
+    {
+      "step": "locked driver returns 10.00: allowed",
+      "hash": "CC6AADE763BB9FC9B4C1441727BE805E006FB07EF92C0032C3AFA32CA6DA43A0",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769973,
+      "link": "https://testnet.xrpl.org/transactions/CC6AADE763BB9FC9B4C1441727BE805E006FB07EF92C0032C3AFA32CA6DA43A0"
+    },
+    {
+      "step": "broker claws back what is left",
+      "hash": "B9748087A9B8566074349617024BD99C57EC6977CCE0537DF0D3D512819EB445",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769976,
+      "link": "https://testnet.xrpl.org/transactions/B9748087A9B8566074349617024BD99C57EC6977CCE0537DF0D3D512819EB445"
+    },
+    {
+      "step": "truck stop redeems 412.50",
+      "hash": "BA34E999497DE8D6B384CD399BC10A42797C41D70D936575E3B5878ACE0CAD83",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769978,
+      "link": "https://testnet.xrpl.org/transactions/BA34E999497DE8D6B384CD399BC10A42797C41D70D936575E3B5878ACE0CAD83"
+    },
+    {
+      "step": "broker destroys the empty token",
+      "hash": "DE1403F53AE462873152939626E1A8478AB807D1DAEAA87B104E631B52659387",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769981,
+      "link": "https://testnet.xrpl.org/transactions/DE1403F53AE462873152939626E1A8478AB807D1DAEAA87B104E631B52659387"
+    },
+    {
+      "step": "driver clears its entry",
+      "hash": "3DDD59441B13CBE49E80E2425E42A2690659C842558F138F58B3683B3951E363",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769983,
+      "link": "https://testnet.xrpl.org/transactions/3DDD59441B13CBE49E80E2425E42A2690659C842558F138F58B3683B3951E363"
+    },
+    {
+      "step": "station clears its entry",
+      "hash": "A38AEE122617AA05003CD8F5F9093314E823A5297D68C210EEF58FD59810DF5C",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769985,
+      "link": "https://testnet.xrpl.org/transactions/A38AEE122617AA05003CD8F5F9093314E823A5297D68C210EEF58FD59810DF5C"
+    }
+  ],
+  "checks": [
+    {
+      "check": "the price in the feed",
+      "outcome": "verified",
+      "reason": "DIESEL-US was 4.230 USD a gallon in ledger 769924, for the week of 2026-12-14"
+    },
+    {
+      "check": "the carrier's look at the terms before it signs",
+      "outcome": "verified",
+      "reason": "1 cents a mile for each 0.060 above 3.000, 620 miles"
+    },
+    {
+      "check": "the price in the feed now",
+      "outcome": "verified",
+      "reason": "DIESEL-US was 4.410 USD a gallon in ledger 769932, for the week of 2026-12-21"
+    },
+    {
+      "check": "a surcharge of 124.00, from the price at pickup",
+      "outcome": "verified",
+      "reason": "20 cents x 620 miles at 4.230 a gallon is 124.00"
+    },
+    {
+      "check": "a bill worked out from today's price",
+      "outcome": "refused",
+      "reason": "billed 142.60, but 20 cents x 620 miles at 4.230 a gallon is 124.00"
+    },
+    {
+      "check": "the same bill for another job",
+      "outcome": "refused",
+      "reason": "the tender co-sign: the ref is 'job-ad080b1f6b3d', not 'job-ad080b1f6b3d-other'"
+    },
+    {
+      "check": "a bill on the second pickup, in the dearer week",
+      "outcome": "refused",
+      "reason": "rN5Eutc2gmBRWNHtNpdg2wQn8DwfpxqPyM had already signed this pickup, in 2690C63F3D172957EBB3696B0FE091D002EDFF7A123634C762AC6755AF6F7885"
+    },
+    {
+      "check": "a rate confirmation that names the stranger's feed",
+      "outcome": "refused",
+      "reason": "the schedule uses DIESEL-US, feed 1 of rB6NGBg4UYfNHetdzrj54FkewT1JmwMLzS, not DIESEL-US, feed 1 of rsSpyu77t2qUP32foJqmXroFokAoaHFDoe"
+    },
+    {
+      "check": "the load's bill, against the stranger's feed",
+      "outcome": "refused",
+      "reason": "the schedule uses DIESEL-US, feed 1 of rsSpyu77t2qUP32foJqmXroFokAoaHFDoe, not DIESEL-US, feed 1 of rB6NGBg4UYfNHetdzrj54FkewT1JmwMLzS"
+    },
+    {
+      "check": "the latest price, read by someone who wants it 20 seconds fresh",
+      "outcome": "refused",
+      "reason": "stale: posted 41 seconds before that ledger, and 20 is the most allowed"
+    },
+    {
+      "check": "a price backdated by an hour",
+      "outcome": "refused",
+      "reason": "tecINVALID_UPDATE_TIME (in a ledger, fee charged)"
+    },
+    {
+      "check": "the truck stop's look, with the station approved",
+      "outcome": "refused",
+      "reason": "the driver is not approved to hold the token"
+    },
+    {
+      "check": "the truck stop's look, with the driver approved",
+      "outcome": "verified",
+      "reason": "a fuel advance of 600.00 from rfeZjf8aWuuvWC79EnvSuh7AccP4yL6kPB; the driver holds 0.00"
+    },
+    {
+      "check": "the same token, for someone who expects another issuer",
+      "outcome": "refused",
+      "reason": "the token: stamped by rfeZjf8aWuuvWC79EnvSuh7AccP4yL6kPB, not by rB6NGBg4UYfNHetdzrj54FkewT1JmwMLzS"
+    },
+    {
+      "check": "the truck stop's look at the payment",
+      "outcome": "verified",
+      "reason": "the driver paid 412.50 at 2026-12-25T01:45:21Z"
+    },
+    {
+      "check": "the same payment, for another fuel invoice",
+      "outcome": "refused",
+      "reason": "the stamp carries a different root"
+    },
+    {
+      "check": "driver pays a stranger",
+      "outcome": "refused",
+      "reason": "tecNO_AUTH (in a ledger, fee charged)"
+    },
+    {
+      "check": "driver pays the stranger again",
+      "outcome": "refused",
+      "reason": "tecNO_AUTH (in a ledger, fee charged)"
+    },
+    {
+      "check": "the truck stop's look at the token now",
+      "outcome": "refused",
+      "reason": "the driver's balance is locked"
+    },
+    {
+      "check": "locked driver pays the truck stop",
+      "outcome": "refused",
+      "reason": "tecLOCKED (in a ledger, fee charged)"
+    },
+    {
+      "check": "a settlement before the rest is taken back",
+      "outcome": "refused",
+      "reason": "not settled: the driver still holds 177.50"
+    },
+    {
+      "check": "nothing is left in anyone's hands",
+      "outcome": "verified",
+      "reason": "0.00 outstanding"
+    },
+    {
+      "check": "the carrier's look at the fuel deduction",
+      "outcome": "verified",
+      "reason": "of 600.00, 412.50 was spent and 187.50 went back"
+    },
+    {
+      "check": "a settlement that deducts the whole advance",
+      "outcome": "refused",
+      "reason": "600.00 was deducted, but the driver spent 412.50"
+    }
+  ]
+}

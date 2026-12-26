@@ -1,0 +1,142 @@
+{
+  "name": "12_roadside",
+  "network": "testnet",
+  "note": "Every name, number and document in this run is fake.",
+  "known_signers": {
+    "rGuzhs5ka3Yv7NnB6FuhDJ914HUoX426eF": "Example Shipper dock",
+    "rGhJbRuX7gCfo6EwfKDHV8BHDciqe2qdod": "Example Carrier driver"
+  },
+  "stranger": "rhDqv74ezFySWHxjoogiPHcxRNeGA7cfpw",
+  "ref": "job-9a154e057621",
+  "bill_root": "71f9d8980bce18ca857e6329e576cefc1420ec05a92350bddf1c04f1835e0a3f",
+  "code": "XL1:eyJkIjpbImJZaXE1ZWg3QnllUjljYWlrdzN3d2FweU50b2JqRTJSQlN6N0FWcUlGTTQiLFtbW1sic2VhbF9udW1iZXIiLCJTRUFMLVRFU1QtMDAwMSIsIjA5QjkzUmlWUUtEY05xNHIwQkJfdmciXSwiMUJsejNXeUNHQXd4dV9WUWJEMzlsSlE3WHNzYlhXZ29TZWk0Sm0zcXdmSSJdLFtbInVzZG90IiwiMDAwMDAwMCIsImdmZXRCOVJoRVpzZzExUGdCdXVjUGciXSxbInZpbiIsIlRFU1RWSU4wMDAwMDAwMDAwIiwiVnRNVmZKY3R5aUlORHBCQ3RJMGhodyJdXV0sIl9IZkZ5aDRsb0VJVW5iX04zd3NCbWhEWFBfTWx2MXVkNlhmM3lnYThxazgiXV0sImsiOiJib2wtcGlja3VwIiwibiI6MSwiciI6ImpvYi05YTE1NGUwNTc2MjEiLCJ0IjoiTFBKa042OXJNeE9TV1V1elBuZ3RiNWJnVjJHX0lrd0N0eThqYk4zblh0MCJ9",
+  "code_characters": 544,
+  "qr_version": 18,
+  "fields_shown": [
+    "seal_number",
+    "usdot",
+    "vin"
+  ],
+  "check_seconds": 1.1,
+  "steps": [
+    {
+      "step": "pickup co-sign",
+      "hash": "2CF26437AF6B331392594BB33E782D6F96E05761BF224C02B72F236CDDE75EDD",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769666,
+      "link": "https://testnet.xrpl.org/transactions/2CF26437AF6B331392594BB33E782D6F96E05761BF224C02B72F236CDDE75EDD"
+    },
+    {
+      "step": "co-sign by the driver and a stranger",
+      "hash": "6DF50AECC89168062CFA8835773912A9B47DF55E5C64C26E02FC092C744BADE8",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769671,
+      "link": "https://testnet.xrpl.org/transactions/6DF50AECC89168062CFA8835773912A9B47DF55E5C64C26E02FC092C744BADE8"
+    },
+    {
+      "step": "stamp by the driver alone",
+      "hash": "2BBA6D6FFEEBFC8CEC19C4DDEC37BFD73CB3FDB640D247BBD7C7C8B95544EAC5",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769673,
+      "link": "https://testnet.xrpl.org/transactions/2BBA6D6FFEEBFC8CEC19C4DDEC37BFD73CB3FDB640D247BBD7C7C8B95544EAC5"
+    },
+    {
+      "step": "hollow co-sign: recorded nothing",
+      "hash": "51C1D766A27F676F18D81F0E825B9844CB3B3DBB7ABB15012B605434AA2830EF",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769675,
+      "link": "https://testnet.xrpl.org/transactions/51C1D766A27F676F18D81F0E825B9844CB3B3DBB7ABB15012B605434AA2830EF"
+    }
+  ],
+  "checks": [
+    {
+      "check": "the driver's code",
+      "outcome": "verified",
+      "reason": "signed by Example Shipper dock and Example Carrier driver at 2026-12-25T01:29:50Z, shows seal_number, usdot, vin"
+    },
+    {
+      "check": "the truck, compared by eye",
+      "outcome": "verified",
+      "reason": "the code and the truck agree on usdot, vin, seal_number"
+    },
+    {
+      "check": "one character of the code changed",
+      "outcome": "refused",
+      "reason": "not a readable code: it was changed, or part of it is missing"
+    },
+    {
+      "check": "a code rewritten to match a new seal",
+      "outcome": "refused",
+      "reason": "field 'seal_number' does not match the root"
+    },
+    {
+      "check": "a code that leaves the seal out",
+      "outcome": "refused",
+      "reason": "the code does not show seal_number"
+    },
+    {
+      "check": "a code with no fields, made from public facts alone",
+      "outcome": "refused",
+      "reason": "the code does not show usdot, vin, seal_number"
+    },
+    {
+      "check": "the pickup, passed off as another job",
+      "outcome": "refused",
+      "reason": "the ref is 'job-9a154e057621', not 'job-000000000000'"
+    },
+    {
+      "check": "the pickup, passed off as a delivery",
+      "outcome": "refused",
+      "reason": "it is a record of kind 'bol-delivery', not 'bol-pickup'"
+    },
+    {
+      "check": "a transaction that does not exist",
+      "outcome": "refused",
+      "reason": "the testnet server has no such transaction"
+    },
+    {
+      "check": "a code for devnet",
+      "outcome": "refused",
+      "reason": "the code is for devnet, and this check reads testnet"
+    },
+    {
+      "check": "a code of 5,000 characters",
+      "outcome": "refused",
+      "reason": "not a readable code: it is longer than 2331 characters"
+    },
+    {
+      "check": "a web page instead of a code",
+      "outcome": "refused",
+      "reason": "not a readable code: it does not start with XL1:"
+    },
+    {
+      "check": "a bill the driver signed with a friend",
+      "outcome": "refused",
+      "reason": "it names rhDqv74ezFySWHxjoogiPHcxRNeGA7cfpw, not on this checker's list"
+    },
+    {
+      "check": "a bill only the driver signed",
+      "outcome": "refused",
+      "reason": "it is a single AccountSet, not a record that two or more accounts signed together"
+    },
+    {
+      "check": "a co-sign that recorded nothing",
+      "outcome": "refused",
+      "reason": "the ledger says tesSUCCESS but the Batch recorded nothing: inner transaction 8EB243DA97E46B9E446F4C37A66D8EA31E27093727DD729647DF2F7451969DA7 was not found (txnNotFound)"
+    },
+    {
+      "check": "the copied code, which is a real record",
+      "outcome": "verified",
+      "reason": "signed by Example Shipper dock and Example Carrier driver at 2026-12-25T01:29:50Z, shows seal_number, usdot, vin"
+    },
+    {
+      "check": "the other truck, compared by eye",
+      "outcome": "refused",
+      "reason": "the code and the truck disagree on vin"
+    }
+  ]
+}

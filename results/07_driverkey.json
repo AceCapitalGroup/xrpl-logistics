@@ -1,0 +1,528 @@
+{
+  "name": "07_driverkey",
+  "network": "testnet",
+  "note": "Every name, number and document in this run is fake.",
+  "wallets": {
+    "carrier": "rEkFG17Bd6A2dmxG5w7TF3Uqdgxp2nA9R2",
+    "dock": "rGFHdBER5MivzXNWUeCyNKdEHrLwTmqW8E",
+    "driver_ann": "rfsBW72S6Mpujw1szqjcqfTZR61SDckfaT",
+    "driver_ben": "rPPnmUYbbSjQtRxtBCbF9xprmNRGXmt9Nt",
+    "driver_cal_no_account": "rNVaAVnJXDCbphEJBX8Cj2HaFJBr76cKzv"
+  },
+  "packet_root": "c53b21e65dd7e86e2f9c3e27000a184cdcd255f7ba9a54227f89b35a0add55a7",
+  "ref": "job-c0cb4571cc14",
+  "right_granted": "AccountTickSizeSet",
+  "delegates_anyone_can_list": [
+    "rfsBW72S6Mpujw1szqjcqfTZR61SDckfaT"
+  ],
+  "first_roster": {
+    "ledger": 798461,
+    "at": "2026-12-26T03:13:32Z"
+  },
+  "ben_cut_off": {
+    "ledger": 798492,
+    "at": "2026-12-26T03:15:10Z"
+  },
+  "ledgers_in_an_8_hour_shift": 8777,
+  "objects_owned": {
+    "carrier with one delegate": 1,
+    "carrier with one delegate and one Ticket": 2,
+    "carrier after Ann used its Ticket": 1,
+    "Ben with three Tickets": 3,
+    "carrier with no delegate": 0,
+    "carrier with a signer list": 1
+  },
+  "cost_table": [
+    {
+      "structure": "delegation",
+      "drivers": 1,
+      "accounts": 2,
+      "objects": 1,
+      "reserve_drops": 2200000,
+      "add_one": 2,
+      "remove_one": 1
+    },
+    {
+      "structure": "delegation",
+      "drivers": 10,
+      "accounts": 11,
+      "objects": 10,
+      "reserve_drops": 13000000,
+      "add_one": 2,
+      "remove_one": 1
+    },
+    {
+      "structure": "delegation",
+      "drivers": 200,
+      "accounts": 201,
+      "objects": 200,
+      "reserve_drops": 241000000,
+      "add_one": 2,
+      "remove_one": 1
+    },
+    {
+      "structure": "roster-accounts",
+      "drivers": 1,
+      "accounts": 2,
+      "objects": 0,
+      "reserve_drops": 2000000,
+      "add_one": 2,
+      "remove_one": 1
+    },
+    {
+      "structure": "roster-accounts",
+      "drivers": 10,
+      "accounts": 11,
+      "objects": 0,
+      "reserve_drops": 11000000,
+      "add_one": 2,
+      "remove_one": 1
+    },
+    {
+      "structure": "roster-accounts",
+      "drivers": 200,
+      "accounts": 201,
+      "objects": 0,
+      "reserve_drops": 201000000,
+      "add_one": 2,
+      "remove_one": 1
+    },
+    {
+      "structure": "roster-keys",
+      "drivers": 1,
+      "accounts": 1,
+      "objects": 0,
+      "reserve_drops": 1000000,
+      "add_one": 1,
+      "remove_one": 1
+    },
+    {
+      "structure": "roster-keys",
+      "drivers": 10,
+      "accounts": 1,
+      "objects": 0,
+      "reserve_drops": 1000000,
+      "add_one": 1,
+      "remove_one": 1
+    },
+    {
+      "structure": "roster-keys",
+      "drivers": 200,
+      "accounts": 1,
+      "objects": 0,
+      "reserve_drops": 1000000,
+      "add_one": 1,
+      "remove_one": 1
+    },
+    {
+      "structure": "signer-list",
+      "drivers": 1,
+      "accounts": 1,
+      "objects": 1,
+      "reserve_drops": 1200000,
+      "add_one": 1,
+      "remove_one": 1
+    },
+    {
+      "structure": "signer-list",
+      "drivers": 10,
+      "accounts": 1,
+      "objects": 1,
+      "reserve_drops": 1200000,
+      "add_one": 1,
+      "remove_one": 1
+    },
+    {
+      "structure": "signer-list",
+      "drivers": 200,
+      "accounts": 7,
+      "objects": 7,
+      "reserve_drops": 8400000,
+      "add_one": 1,
+      "remove_one": 1
+    }
+  ],
+  "steps": [
+    {
+      "step": "a right for a key with no account",
+      "hash": "407A7861349593F3668FEA43E7C172733161EC45A4ACFCEC1BA11A85CB0B202F",
+      "result": "tecNO_TARGET",
+      "fee_drops": 10,
+      "ledger_index": 798424,
+      "link": "https://testnet.xrpl.org/transactions/407A7861349593F3668FEA43E7C172733161EC45A4ACFCEC1BA11A85CB0B202F"
+    },
+    {
+      "step": "carrier delegates one right to Ann",
+      "hash": "9B536CBB2DD36EA28983866AD9C21A58A1A44888B4B02B45EB939C58ECA60C8A",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798426,
+      "link": "https://testnet.xrpl.org/transactions/9B536CBB2DD36EA28983866AD9C21A58A1A44888B4B02B45EB939C58ECA60C8A"
+    },
+    {
+      "step": "Ann's delegated pickup stamp",
+      "hash": "754F241522B80D98D5449405F10FF9AFF797DBAF7832373B7743E2018CE1155E",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798428,
+      "link": "https://testnet.xrpl.org/transactions/754F241522B80D98D5449405F10FF9AFF797DBAF7832373B7743E2018CE1155E"
+    },
+    {
+      "step": "carrier's own stamp, same memo",
+      "hash": "2BCBC89DF633EEC397CF06361BE893A6D627B4CF3B5C02B5835954D8912B3B83",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798431,
+      "link": "https://testnet.xrpl.org/transactions/2BCBC89DF633EEC397CF06361BE893A6D627B4CF3B5C02B5835954D8912B3B83"
+    },
+    {
+      "step": "Ann changes a carrier setting",
+      "hash": "0867F3354F365926CCC4830494D4F93F6DFE635FFC325BAB1AB61F090FC18B62",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798433,
+      "link": "https://testnet.xrpl.org/transactions/0867F3354F365926CCC4830494D4F93F6DFE635FFC325BAB1AB61F090FC18B62"
+    },
+    {
+      "step": "carrier makes a Ticket",
+      "hash": "4FC99B481D7E54C7EFC246F6E7B2DD0AA097BF4E9235BB1C52FF86128AC15186",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798435,
+      "link": "https://testnet.xrpl.org/transactions/4FC99B481D7E54C7EFC246F6E7B2DD0AA097BF4E9235BB1C52FF86128AC15186"
+    },
+    {
+      "step": "Ann uses up the carrier's Ticket",
+      "hash": "8C307B62A904C2D04DDFF30D5CD2FB10CD0139F5AFAD916CA34298473009823D",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798437,
+      "link": "https://testnet.xrpl.org/transactions/8C307B62A904C2D04DDFF30D5CD2FB10CD0139F5AFAD916CA34298473009823D"
+    },
+    {
+      "step": "Ann stamps while a co-sign waits",
+      "hash": "C9585EF1C0C15CF914C6FC66F1516D6213C127E1767CAF327EFF7D2D39379120",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798440,
+      "link": "https://testnet.xrpl.org/transactions/C9585EF1C0C15CF914C6FC66F1516D6213C127E1767CAF327EFF7D2D39379120"
+    },
+    {
+      "step": "the co-sign lands and is hollow",
+      "hash": "97C416A5C4187C2DF733E8BC35CB80AAD00BC19C71F38EB3ABBD4BE6BF3158E2",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 798442,
+      "link": "https://testnet.xrpl.org/transactions/97C416A5C4187C2DF733E8BC35CB80AAD00BC19C71F38EB3ABBD4BE6BF3158E2"
+    },
+    {
+      "step": "carrier stamps its roster",
+      "hash": "79D67419017EB9748C0A42924EB310242001927711117F03154FC3F1FD80133B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798461,
+      "link": "https://testnet.xrpl.org/transactions/79D67419017EB9748C0A42924EB310242001927711117F03154FC3F1FD80133B"
+    },
+    {
+      "step": "dock and Ben co-sign the pickup",
+      "hash": "4A3E04C4CD5A4805D7F3BB6172B6DE325823952D8D45C5B3F0D41679D9B9E331",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 798464,
+      "link": "https://testnet.xrpl.org/transactions/4A3E04C4CD5A4805D7F3BB6172B6DE325823952D8D45C5B3F0D41679D9B9E331"
+    },
+    {
+      "step": "dock stamps the offline delivery",
+      "hash": "4F4BA8509EE9027D23A967A731064AD2AB47A2249D6490E751FC3E26C3C39BFC",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798467,
+      "link": "https://testnet.xrpl.org/transactions/4F4BA8509EE9027D23A967A731064AD2AB47A2249D6490E751FC3E26C3C39BFC"
+    },
+    {
+      "step": "Ann's roster, in the carrier's name",
+      "hash": "05B33104170A665BEC5902138F726AD4AD4CC90F858DE83AAFCE7623F7A5C3B8",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798470,
+      "link": "https://testnet.xrpl.org/transactions/05B33104170A665BEC5902138F726AD4AD4CC90F858DE83AAFCE7623F7A5C3B8"
+    },
+    {
+      "step": "Ben makes three Tickets",
+      "hash": "FB0B2180E398A6F0D9F2F57D1BD7C934977B2382F59862A2069501A088928E2D",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798474,
+      "link": "https://testnet.xrpl.org/transactions/FB0B2180E398A6F0D9F2F57D1BD7C934977B2382F59862A2069501A088928E2D"
+    },
+    {
+      "step": "Ben's departure, signed 2nd",
+      "hash": "DCFABB4731F494F520E861363C4391B661914617B14603619D69FD4986C0CF52",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798476,
+      "link": "https://testnet.xrpl.org/transactions/DCFABB4731F494F520E861363C4391B661914617B14603619D69FD4986C0CF52"
+    },
+    {
+      "step": "Ben's arrival, signed 1st, sent last",
+      "hash": "C73EB0E4D1899624B9493780CE990098CB1DBE9F04CDD6473503DCA0F587E4E8",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798478,
+      "link": "https://testnet.xrpl.org/transactions/C73EB0E4D1899624B9493780CE990098CB1DBE9F04CDD6473503DCA0F587E4E8"
+    },
+    {
+      "step": "carrier revokes Ann's right",
+      "hash": "917E51F8145D058E1C6874E1B02C626019F9CBE081964BC3DBA4E3CC2AA5DBA7",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798481,
+      "link": "https://testnet.xrpl.org/transactions/917E51F8145D058E1C6874E1B02C626019F9CBE081964BC3DBA4E3CC2AA5DBA7"
+    },
+    {
+      "step": "carrier stamps a roster without Ben",
+      "hash": "A5DBA9B5B14C09F877FBC7F25E03646BA405A48471D140555BEEAA667588F8D4",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798492,
+      "link": "https://testnet.xrpl.org/transactions/A5DBA9B5B14C09F877FBC7F25E03646BA405A48471D140555BEEAA667588F8D4"
+    },
+    {
+      "step": "a stamp by Ben's lost phone",
+      "hash": "A0E530641802DAEA1C99F6FE5D10637991D122652547050576E08DA9B93DEA3E",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798495,
+      "link": "https://testnet.xrpl.org/transactions/A0E530641802DAEA1C99F6FE5D10637991D122652547050576E08DA9B93DEA3E"
+    },
+    {
+      "step": "Ben's Ticket stamp, signed before",
+      "hash": "BA5140EDE3946213217B9844FCB16EF15C717EEC9EDCA41CA502A152F73A5C9A",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798497,
+      "link": "https://testnet.xrpl.org/transactions/BA5140EDE3946213217B9844FCB16EF15C717EEC9EDCA41CA502A152F73A5C9A"
+    },
+    {
+      "step": "carrier makes Cal's key a signer",
+      "hash": "8FF3DA29E3EDFA74B43F2A37C43F2CF36E426EEFEDFD992FEAD04CC1645C71CF",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798501,
+      "link": "https://testnet.xrpl.org/transactions/8FF3DA29E3EDFA74B43F2A37C43F2CF36E426EEFEDFD992FEAD04CC1645C71CF"
+    },
+    {
+      "step": "Cal's key pays out the carrier's XRP",
+      "hash": "2E3158057D9D1208BA8D15B7C59A3F1271ED64238EE8F66A5E17180FBA63CFAE",
+      "result": "tesSUCCESS",
+      "fee_drops": 20,
+      "ledger_index": 798503,
+      "link": "https://testnet.xrpl.org/transactions/2E3158057D9D1208BA8D15B7C59A3F1271ED64238EE8F66A5E17180FBA63CFAE"
+    },
+    {
+      "step": "carrier asks for dispatch as well",
+      "hash": "EC30321A7F1D6D2665251AFE26EDEA97656DC16F6E118003AD492A9248B485FA",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 798505,
+      "link": "https://testnet.xrpl.org/transactions/EC30321A7F1D6D2665251AFE26EDEA97656DC16F6E118003AD492A9248B485FA"
+    }
+  ],
+  "checks": [
+    {
+      "check": "a right for a key with no account",
+      "outcome": "refused",
+      "reason": "tecNO_TARGET (in a ledger, fee charged)"
+    },
+    {
+      "check": "Ann's stamp for the carrier",
+      "outcome": "verified",
+      "reason": "stamped for rEkFG17Bd6A2dmxG5w7TF3Uqdgxp2nA9R2 by its delegate rfsBW72S6Mpujw1szqjcqfTZR61SDckfaT at 2026-12-26T03:11:51Z"
+    },
+    {
+      "check": "the same stamp, put to the core as the carrier's own",
+      "outcome": "refused",
+      "reason": "sent by a delegate, rfsBW72S6Mpujw1szqjcqfTZR61SDckfaT, and not signed by rEkFG17Bd6A2dmxG5w7TF3Uqdgxp2nA9R2"
+    },
+    {
+      "check": "the same stamp, said to be Ben's",
+      "outcome": "refused",
+      "reason": "sent by the delegate rfsBW72S6Mpujw1szqjcqfTZR61SDckfaT, not by rPPnmUYbbSjQtRxtBCbF9xprmNRGXmt9Nt"
+    },
+    {
+      "check": "the same stamp, said to be for another carrier",
+      "outcome": "refused",
+      "reason": "in the name of rEkFG17Bd6A2dmxG5w7TF3Uqdgxp2nA9R2, not of rGFHdBER5MivzXNWUeCyNKdEHrLwTmqW8E"
+    },
+    {
+      "check": "the same stamp, as proof of delivery",
+      "outcome": "refused",
+      "reason": "the memo has a different kind"
+    },
+    {
+      "check": "the same stamp, for another job",
+      "outcome": "refused",
+      "reason": "the memo has a different ref"
+    },
+    {
+      "check": "the same stamp, for another record",
+      "outcome": "refused",
+      "reason": "the memo has a different root"
+    },
+    {
+      "check": "a stamp the carrier made itself, said to be Ann's",
+      "outcome": "refused",
+      "reason": "signed by rEkFG17Bd6A2dmxG5w7TF3Uqdgxp2nA9R2 itself, not by a delegate"
+    },
+    {
+      "check": "a stamp that also changed a setting",
+      "outcome": "refused",
+      "reason": "not a plain stamp: it also carries TickSize"
+    },
+    {
+      "check": "the stamp Ann signed on that Ticket",
+      "outcome": "verified",
+      "reason": "stamped for rEkFG17Bd6A2dmxG5w7TF3Uqdgxp2nA9R2 by its delegate rfsBW72S6Mpujw1szqjcqfTZR61SDckfaT at 2026-12-26T03:12:20Z"
+    },
+    {
+      "check": "the co-sign that Ann's stamp got in front of",
+      "outcome": "refused",
+      "reason": "the ledger says tesSUCCESS but the Batch recorded nothing: inner transaction 813343F83253DAC75939E03E144496F88338754EE757EB06896A6D5F612E534B was not found (txnNotFound)"
+    },
+    {
+      "check": "Ann pays out of the carrier's account",
+      "outcome": "refused",
+      "reason": "terNO_DELEGATE_PERMISSION (in no ledger, no fee)"
+    },
+    {
+      "check": "Ann changes a setting she was not given",
+      "outcome": "refused",
+      "reason": "terNO_DELEGATE_PERMISSION (in no ledger, no fee)"
+    },
+    {
+      "check": "Ann sets a new key on the carrier's account",
+      "outcome": "refused",
+      "reason": "temINVALID (in no ledger, no fee)"
+    },
+    {
+      "check": "Ben's pickup, and Ben on the roster",
+      "outcome": "verified",
+      "reason": "co-signed by 2 accounts at 2026-12-26T03:13:42Z, and on the roster of 2026-12-26T03:13:32Z"
+    },
+    {
+      "check": "Cal's offline delivery. Cal has no account",
+      "outcome": "verified",
+      "reason": "signed by 2 parties, on the ledger's clock at 2026-12-26T03:13:52Z, and on the roster of 2026-12-26T03:13:32Z"
+    },
+    {
+      "check": "Ann, by the roster she stamped through delegation",
+      "outcome": "refused",
+      "reason": "not proven to be on the roster of 2026-12-26T03:13:32Z, in force in ledger 798470: field 'carrier' does not match the root"
+    },
+    {
+      "check": "Ben, with Ann's roster on the ledger after his",
+      "outcome": "verified",
+      "reason": "rPPnmUYbbSjQtRxtBCbF9xprmNRGXmt9Nt is on the roster of 2026-12-26T03:13:32Z, in force in ledger 798470"
+    },
+    {
+      "check": "Ann, with Ben's proof",
+      "outcome": "refused",
+      "reason": "the proof is not for rfsBW72S6Mpujw1szqjcqfTZR61SDckfaT"
+    },
+    {
+      "check": "Ben, one ledger before the roster",
+      "outcome": "refused",
+      "reason": "no roster to judge by: rEkFG17Bd6A2dmxG5w7TF3Uqdgxp2nA9R2 had stamped no roster by ledger 798460"
+    },
+    {
+      "check": "Ben, by the dock's roster. It has none",
+      "outcome": "refused",
+      "reason": "no roster to judge by: rGFHdBER5MivzXNWUeCyNKdEHrLwTmqW8E had stamped no roster by ledger 798461"
+    },
+    {
+      "check": "Ben's pickup, said to be Cal's",
+      "outcome": "refused",
+      "reason": "not signed by rNVaAVnJXDCbphEJBX8Cj2HaFJBr76cKzv"
+    },
+    {
+      "check": "Ben's pickup, as proof of delivery",
+      "outcome": "refused",
+      "reason": "the kind is 'pickup', not 'delivery'"
+    },
+    {
+      "check": "Ben's pickup, for another job",
+      "outcome": "refused",
+      "reason": "the ref is 'job-c0cb4571cc14', not 'job-c0cb4571cc14-other'"
+    },
+    {
+      "check": "a Ticket stamp with too short an end",
+      "outcome": "refused",
+      "reason": "tefMAX_LEDGER (in no ledger, no fee)"
+    },
+    {
+      "check": "Ben's arrival stamp",
+      "outcome": "verified",
+      "reason": "stamped by rPPnmUYbbSjQtRxtBCbF9xprmNRGXmt9Nt at 2026-12-26T03:14:30Z, and on the roster of 2026-12-26T03:13:32Z"
+    },
+    {
+      "check": "Ben's departure stamp",
+      "outcome": "verified",
+      "reason": "stamped by rPPnmUYbbSjQtRxtBCbF9xprmNRGXmt9Nt at 2026-12-26T03:14:21Z, and on the roster of 2026-12-26T03:13:32Z"
+    },
+    {
+      "check": "the arrival stamp, sent a second time",
+      "outcome": "refused",
+      "reason": "tefNO_TICKET (in no ledger, no fee)"
+    },
+    {
+      "check": "Ann's stamp from before",
+      "outcome": "verified",
+      "reason": "stamped for rEkFG17Bd6A2dmxG5w7TF3Uqdgxp2nA9R2 by its delegate rfsBW72S6Mpujw1szqjcqfTZR61SDckfaT at 2026-12-26T03:11:51Z"
+    },
+    {
+      "check": "a stamp by Ann's lost phone",
+      "outcome": "refused",
+      "reason": "terNO_DELEGATE_PERMISSION (in no ledger, no fee)"
+    },
+    {
+      "check": "Ben's pickup from before",
+      "outcome": "verified",
+      "reason": "co-signed by 2 accounts at 2026-12-26T03:13:42Z, and on the roster of 2026-12-26T03:13:32Z"
+    },
+    {
+      "check": "Ben's arrival stamp from before",
+      "outcome": "verified",
+      "reason": "stamped by rPPnmUYbbSjQtRxtBCbF9xprmNRGXmt9Nt at 2026-12-26T03:14:30Z, and on the roster of 2026-12-26T03:13:32Z"
+    },
+    {
+      "check": "the stamp by Ben's lost phone",
+      "outcome": "refused",
+      "reason": "signed, but not proven to be on the roster of 2026-12-26T03:15:10Z, in force in ledger 798495: field 'carrier' does not match the root"
+    },
+    {
+      "check": "the stamp Ben signed before and sent after",
+      "outcome": "refused",
+      "reason": "signed, but not proven to be on the roster of 2026-12-26T03:15:10Z, in force in ledger 798497: field 'carrier' does not match the root"
+    },
+    {
+      "check": "Cal's delivery from before, with the proof he had then",
+      "outcome": "verified",
+      "reason": "signed by 2 parties, on the ledger's clock at 2026-12-26T03:13:52Z, and on the roster of 2026-12-26T03:13:32Z"
+    },
+    {
+      "check": "Cal now, with the old proof",
+      "outcome": "refused",
+      "reason": "not proven to be on the roster of 2026-12-26T03:15:10Z, in force in ledger 798497: field 'carrier' does not match the root"
+    },
+    {
+      "check": "Cal now, with a proof from the new roster",
+      "outcome": "verified",
+      "reason": "rNVaAVnJXDCbphEJBX8Cj2HaFJBr76cKzv is on the roster of 2026-12-26T03:15:10Z, in force in ledger 798499"
+    },
+    {
+      "check": "the same payment, once dispatch must sign too",
+      "outcome": "refused",
+      "reason": "tefBAD_QUORUM (in no ledger, no fee)"
+    }
+  ]
+}

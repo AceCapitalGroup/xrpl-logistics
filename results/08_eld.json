@@ -1,0 +1,291 @@
+{
+  "name": "08_eld",
+  "network": "testnet",
+  "note": "Every name, number and document in this run is fake. Not a certified ELD.",
+  "wallets": {
+    "driver": "r4JzpYkDnMvdLRbL5Lzh8evKUnFpyh6dqD",
+    "carrier": "r487gBQ68DDxqqpBdEyRVv6N9XgKwJPKjV",
+    "outsider": "rsmmQ4B1UCmUD8VzWDkbpKcoBZPFFtnifx"
+  },
+  "ref": "eld-4612a843ad87a640dd5c10727f82d31c",
+  "file_bytes": 1497,
+  "versions": [
+    {
+      "root": "fd68b8079c57b8b374ba1b4d879be338843f9e66fb4090f71d70e9449622cd34",
+      "tx": "8DD6870D26D3F1795860A711FA71583B18E6CF6F097AD706A76B208066087BD4",
+      "file_check": "CE15",
+      "file_sha256": "9be92a2ce60f543ebfb9f422572395cb05fcd8490132941a6eb6bcf6c1aa7d3f"
+    },
+    {
+      "root": "a7dc34ddfbddd6443ec9a5f350f750a6be2fc100f74fdab7f53faf401b6b11ae",
+      "tx": "431C5F50060DC4418D5281A4B6538A6390AB86CD438DE9BD281C185BED8B7785",
+      "file_check": "E66E",
+      "file_sha256": "44227999c1e4423c7f02e3fa9e342fb31c3a973f4d8dc27a7cd2a4dc932a7573"
+    },
+    {
+      "root": "5a28ee843f4701b5ea0c4210a2291d4899355f263f01665825b5ed45ec32ee8b",
+      "tx": "949DB85C340E27FDEA0243FCD77116DA3486192F1E2FFC0182FF33A15EA19675",
+      "file_check": "E619",
+      "file_sha256": "673fa8a16c5bf9e27244afae3bbbca6f586a92c63663c6d9fc73ab053949fe88"
+    }
+  ],
+  "steps": [
+    {
+      "step": "version 1: driver stamps",
+      "hash": "8DD6870D26D3F1795860A711FA71583B18E6CF6F097AD706A76B208066087BD4",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 801321,
+      "link": "https://testnet.xrpl.org/transactions/8DD6870D26D3F1795860A711FA71583B18E6CF6F097AD706A76B208066087BD4"
+    },
+    {
+      "step": "version 2: driver + carrier co-sign",
+      "hash": "431C5F50060DC4418D5281A4B6538A6390AB86CD438DE9BD281C185BED8B7785",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 801329,
+      "link": "https://testnet.xrpl.org/transactions/431C5F50060DC4418D5281A4B6538A6390AB86CD438DE9BD281C185BED8B7785"
+    },
+    {
+      "step": "version 3: driver stamps",
+      "hash": "949DB85C340E27FDEA0243FCD77116DA3486192F1E2FFC0182FF33A15EA19675",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 801337,
+      "link": "https://testnet.xrpl.org/transactions/949DB85C340E27FDEA0243FCD77116DA3486192F1E2FFC0182FF33A15EA19675"
+    },
+    {
+      "step": "outsider stamps the driver's record",
+      "hash": "2A50DB698B8281FF846A73BBD9C35122525734D70A1D6A7B96ABFA3BF480DCED",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 801347,
+      "link": "https://testnet.xrpl.org/transactions/2A50DB698B8281FF846A73BBD9C35122525734D70A1D6A7B96ABFA3BF480DCED"
+    },
+    {
+      "step": "second day, version 1",
+      "hash": "7E4192B76DCF18C33C15818F9D4576279240817FA717DEF78B3D137CA3FF19BD",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 801356,
+      "link": "https://testnet.xrpl.org/transactions/7E4192B76DCF18C33C15818F9D4576279240817FA717DEF78B3D137CA3FF19BD"
+    },
+    {
+      "step": "second day: a backdated edit",
+      "hash": "26686DAB8B44F2B1895941D0D5A8C32E28A6F94B9601393454DEAEC10CDC07FA",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 801361,
+      "link": "https://testnet.xrpl.org/transactions/26686DAB8B44F2B1895941D0D5A8C32E28A6F94B9601393454DEAEC10CDC07FA"
+    },
+    {
+      "step": "third day: the real log",
+      "hash": "96992FFC754071D8929CA1DCC7174728AE5DDF1E4438C03BBACC26593231B10F",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 801368,
+      "link": "https://testnet.xrpl.org/transactions/96992FFC754071D8929CA1DCC7174728AE5DDF1E4438C03BBACC26593231B10F"
+    },
+    {
+      "step": "third day: a second set of books",
+      "hash": "85FC65B266952BB72913C0536BC0FAB89D9D853FE80E8E068460092D3A152D36",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 801375,
+      "link": "https://testnet.xrpl.org/transactions/85FC65B266952BB72913C0536BC0FAB89D9D853FE80E8E068460092D3A152D36"
+    },
+    {
+      "step": "private day, version 1",
+      "hash": "BE1F4C7207FFE1114FDC95380CE222ECC4ED276462D7EDF499C804C3436AEA6A",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 801381,
+      "link": "https://testnet.xrpl.org/transactions/BE1F4C7207FFE1114FDC95380CE222ECC4ED276462D7EDF499C804C3436AEA6A"
+    },
+    {
+      "step": "private day, version 2: the driver said no to an edit",
+      "hash": "B1B53B561167C934A5B40D4B95198F224233CD4AB67F63FC16ECBB9A95A7CE55",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 801388,
+      "link": "https://testnet.xrpl.org/transactions/B1B53B561167C934A5B40D4B95198F224233CD4AB67F63FC16ECBB9A95A7CE55"
+    }
+  ],
+  "checks": [
+    {
+      "check": "the file's event, line and file check values",
+      "outcome": "verified",
+      "reason": "24 lines, all three levels of check value agree"
+    },
+    {
+      "check": "version 1, against the ledger",
+      "outcome": "verified",
+      "reason": "1 version(s), the last one stamped 2026-12-26T05:42:31Z, and no other for this day"
+    },
+    {
+      "check": "the driver's look at the proposal",
+      "outcome": "verified",
+      "reason": "nothing erased; 1 event(s) added, 0 replaced, 1 new line(s) in other lists"
+    },
+    {
+      "check": "a proposal that cuts 30 minutes of driving",
+      "outcome": "refused",
+      "reason": "edit refused: driving time that the ELD recorded itself was shortened"
+    },
+    {
+      "check": "the carrier's look at version 2 before approving",
+      "outcome": "verified",
+      "reason": "a co-sign of this record by driver and carrier, and no more"
+    },
+    {
+      "check": "the same request, with a forged file attached",
+      "outcome": "refused",
+      "reason": "this is not the file that was certified: its SHA-256 differs"
+    },
+    {
+      "check": "the driver's look at the Batch that came back",
+      "outcome": "verified",
+      "reason": "nothing but the carrier's approval was added"
+    },
+    {
+      "check": "versions 1 and 2, against the ledger",
+      "outcome": "verified",
+      "reason": "2 version(s), the last one stamped 2026-12-26T05:42:52Z, and no other for this day"
+    },
+    {
+      "check": "all three versions, against the ledger",
+      "outcome": "verified",
+      "reason": "3 version(s), the last one stamped 2026-12-26T05:43:20Z, and no other for this day"
+    },
+    {
+      "check": "date, check value and digest alone",
+      "outcome": "verified",
+      "reason": "the fields as signed by driver at 2026-12-26T05:43:20Z, the latest of 3"
+    },
+    {
+      "check": "the same, with the file handed over",
+      "outcome": "verified",
+      "reason": "the file as signed by driver at 2026-12-26T05:43:20Z, the latest of 3"
+    },
+    {
+      "check": "one digit changed in the file",
+      "outcome": "refused",
+      "reason": "event 16: event check C2, worked out CA; line 19: line check 15, worked out 1D"
+    },
+    {
+      "check": "NOTE: a forged file, 50 minutes hidden, passes the rule's own checks",
+      "outcome": "verified",
+      "reason": "30 lines, all three levels of check value agree"
+    },
+    {
+      "check": "that forged file, shown with the real record",
+      "outcome": "refused",
+      "reason": "version 3: this is not the file that was certified: its SHA-256 differs"
+    },
+    {
+      "check": "that forged file, at the roadside",
+      "outcome": "refused",
+      "reason": "the file handed over is not the one that was certified"
+    },
+    {
+      "check": "version 2 left out",
+      "outcome": "refused",
+      "reason": "version 2: a link is missing: this version names another previous record than the one shown before it"
+    },
+    {
+      "check": "version 3 left out",
+      "outcome": "refused",
+      "reason": "the driver signed 3 record(s) for this day, and the 2 shown are not all of them in order"
+    },
+    {
+      "check": "the records of another day",
+      "outcome": "refused",
+      "reason": "version 1: the record does not hold up: the driver has not certified 2026-12-23"
+    },
+    {
+      "check": "the records under another driver's account",
+      "outcome": "refused",
+      "reason": "version 1: stamped by r4JzpYkDnMvdLRbL5Lzh8evKUnFpyh6dqD, not by rsmmQ4B1UCmUD8VzWDkbpKcoBZPFFtnifx"
+    },
+    {
+      "check": "the co-sign, with another carrier expected",
+      "outcome": "refused",
+      "reason": "version 2: not signed by rsmmQ4B1UCmUD8VzWDkbpKcoBZPFFtnifx"
+    },
+    {
+      "check": "a stamp of version 1 by an outsider",
+      "outcome": "refused",
+      "reason": "version 1: stamped by rsmmQ4B1UCmUD8VzWDkbpKcoBZPFFtnifx, not by r4JzpYkDnMvdLRbL5Lzh8evKUnFpyh6dqD"
+    },
+    {
+      "check": "version 1 at the roadside, after two edits",
+      "outcome": "refused",
+      "reason": "not from the latest of 3 record(s) for this day: field 'date' does not match the root"
+    },
+    {
+      "check": "a fourth field shown",
+      "outcome": "refused",
+      "reason": "the driver must show exactly date, file_check, file_sha256, or date and day_sha256"
+    },
+    {
+      "check": "LIMIT: an honest file, exported again later",
+      "outcome": "refused",
+      "reason": "the file handed over is not the one that was certified"
+    },
+    {
+      "check": "the same fresh export, shown by the day's events instead",
+      "outcome": "verified",
+      "reason": "the day's events as signed by driver at 2026-12-26T05:43:20Z, the latest of 3"
+    },
+    {
+      "check": "a forged file, shown by the day's events",
+      "outcome": "refused",
+      "reason": "the events of this day in the file are not the ones that were certified"
+    },
+    {
+      "check": "an edit that claims to be two hours older",
+      "outcome": "refused",
+      "reason": "version 2: it claims to be certified at 2026-12-26T03:44:12Z, but the version it replaces was stamped only at 2026-12-26T05:44:20Z"
+    },
+    {
+      "check": "the same edit, at the roadside",
+      "outcome": "refused",
+      "reason": "it claims to be certified at 2026-12-26T03:44:12Z, but the version it replaces was stamped only at 2026-12-26T05:44:20Z"
+    },
+    {
+      "check": "the real log, before the other one exists",
+      "outcome": "verified",
+      "reason": "1 version(s), the last one stamped 2026-12-26T05:45:01Z, and no other for this day"
+    },
+    {
+      "check": "the second set of books, shown alone",
+      "outcome": "refused",
+      "reason": "the driver signed 2 record(s) for this day, and the 1 shown are not all of them in order"
+    },
+    {
+      "check": "the real log, now that there are two",
+      "outcome": "refused",
+      "reason": "the driver signed 2 record(s) for this day, and the 1 shown are not all of them in order"
+    },
+    {
+      "check": "the private day, checked with the key",
+      "outcome": "verified",
+      "reason": "1 version(s), the last one stamped 2026-12-26T05:45:50Z, and no other for this day"
+    },
+    {
+      "check": "the same day, checked by somebody without the key",
+      "outcome": "refused",
+      "reason": "version 1: not checked: this record is stamped under a private day key. Ask for it"
+    },
+    {
+      "check": "both versions, with the refusal on record",
+      "outcome": "verified",
+      "reason": "2 version(s), the last one stamped 2026-12-26T05:46:11Z, and no other for this day"
+    },
+    {
+      "check": "the refusal left out",
+      "outcome": "refused",
+      "reason": "the driver signed 2 record(s) for this day, and the 1 shown are not all of them in order"
+    }
+  ]
+}

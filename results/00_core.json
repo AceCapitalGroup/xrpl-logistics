@@ -1,0 +1,256 @@
+{
+  "name": "00_core",
+  "network": "testnet",
+  "note": "Every name, number and document in this run is fake.",
+  "wallets": {
+    "shipper_dock": "rhH9oUJU5L7aPDodLd21vSdNQiaXkMRHeU",
+    "carrier_driver": "r4LGrJxX5veqfgukexg7aTmjD6bmbcQivL",
+    "receiver_dock": "rHKEbwGiSe2MsDA9M49zHv4s2H3twEop6L"
+  },
+  "packet_root": "c316e5811421db30f72c6507652be3cc330684168a606108fcc344e394076cac",
+  "ref": "job-b607843470f3",
+  "disclosed_fields": [
+    "load",
+    "rate"
+  ],
+  "delivery_bundle_digest": "da4a8ae09d8f642996ae0ccf87c0e1e6c3dc76906ac50b331647504c45ab8fdb",
+  "steps": [
+    {
+      "step": "stamp packet root",
+      "hash": "EB5CF8534B75E6D86DD39FA06F56EACFDF284DE526E43D526CE1651A519F8640",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764851,
+      "link": "https://testnet.xrpl.org/transactions/EB5CF8534B75E6D86DD39FA06F56EACFDF284DE526E43D526CE1651A519F8640"
+    },
+    {
+      "step": "tender co-sign, 3 parties",
+      "hash": "E4EDA71842729B877E79FE479FEBC47CC998FEC94E6C1E79F8F8C396AFA16928",
+      "result": "tesSUCCESS",
+      "fee_drops": 70,
+      "ledger_index": 764854,
+      "link": "https://testnet.xrpl.org/transactions/E4EDA71842729B877E79FE479FEBC47CC998FEC94E6C1E79F8F8C396AFA16928"
+    },
+    {
+      "step": "pickup co-sign, 2 parties",
+      "hash": "D3B75A3E1DE2225CAB8188BF18311108A85730A01C9C2BA85E78AFD56CC03FAC",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 764857,
+      "link": "https://testnet.xrpl.org/transactions/D3B75A3E1DE2225CAB8188BF18311108A85730A01C9C2BA85E78AFD56CC03FAC"
+    },
+    {
+      "step": "delivery signatures stamped",
+      "hash": "A4D1207510FC77A69ECCA446869EDEE55C6E28E146277500931C5A98B403825D",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764860,
+      "link": "https://testnet.xrpl.org/transactions/A4D1207510FC77A69ECCA446869EDEE55C6E28E146277500931C5A98B403825D"
+    },
+    {
+      "step": "hollow Batch: tesSUCCESS, no stamps",
+      "hash": "1A79DC67EDFB070C9112CAC64D3A4CE826B115AE983799A19B108391E407AC18",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 764866,
+      "link": "https://testnet.xrpl.org/transactions/1A79DC67EDFB070C9112CAC64D3A4CE826B115AE983799A19B108391E407AC18"
+    },
+    {
+      "step": "receiver delegates one small setting",
+      "hash": "8FA5605A9F6C5F420465AC8EAFABC96C01935E51D4E4988C283254B25B44F927",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764871,
+      "link": "https://testnet.xrpl.org/transactions/8FA5605A9F6C5F420465AC8EAFABC96C01935E51D4E4988C283254B25B44F927"
+    },
+    {
+      "step": "stamp sent by the delegate",
+      "hash": "58F222D99102673CE5027E9911740A0E7EC279275E7943169F399D6F8F97B416",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764873,
+      "link": "https://testnet.xrpl.org/transactions/58F222D99102673CE5027E9911740A0E7EC279275E7943169F399D6F8F97B416"
+    },
+    {
+      "step": "receiver sets a regular key",
+      "hash": "2F9D02575692540FC0633362001F8DBB9577EF44519B2EFF993B88710B303E37",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764875,
+      "link": "https://testnet.xrpl.org/transactions/2F9D02575692540FC0633362001F8DBB9577EF44519B2EFF993B88710B303E37"
+    },
+    {
+      "step": "escrow locked on a code",
+      "hash": "FBE32063E15DC0ECC029AD232336A0ECE86C0B1006AF240CB3937FFD162AC789",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764877,
+      "link": "https://testnet.xrpl.org/transactions/FBE32063E15DC0ECC029AD232336A0ECE86C0B1006AF240CB3937FFD162AC789"
+    },
+    {
+      "step": "escrow opened with the code",
+      "hash": "3CD779FC6CBC0F41093CA3C39B4500022E83CFC71074044925A9AB90EA10AF3D",
+      "result": "tesSUCCESS",
+      "fee_drops": 375,
+      "ledger_index": 764879,
+      "link": "https://testnet.xrpl.org/transactions/3CD779FC6CBC0F41093CA3C39B4500022E83CFC71074044925A9AB90EA10AF3D"
+    }
+  ],
+  "checks": [
+    {
+      "check": "packet root, stamped by the shipper",
+      "outcome": "verified",
+      "reason": "stamped by rhH9oUJU5L7aPDodLd21vSdNQiaXkMRHeU at 2026-12-24T21:15:51Z"
+    },
+    {
+      "check": "tender, co-signed by all three",
+      "outcome": "verified",
+      "reason": "co-signed by 3 accounts at 2026-12-24T21:16:01Z"
+    },
+    {
+      "check": "the driver's look at the Batch before approving it",
+      "outcome": "verified",
+      "reason": "a plain co-sign by 2 accounts"
+    },
+    {
+      "check": "the dock's look at the Batch that came back",
+      "outcome": "verified",
+      "reason": "nothing but the driver's approval was added"
+    },
+    {
+      "check": "pickup, co-signed by dock and driver",
+      "outcome": "verified",
+      "reason": "co-signed by 2 accounts at 2026-12-24T21:16:10Z"
+    },
+    {
+      "check": "the driver's offline signature",
+      "outcome": "verified",
+      "reason": "signed by r4LGrJxX5veqfgukexg7aTmjD6bmbcQivL"
+    },
+    {
+      "check": "the receiver's offline signature",
+      "outcome": "verified",
+      "reason": "signed by rHKEbwGiSe2MsDA9M49zHv4s2H3twEop6L"
+    },
+    {
+      "check": "delivery, signed offline by driver and receiver",
+      "outcome": "verified",
+      "reason": "signed by 2 parties, on the ledger's clock at 2026-12-24T21:16:20Z"
+    },
+    {
+      "check": "load and rate, against the root on the ledger",
+      "outcome": "verified",
+      "reason": "2 field(s) match the root"
+    },
+    {
+      "check": "a changed field value",
+      "outcome": "refused",
+      "reason": "field 'rate' does not match the root"
+    },
+    {
+      "check": "a wrong salt",
+      "outcome": "refused",
+      "reason": "field 'load' does not match the root"
+    },
+    {
+      "check": "a wrong expected account on the stamp",
+      "outcome": "refused",
+      "reason": "stamped by rhH9oUJU5L7aPDodLd21vSdNQiaXkMRHeU, not by r4LGrJxX5veqfgukexg7aTmjD6bmbcQivL"
+    },
+    {
+      "check": "a wrong expected account on the pickup",
+      "outcome": "refused",
+      "reason": "not signed by rHKEbwGiSe2MsDA9M49zHv4s2H3twEop6L"
+    },
+    {
+      "check": "the tender co-sign, offered as proof of pickup",
+      "outcome": "refused",
+      "reason": "the kind is 'tender', not 'pickup'"
+    },
+    {
+      "check": "the pickup co-sign, offered for another job",
+      "outcome": "refused",
+      "reason": "the ref is 'job-b607843470f3', not 'job-b607843470f3-other'"
+    },
+    {
+      "check": "a different root",
+      "outcome": "refused",
+      "reason": "the stamp carries a different root"
+    },
+    {
+      "check": "a detached signature with one byte flipped",
+      "outcome": "refused",
+      "reason": "the signature does not match the body"
+    },
+    {
+      "check": "a short-lived signature, read with no clock",
+      "outcome": "verified",
+      "reason": "signed by r4LGrJxX5veqfgukexg7aTmjD6bmbcQivL"
+    },
+    {
+      "check": "the same signature, once the ledger's clock has passed it",
+      "outcome": "refused",
+      "reason": "expired at 2026-12-24T21:16:26Z"
+    },
+    {
+      "check": "a delivery bundle with a signature missing",
+      "outcome": "refused",
+      "reason": "the signers are not exactly the parties the record names"
+    },
+    {
+      "check": "the delivery signatures, against a stamp that does not name them",
+      "outcome": "refused",
+      "reason": "the stamp is not for this set of signatures"
+    },
+    {
+      "check": "the relayed delivery set, taken for the driver's own stamp",
+      "outcome": "refused",
+      "reason": "r4LGrJxX5veqfgukexg7aTmjD6bmbcQivL only relayed a set of offline signatures: use verify_detached_bundle"
+    },
+    {
+      "check": "a Batch with a payment hidden in it",
+      "outcome": "refused",
+      "reason": "inner transaction 3 is not a plain stamp of this record"
+    },
+    {
+      "check": "a Batch with a memo of its own, outside the stamps",
+      "outcome": "refused",
+      "reason": "the Batch itself carries Memos"
+    },
+    {
+      "check": "a Batch whose approvals would never expire",
+      "outcome": "refused",
+      "reason": "inner transaction 1 has no LastLedgerSequence, so an approval would never expire"
+    },
+    {
+      "check": "submitting a Batch that lands but records nothing",
+      "outcome": "refused",
+      "reason": "Batch 1A79DC67EDFB070C9112CAC64D3A4CE826B115AE983799A19B108391E407AC18 was validated but applied nothing: inner transaction 2ECF1AE1E57A34D68801AD2423D8D401C5AD0F24ADECEBCDF84BA4FE95B2D56F was not found (txnNotFound)"
+    },
+    {
+      "check": "checking that Batch afterwards",
+      "outcome": "refused",
+      "reason": "the ledger says tesSUCCESS but the Batch recorded nothing: inner transaction 2ECF1AE1E57A34D68801AD2423D8D401C5AD0F24ADECEBCDF84BA4FE95B2D56F was not found (txnNotFound)"
+    },
+    {
+      "check": "a stamp in the receiver's name, sent by a delegate",
+      "outcome": "refused",
+      "reason": "sent by a delegate, r4LGrJxX5veqfgukexg7aTmjD6bmbcQivL, and not signed by rHKEbwGiSe2MsDA9M49zHv4s2H3twEop6L"
+    },
+    {
+      "check": "a signature by the receiver's regular key, with the ledger to ask",
+      "outcome": "verified",
+      "reason": "signed by rHKEbwGiSe2MsDA9M49zHv4s2H3twEop6L"
+    },
+    {
+      "check": "the same signature with no ledger to ask",
+      "outcome": "refused",
+      "reason": "the key is not the signer's master key; give a client to look for a regular key"
+    },
+    {
+      "check": "the code, read back from the ledger",
+      "outcome": "verified",
+      "reason": "it is the code that opened the escrow"
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "name": "13_one_load",
+  "network": "testnet",
+  "note": "The token is a test token, worth nothing. Every name, number and document in this run is fake.",
+  "wallets": {
+    "issuer": "rMUq8vgsfAuFoyhYUvUzHJikCVyq9mnPN1",
+    "broker": "rfSYnQDcx5UqAC3RhaBWvYzC5FfAhWE4N4",
+    "carrier": "rpjzuMpmA4wVSwvpb4qptZn2UQdd1kzrRb",
+    "driver": "rhnpV5e2MLjvrovRdt5nwSGd6EpU6c9JLW",
+    "shipper_dock": "r9Mb5tVsBHBiz8miy4nfzRhbmaqT9jr1Hw",
+    "receiver_dock": "r8GfskpRmG1oxtwvoCzUHiftNRiPGNMdx",
+    "stranger": "rhy1XRrRoqm2Eqy7Q7h6n9kz6DE45NrmKp"
+  },
+  "load_file": {
+    "ref": "load-0609cde9b911",
+    "root": "13325602dc3d3dbd048711f0c9e7353da8d5e0cb8716d84e2a69dd15a19b3520",
+    "rate": "1850.00",
+    "terms_shown": {
+      "fields": [
+        {
+          "name": "detention_terms",
+          "value": {
+            "appointment": 851573391,
+            "arrive_by": 851576991,
+            "cap": "40.00",
+            "carrier": "rpjzuMpmA4wVSwvpb4qptZn2UQdd1kzrRb",
+            "currency": "USD",
+            "driver": "rhnpV5e2MLjvrovRdt5nwSGd6EpU6c9JLW",
+            "facility": "r8GfskpRmG1oxtwvoCzUHiftNRiPGNMdx",
+            "free_seconds": 20,
+            "hourly_rate": "1800.00",
+            "issuer": "rMUq8vgsfAuFoyhYUvUzHJikCVyq9mnPN1",
+            "shipper": "rfSYnQDcx5UqAC3RhaBWvYzC5FfAhWE4N4"
+          },
+          "salt": "fb2982bc8e926078d57ef924fb2b7d28",
+          "path": [
+            {
+              "side": "left",
+              "hash": "67b651ee383ef42abc233ebd5872b485e280c109be89e7bac6aef772bde4e202"
+            },
+            {
+              "side": "left",
+              "hash": "a24a6a9a0bf4e854dcad5008a62d853a3703555206ad3ddbd2ceaa5280c4013a"
+            },
+            {
+              "side": "right",
+              "hash": "0462da560e4cd3a5584a110b4ce5368958c6b8e28d5945ecc9d6828d5db2deef"
+            },
+            {
+              "side": "right",
+              "hash": "c9f73a505d4aea699f83707fa091e696880b2b5e6c8a6cfc70aa4d6292326fa3"
+            }
+          ]
+        }
+      ]
+    },
+    "tender_nft": "0001000046A5183611F91387860C867DB34514D953560FF211B213C2000C3327",
+    "tender_tx": "689B8E3E33AF3CD4D5ABBB6C31F7F35777969501BF18717582EEB67803651F74",
+    "driver_shown": {
+      "fields": [
+        {
+          "name": "carrier",
+          "value": "rpjzuMpmA4wVSwvpb4qptZn2UQdd1kzrRb",
+          "salt": "d4f6b6c7e7b45dff6210773fa64cdcbc",
+          "path": [
+            {
+              "side": "right",
+              "hash": "a893e949dbaef97ad6fd9b0907e23f39fb8fedabd7f0ceced4525eccb5c06b67"
+            }
+          ]
+        },
+        {
+          "name": "driver:rhnpV5e2MLjvrovRdt5nwSGd6EpU6c9JLW",
+          "value": true,
+          "salt": "0ab0bd0846d4b20665f29692df361bb6",
+          "path": [
+            {
+              "side": "left",
+              "hash": "c82de06e1414a4805e444d1d748098e899c0892d9cbf82215030e5e1a78453a1"
+            }
+          ]
+        }
+      ]
+    },
+    "lock_tx": "D0809ED95A96C3C9BB9A94D10269C5F946B2666A0FB8942AA903997FBAC4C3DA",
+    "lock_sequence": 799530,
+    "check_tx": "D5EB6560E722CC9C4E0DF6D20031A82D72922D2095E6E0E186C7EE7662F87266",
+    "condition": "A0258020AA95B201B69C2137E2EAB74840D9DEFBDD9F674FB77BDC10BDBBC4D207676811810120",
+    "bill_root": "a52cc1798d119a0ee7a51dfcf866bac0e733ae4cec5898463580bf0f263794fa",
+    "pickup_tx": "5923CEA89084BA802EC73FCBC34928BDBE5145CCADB926D41B1E1B61993E234A",
+    "roadside_shown": {
+      "fields": [
+        {
+          "name": "usdot",
+          "value": "0000000",
+          "salt": "e48aadb02ded6e2509e7d76a07ba89bf",
+          "path": [
+            {
+              "side": "right",
+              "hash": "2b238281f3f69f34e8f73a3331cf11417f91e3a10d81bebc64efefadfb09187f"
+            },
+            {
+              "side": "right",
+              "hash": "435873f85574cbc270394257be1431385c16e205fd95511bbacc94ec5b1df698"
+            },
+            {
+              "side": "left",
+              "hash": "49e84df39c2faecbd31e4c87a72336d7f6f5cfae10942967a50b1bfe86b3e6d6"
+            }
+          ]
+        },
+        {
+          "name": "vin",
+          "value": "TESTVIN0000000000",
+          "salt": "58d5e54dbb4e7deddef751ebba02536c",
+          "path": [
+            {
+              "side": "left",
+              "hash": "4585a20a9653ec66207de54ac85fc5f4d0a148a29e00a9ddf5588ac05933c55c"
+            },
+            {
+              "side": "right",
+              "hash": "435873f85574cbc270394257be1431385c16e205fd95511bbacc94ec5b1df698"
+            },
+            {
+              "side": "left",
+              "hash": "49e84df39c2faecbd31e4c87a72336d7f6f5cfae10942967a50b1bfe86b3e6d6"
+            }
+          ]
+        },
+        {
+          "name": "seal_number",
+          "value": "SEAL-TEST-0013",
+          "salt": "3da39641d44906963c9f228ff7415c35",
+          "path": [
+            {
+              "side": "left",
+              "hash": "80fc238ec0cf77d4d066605889151af62a9f222ebe4fa23bc48c8eba584b3623"
+            },
+            {
+              "side": "right",
+              "hash": "0be7f0bce6db113272160e6934069a74d7bbae55c5a409d53027ecf88f0185c1"
+            },
+            {
+              "side": "left",
+              "hash": "c44cdc2297438a4ce53ff4d40511d15b7f5dbc331db1e2dbdd8e9d315dcaea73"
+            },
+            {
+              "side": "left",
+              "hash": "14a720909e016eac055c9b3a9b8b94d08ea9a36aca5a17f70b3154f074f50446"
+            },
+            {
+              "side": "right",
+              "hash": "ef924226e1f7a92bfe8ee7480a0d6fea82ea1e1728353906bf3cd2df20b7f78f"
+            }
+          ]
+        }
+      ]
+    },
+    "arrive_tx": "253A49CCFC00A4898A2F2F9AFBD367D1549C68C025AF983ED63FF684B5CE6AE1",
+    "depart_tx": "93B275FBA659BBDC04D9320EB4AB8208CCFCF5215AA5BAA96B6C661DDF894A60",
+    "bol_proof": {
+      "pickup_tx": "5923CEA89084BA802EC73FCBC34928BDBE5145CCADB926D41B1E1B61993E234A",
+      "bill": {
+        "fields": [
+          {
+            "name": "bill_type",
+            "value": "straight",
+            "salt": "7eff37835a8d93b3c4fee0728c986ab0",
+            "path": [
+              {
+                "side": "left",
+                "hash": "875ab1094b91665bc2a95e32e5fb898cfee49716cbba8354ae59b45a2939d447"
+              },
+              {
+                "side": "right",
+                "hash": "52317bbb6f031dff33f0d9da55aeb00d47f03ee4bd12b79ba1268b0f3c78e81b"
+              },
+              {
+                "side": "right",
+                "hash": "8e412b70988cf9ca285d547942da4eb3e5773bcc6de43e493eb0cbbfa609081c"
+              },
+              {
+                "side": "right",
+                "hash": "52a607800d00b76d8bfe253a478f3ed018917ceb86e7b65eb70a5f539b6dd2f8"
+              },
+              {
+                "side": "right",
+                "hash": "ef924226e1f7a92bfe8ee7480a0d6fea82ea1e1728353906bf3cd2df20b7f78f"
+              }
+            ]
+          }
+        ]
+      },
+      "delivery_tx": "40EFD5A9EC2C6B2F28F86AE100CC9811FF98E0324B57F12DC7D81A365A6ECDB3",
+      "delivery_root": "1d75576feb3ec73c2661cdf53526abdf466c1c7a04e01cb0fa97b56e22dcef44",
+      "delivery": {
+        "fields": [
+          {
+            "name": "pickup_root",
+            "value": "a52cc1798d119a0ee7a51dfcf866bac0e733ae4cec5898463580bf0f263794fa",
+            "salt": "2d994193b32ce9855b0f65cf51d7e2e8",
+            "path": [
+              {
+                "side": "left",
+                "hash": "023c176bf1caeb7c16e4464156848fee1696522e74a3b872cdbd4b1fcc20dd86"
+              },
+              {
+                "side": "right",
+                "hash": "857eb930839899c4b8c32aa5378f3d925deb6f8071275ac1796b1d78dbbaac95"
+              }
+            ]
+          },
+          {
+            "name": "exceptions",
+            "value": {
+              "clean": false,
+              "damage": 0,
+              "note": "1 carton missing from pallet 7",
+              "seal_match": true,
+              "shortage": 1
+            },
+            "salt": "177e19b0bc8edb4218db3d5b7a3f16c1",
+            "path": [
+              {
+                "side": "right",
+                "hash": "8e30ea4d2298b2c787232fceb45169ae8ad630718839843a32a7ad8b70dd3cd1"
+              },
+              {
+                "side": "right",
+                "hash": "857eb930839899c4b8c32aa5378f3d925deb6f8071275ac1796b1d78dbbaac95"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "pay_tx": "3646B47469C2A5ABF29A05BAA43D7AF8F671C053E025C7E39CA2122E39A669F2",
+    "cash_tx": "CEDDD8CAC27CB1EBAE3E35B6B3A14520D31724C4FE705FF739187D1A37AE3E90"
+  },
+  "measured": {
+    "transactions_for_the_load": 12,
+    "fees_drops_for_the_load": 735,
+    "ledger_seconds_tender_to_last_payment": 141,
+    "linehaul_paid": "1850.00",
+    "detention_paid": "20.00",
+    "delivery_exceptions": {
+      "shortage": 1,
+      "damage": 0,
+      "clean": false
+    },
+    "modules_used": [
+      "tender",
+      "driverkey",
+      "paydelivery",
+      "detention",
+      "bol"
+    ],
+    "modules_not_in_this_run": [
+      "factoring",
+      "identity",
+      "eld",
+      "fuel",
+      "livestock",
+      "roadside",
+      "payee"
+    ]
+  },
+  "findings": [
+    "One ref ties the load together, and the bill of lading carries the rate confirmation's root. The shipper's dock is no party to the rate confirmation, so it signs for that root as a number the carrier gave it.",
+    "Delivery takes two Batches, not one: the co-signed delivery record (bol), then the stamps that release the linehaul (paydelivery). A dock could sign the first and hold back the second.",
+    "The linehaul is locked on the rate confirmation, before pickup. It cannot depend on what the delivery record says, such as a shortage. A claim is settled outside it.",
+    "At the pickup dock the carrier's key and the driver's key both sign the dock's code, and the clerk compares the truck with the rate confirmation. The driver is still tied to the carrier only by the carrier's own published driver list.",
+    "The linehaul lock is public, with its amount. Anyone who knows the carrier's account can read what the broker pays for this load. That includes the shipper's dock.",
+    "Detention is paid from a Check, which is a promise. The linehaul is paid from a lock, which is not. One load carries both kinds of money."
+  ],
+  "steps": [
+    {
+      "step": "issuer sets Default Ripple",
+      "hash": "FCC3AB04DAF18659D4FCA82F05D67D38C63DF573A2D728983599F5989B599DD6",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799538,
+      "link": "https://testnet.xrpl.org/transactions/FCC3AB04DAF18659D4FCA82F05D67D38C63DF573A2D728983599F5989B599DD6"
+    },
+    {
+      "step": "issuer allows locking",
+      "hash": "9939A9B3C0B733E254B26F3AD9D96199EDF8B22F93A853BB6DB86FE434716ED9",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799540,
+      "link": "https://testnet.xrpl.org/transactions/9939A9B3C0B733E254B26F3AD9D96199EDF8B22F93A853BB6DB86FE434716ED9"
+    },
+    {
+      "step": "broker opens a trust line",
+      "hash": "61FD80478A56694F1A6BFC28C875F2DB863847985DDBA6D681958972764E4684",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799542,
+      "link": "https://testnet.xrpl.org/transactions/61FD80478A56694F1A6BFC28C875F2DB863847985DDBA6D681958972764E4684"
+    },
+    {
+      "step": "carrier opens a trust line",
+      "hash": "FD3218FE225D3F1CC1D55724B729A8ADCD3BFC7B2CCCF35B90D70BFC5458B17C",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799544,
+      "link": "https://testnet.xrpl.org/transactions/FD3218FE225D3F1CC1D55724B729A8ADCD3BFC7B2CCCF35B90D70BFC5458B17C"
+    },
+    {
+      "step": "issuer pays the broker 5000",
+      "hash": "FF296B6BED86C1D0D4C533C5CA4FF0B33E39DA7BA3E8A8004909A915C25CCCB3",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799546,
+      "link": "https://testnet.xrpl.org/transactions/FF296B6BED86C1D0D4C533C5CA4FF0B33E39DA7BA3E8A8004909A915C25CCCB3"
+    },
+    {
+      "step": "broker mints and offers the tender",
+      "hash": "1B0F0743B8447547441BB63AA36A78FBBBE7C202A50632782EC7951300ACA255",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799548,
+      "link": "https://testnet.xrpl.org/transactions/1B0F0743B8447547441BB63AA36A78FBBBE7C202A50632782EC7951300ACA255"
+    },
+    {
+      "step": "carrier accepts the tender",
+      "hash": "465D9D7F53E2C20667922192FC29C2B558057BA2725859A2E6A895313ABA68DF",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799550,
+      "link": "https://testnet.xrpl.org/transactions/465D9D7F53E2C20667922192FC29C2B558057BA2725859A2E6A895313ABA68DF"
+    },
+    {
+      "step": "rate confirmation co-signed",
+      "hash": "689B8E3E33AF3CD4D5ABBB6C31F7F35777969501BF18717582EEB67803651F74",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 799553,
+      "link": "https://testnet.xrpl.org/transactions/689B8E3E33AF3CD4D5ABBB6C31F7F35777969501BF18717582EEB67803651F74"
+    },
+    {
+      "step": "carrier publishes its driver list",
+      "hash": "F14E2AC436E746068B08B6CE1C0232ACC83EC7B335C5839F7E66487F5F7D40D9",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799555,
+      "link": "https://testnet.xrpl.org/transactions/F14E2AC436E746068B08B6CE1C0232ACC83EC7B335C5839F7E66487F5F7D40D9"
+    },
+    {
+      "step": "broker locks 1850.00 for the linehaul",
+      "hash": "D0809ED95A96C3C9BB9A94D10269C5F946B2666A0FB8942AA903997FBAC4C3DA",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799557,
+      "link": "https://testnet.xrpl.org/transactions/D0809ED95A96C3C9BB9A94D10269C5F946B2666A0FB8942AA903997FBAC4C3DA"
+    },
+    {
+      "step": "broker writes the detention Check",
+      "hash": "D5EB6560E722CC9C4E0DF6D20031A82D72922D2095E6E0E186C7EE7662F87266",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799559,
+      "link": "https://testnet.xrpl.org/transactions/D5EB6560E722CC9C4E0DF6D20031A82D72922D2095E6E0E186C7EE7662F87266"
+    },
+    {
+      "step": "pickup: bill of lading co-signed",
+      "hash": "5923CEA89084BA802EC73FCBC34928BDBE5145CCADB926D41B1E1B61993E234A",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 799566,
+      "link": "https://testnet.xrpl.org/transactions/5923CEA89084BA802EC73FCBC34928BDBE5145CCADB926D41B1E1B61993E234A"
+    },
+    {
+      "step": "arrival co-signed",
+      "hash": "253A49CCFC00A4898A2F2F9AFBD367D1549C68C025AF983ED63FF684B5CE6AE1",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 799569,
+      "link": "https://testnet.xrpl.org/transactions/253A49CCFC00A4898A2F2F9AFBD367D1549C68C025AF983ED63FF684B5CE6AE1"
+    },
+    {
+      "step": "delivery record co-signed",
+      "hash": "40EFD5A9EC2C6B2F28F86AE100CC9811FF98E0324B57F12DC7D81A365A6ECDB3",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 799572,
+      "link": "https://testnet.xrpl.org/transactions/40EFD5A9EC2C6B2F28F86AE100CC9811FF98E0324B57F12DC7D81A365A6ECDB3"
+    },
+    {
+      "step": "departure co-signed",
+      "hash": "93B275FBA659BBDC04D9320EB4AB8208CCFCF5215AA5BAA96B6C661DDF894A60",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 799587,
+      "link": "https://testnet.xrpl.org/transactions/93B275FBA659BBDC04D9320EB4AB8208CCFCF5215AA5BAA96B6C661DDF894A60"
+    },
+    {
+      "step": "Batch: two delivery stamps and the linehaul",
+      "hash": "3646B47469C2A5ABF29A05BAA43D7AF8F671C053E025C7E39CA2122E39A669F2",
+      "result": "tesSUCCESS",
+      "fee_drops": 425,
+      "ledger_index": 799590,
+      "link": "https://testnet.xrpl.org/transactions/3646B47469C2A5ABF29A05BAA43D7AF8F671C053E025C7E39CA2122E39A669F2"
+    },
+    {
+      "step": "carrier cashes 20.00 of the Check",
+      "hash": "CEDDD8CAC27CB1EBAE3E35B6B3A14520D31724C4FE705FF739187D1A37AE3E90",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 799593,
+      "link": "https://testnet.xrpl.org/transactions/CEDDD8CAC27CB1EBAE3E35B6B3A14520D31724C4FE705FF739187D1A37AE3E90"
+    }
+  ],
+  "checks": [
+    {
+      "check": "the linehaul lock, checked by the carrier",
+      "outcome": "verified",
+      "reason": "1850.00 USD locked until 2026-12-26T05:10:20Z"
+    },
+    {
+      "check": "the detention Check, checked by the carrier",
+      "outcome": "verified",
+      "reason": "a Check for at most 40.00 USD. A promise, not a lock: the shipper holds 3150 now and can cancel it"
+    },
+    {
+      "check": "the carrier, the driver and the truck, checked by the shipper's dock",
+      "outcome": "verified",
+      "reason": "rpjzuMpmA4wVSwvpb4qptZn2UQdd1kzrRb holds the tender as of 2026-12-26T04:10:32Z, co-signed with the broker at 2026-12-26T04:10:12Z. The driver's key is on the carrier's roster, and the truck matches the rate confirmation on trailer_number, truck_vin, usdot"
+    },
+    {
+      "check": "the same answer, with another trailer at the door",
+      "outcome": "refused",
+      "reason": "the trailer_number on the truck is 'TRL-OTHER-0001', and the rate confirmation says 'TRL-TEST-0013'"
+    },
+    {
+      "check": "the carrier's answer, with a stranger driving",
+      "outcome": "refused",
+      "reason": "the driver: the proof is not for rhy1XRrRoqm2Eqy7Q7h6n9kz6DE45NrmKp"
+    },
+    {
+      "check": "a stranger, offered as the carrier's driver",
+      "outcome": "refused",
+      "reason": "the proof is not for rhy1XRrRoqm2Eqy7Q7h6n9kz6DE45NrmKp"
+    },
+    {
+      "check": "USDOT number, VIN and seal, against the signed bill",
+      "outcome": "verified",
+      "reason": "USDOT number, VIN and seal are as signed at pickup, 2026-12-26T04:10:52Z"
+    },
+    {
+      "check": "the driver's look at the delivery Batch",
+      "outcome": "verified",
+      "reason": "two delivery stamps and the release, nothing else"
+    },
+    {
+      "check": "the wait, and what is due",
+      "outcome": "verified",
+      "reason": "co-signed: 60 seconds at the dock, 40 billable, 20.00 USD due"
+    },
+    {
+      "check": "rate confirmation, co-signed by broker and carrier",
+      "outcome": "verified",
+      "reason": "co-signed by 2 accounts at 2026-12-26T04:10:12Z"
+    },
+    {
+      "check": "pickup, by a driver on the carrier's list",
+      "outcome": "verified",
+      "reason": "co-signed by 2 accounts at 2026-12-26T04:10:52Z, and on the roster of 2026-12-26T04:10:20Z"
+    },
+    {
+      "check": "bill of lading, from pickup to delivery",
+      "outcome": "verified",
+      "reason": "picked up 2026-12-26T04:10:52Z, delivered 2026-12-26T04:11:11Z, with exceptions (short 1, damaged 0, seal matches, and a note)"
+    },
+    {
+      "check": "delivery, by a driver on the carrier's list",
+      "outcome": "verified",
+      "reason": "co-signed by 2 accounts at 2026-12-26T04:11:11Z, and on the roster of 2026-12-26T04:10:20Z"
+    },
+    {
+      "check": "delivery stamped and linehaul paid, in one Batch",
+      "outcome": "verified",
+      "reason": "delivery co-signed and 1850.00 USD paid in one ledger at 2026-12-26T04:12:11Z"
+    },
+    {
+      "check": "the wait at the receiver's dock",
+      "outcome": "verified",
+      "reason": "co-signed: 60 seconds at the dock, 40 billable, 20.00 USD due"
+    },
+    {
+      "check": "detention, paid for exactly what was due",
+      "outcome": "verified",
+      "reason": "20.00 USD paid at 2026-12-26T04:12:21Z, exactly what was due"
+    },
+    {
+      "check": "every dollar is with the broker or the carrier",
+      "outcome": "verified",
+      "reason": "broker 3130, carrier 1870"
+    },
+    {
+      "check": "the pickup, said to be a stranger's",
+      "outcome": "refused",
+      "reason": "not signed by rhy1XRrRoqm2Eqy7Q7h6n9kz6DE45NrmKp"
+    },
+    {
+      "check": "the whole load, offered under another ref",
+      "outcome": "refused",
+      "reason": "the ref is 'load-0609cde9b911', not 'load-0609cde9b911-other'"
+    },
+    {
+      "check": "the pickup co-sign, offered as the delivery",
+      "outcome": "refused",
+      "reason": "delivery: inner transaction 1CACE8C4E3203D3419E38783DA54E2C55054291A6FF98CAA2441352EB9C825AD: the stamp carries a different root"
+    },
+    {
+      "check": "the linehaul, said to be 100 more",
+      "outcome": "refused",
+      "reason": "the amount is {'currency': 'USD', 'issuer': 'rMUq8vgsfAuFoyhYUvUzHJikCVyq9mnPN1', 'value': '1850'}, not the agreed one"
+    },
+    {
+      "check": "the arrival, offered as the departure too",
+      "outcome": "refused",
+      "reason": "depart: the kind is 'arrive', not 'depart'"
+    },
+    {
+      "check": "the rate confirmation co-sign, offered as the pickup",
+      "outcome": "refused",
+      "reason": "inner transaction 1C2D68C0B4E7A6220FE9E1C1A1DC7896B3546AF676AFBC3C6E5FB4D921A80C62: the stamp carries a different root"
+    }
+  ]
+}

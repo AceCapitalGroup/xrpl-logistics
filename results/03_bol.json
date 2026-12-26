@@ -1,0 +1,370 @@
+{
+  "name": "03_bol",
+  "network": "testnet",
+  "note": "Every name, number and document in this run is fake. None of it is a real bill.",
+  "wallets": {
+    "shipper": "rPecLhPzuCm94vAGGQmNj9rWaAKouq7Vhw",
+    "driver": "rhvv9KumonEEu8dyaqGMVUHLVyWj4zGNF5",
+    "receiver": "rGgMHc99Jm3jhfDsQEEnipHM4FbfKz27xE",
+    "carrier": "rpG1B7ZjFZrejDagxevCtEiiD5ZwW9jxzA",
+    "bank": "r9wxQx1ru5DMGrkYcHneEpoit4sEujL65Q",
+    "stranger": "rrh4WfnULX9GmfYor94hVTYAXRqLfvPE1w"
+  },
+  "straight_bill": {
+    "ref": "job-a38790ab47fc",
+    "bill_root": "f8c7cc29f1a8db34c01dd4ccbc0d997a36b492ef899e8d27aa13c31c10eb1cac",
+    "delivery_root": "3683668834eb944a9154b7b4ad03d3657e8cd037a6168e5405008a6e116d85b2",
+    "fees_drops": 100,
+    "roadside_saw": [
+      "usdot",
+      "vin",
+      "seal_number"
+    ]
+  },
+  "order_bill": {
+    "ref": "job-d4ebda9c0f11",
+    "bill_root": "8a7a776832ec90217c4da4a50eb96a233dcbf4ccf0d4a074fce06078b1da7a0a",
+    "delivery_root": "3b1503ba242004f802520aa750f16bc79ea909220b8d224a418b66ce4cae6ffb",
+    "nft_id": "000800000DF840FDC928D99230BE4FFA426CA918A4C4005017B64D46000BA8AB",
+    "chain": [
+      {
+        "event": "issued",
+        "from": null,
+        "to": "rpG1B7ZjFZrejDagxevCtEiiD5ZwW9jxzA",
+        "tx": "E6F5E2045B6E4EF2ADCDB23A9161B1B0E58DE332003016818CC1569192378BBE",
+        "ledger_index": 764094,
+        "tx_index": 4,
+        "time": "2026-12-24T20:35:10Z"
+      },
+      {
+        "event": "endorsed",
+        "from": "rpG1B7ZjFZrejDagxevCtEiiD5ZwW9jxzA",
+        "to": "rPecLhPzuCm94vAGGQmNj9rWaAKouq7Vhw",
+        "tx": "7999EBF7D1C68010E105BDE733FEC1E6CA9CD9BCC043768898B46B75E1145F2F",
+        "ledger_index": 764096,
+        "tx_index": 0,
+        "time": "2026-12-24T20:35:12Z"
+      },
+      {
+        "event": "endorsed",
+        "from": "rPecLhPzuCm94vAGGQmNj9rWaAKouq7Vhw",
+        "to": "r9wxQx1ru5DMGrkYcHneEpoit4sEujL65Q",
+        "tx": "7A21634864DAAD8CFF187780C214D2D297C4084ABDF32792078483902481B371",
+        "ledger_index": 764100,
+        "tx_index": 4,
+        "time": "2026-12-24T20:35:30Z"
+      },
+      {
+        "event": "endorsed",
+        "from": "r9wxQx1ru5DMGrkYcHneEpoit4sEujL65Q",
+        "to": "rGgMHc99Jm3jhfDsQEEnipHM4FbfKz27xE",
+        "tx": "4E262858E9A0F04DBD852EBF456ACCA38A6A1D8D4515666016817E6EC9FA392F",
+        "ledger_index": 764106,
+        "tx_index": 0,
+        "time": "2026-12-24T20:35:50Z"
+      },
+      {
+        "event": "burned",
+        "from": "rGgMHc99Jm3jhfDsQEEnipHM4FbfKz27xE",
+        "to": null,
+        "tx": "A14942983268F85163747F811736DE7643B458789B67827439F4B6484FC8A8C7",
+        "ledger_index": 764126,
+        "tx_index": 5,
+        "time": "2026-12-24T20:37:01Z"
+      }
+    ],
+    "reserve_items": {
+      "carrier, bill offered": 2,
+      "carrier, bill taken": 0,
+      "receiver, holding the bill": 1,
+      "receiver, bill surrendered": 0
+    },
+    "fees_drops": 170,
+    "transactions": 8
+  },
+  "steps": [
+    {
+      "step": "straight: pickup co-sign",
+      "hash": "A43B35B8B3CE4D2CF287BF40678DC28443C01D94FE85F2E2EC13A887E529DAC7",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 764082,
+      "link": "https://testnet.xrpl.org/transactions/A43B35B8B3CE4D2CF287BF40678DC28443C01D94FE85F2E2EC13A887E529DAC7"
+    },
+    {
+      "step": "straight: delivery co-sign",
+      "hash": "01372DFA7D52B5ECCEBA2BE172E42F28EAC4D267EC1158F09BDCC182A497FCC2",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 764084,
+      "link": "https://testnet.xrpl.org/transactions/01372DFA7D52B5ECCEBA2BE172E42F28EAC4D267EC1158F09BDCC182A497FCC2"
+    },
+    {
+      "step": "delivery signed for another bill",
+      "hash": "D7EFA93E0630AD832B7644856996C37686D3B1167FFD225284E499F5063A6D66",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 764088,
+      "link": "https://testnet.xrpl.org/transactions/D7EFA93E0630AD832B7644856996C37686D3B1167FFD225284E499F5063A6D66"
+    },
+    {
+      "step": "order: pickup co-sign",
+      "hash": "B4E7474183B76E26D49D490E2DE9EF090D954D5D9747B0102106925071C9FF27",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 764092,
+      "link": "https://testnet.xrpl.org/transactions/B4E7474183B76E26D49D490E2DE9EF090D954D5D9747B0102106925071C9FF27"
+    },
+    {
+      "step": "order: carrier mints the bill",
+      "hash": "E6F5E2045B6E4EF2ADCDB23A9161B1B0E58DE332003016818CC1569192378BBE",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764094,
+      "link": "https://testnet.xrpl.org/transactions/E6F5E2045B6E4EF2ADCDB23A9161B1B0E58DE332003016818CC1569192378BBE"
+    },
+    {
+      "step": "order: shipper takes it",
+      "hash": "7999EBF7D1C68010E105BDE733FEC1E6CA9CD9BCC043768898B46B75E1145F2F",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764096,
+      "link": "https://testnet.xrpl.org/transactions/7999EBF7D1C68010E105BDE733FEC1E6CA9CD9BCC043768898B46B75E1145F2F"
+    },
+    {
+      "step": "order: shipper endorses to bank",
+      "hash": "FB77025000F4C03AE3B9B898961BB17FB4553D2421256E26F12073EADD9A9C60",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764098,
+      "link": "https://testnet.xrpl.org/transactions/FB77025000F4C03AE3B9B898961BB17FB4553D2421256E26F12073EADD9A9C60"
+    },
+    {
+      "step": "order: bank takes it",
+      "hash": "7A21634864DAAD8CFF187780C214D2D297C4084ABDF32792078483902481B371",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764100,
+      "link": "https://testnet.xrpl.org/transactions/7A21634864DAAD8CFF187780C214D2D297C4084ABDF32792078483902481B371"
+    },
+    {
+      "step": "order: bank endorses to receiver",
+      "hash": "E2E52B630A385615490DCBFEE492A2A6A163AB08D04F1F7FA293757B82ECBAA2",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764102,
+      "link": "https://testnet.xrpl.org/transactions/E2E52B630A385615490DCBFEE492A2A6A163AB08D04F1F7FA293757B82ECBAA2"
+    },
+    {
+      "step": "a stranger takes the bank's offer",
+      "hash": "3D0E6AA383A94A33ECA801F9BEF6DBF538730E0CE401E54424499B6B4A138987",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 764104,
+      "link": "https://testnet.xrpl.org/transactions/3D0E6AA383A94A33ECA801F9BEF6DBF538730E0CE401E54424499B6B4A138987"
+    },
+    {
+      "step": "order: receiver takes it",
+      "hash": "4E262858E9A0F04DBD852EBF456ACCA38A6A1D8D4515666016817E6EC9FA392F",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764106,
+      "link": "https://testnet.xrpl.org/transactions/4E262858E9A0F04DBD852EBF456ACCA38A6A1D8D4515666016817E6EC9FA392F"
+    },
+    {
+      "step": "a past holder endorses it again",
+      "hash": "372ACF2163AD74290C82E9AE7392906D676E28AB27CBD032481E12CB12E8A508",
+      "result": "tecNO_ENTRY",
+      "fee_drops": 10,
+      "ledger_index": 764109,
+      "link": "https://testnet.xrpl.org/transactions/372ACF2163AD74290C82E9AE7392906D676E28AB27CBD032481E12CB12E8A508"
+    },
+    {
+      "step": "the same pickup, signed again",
+      "hash": "DE398A6CF8986FAD43D20C0823B8A1090C87FD7CCDFA39F132C1CBF8A1E337E1",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 764111,
+      "link": "https://testnet.xrpl.org/transactions/DE398A6CF8986FAD43D20C0823B8A1090C87FD7CCDFA39F132C1CBF8A1E337E1"
+    },
+    {
+      "step": "carrier mints a second bill",
+      "hash": "FF84249A0D5DEBD0D1107004F5CC99AC389B5A2CAA8BB74C9377355EA945F61A",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764113,
+      "link": "https://testnet.xrpl.org/transactions/FF84249A0D5DEBD0D1107004F5CC99AC389B5A2CAA8BB74C9377355EA945F61A"
+    },
+    {
+      "step": "release to a stranger: nothing kept",
+      "hash": "23D82D81651CE90CCB32DD241F146DC74B90FFCB7EC010057BAD90F90554B1E9",
+      "result": "tesSUCCESS",
+      "fee_drops": 60,
+      "ledger_index": 764116,
+      "link": "https://testnet.xrpl.org/transactions/23D82D81651CE90CCB32DD241F146DC74B90FFCB7EC010057BAD90F90554B1E9"
+    },
+    {
+      "step": "order bill delivered, not taken up",
+      "hash": "4A218A0E91919699FEA6A397D0F2D186082CEED3F746289341A0A45A8FFA6F19",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 764122,
+      "link": "https://testnet.xrpl.org/transactions/4A218A0E91919699FEA6A397D0F2D186082CEED3F746289341A0A45A8FFA6F19"
+    },
+    {
+      "step": "order: delivery and surrender",
+      "hash": "62ABA4E563E6CE7E736DA98709126DF63EC4D0219F5297A9C297F57F903D495C",
+      "result": "tesSUCCESS",
+      "fee_drops": 60,
+      "ledger_index": 764126,
+      "link": "https://testnet.xrpl.org/transactions/62ABA4E563E6CE7E736DA98709126DF63EC4D0219F5297A9C297F57F903D495C"
+    }
+  ],
+  "checks": [
+    {
+      "check": "pickup, delivery and the link between them",
+      "outcome": "verified",
+      "reason": "picked up 2026-12-24T20:34:22Z, delivered 2026-12-24T20:34:31Z, with exceptions (short 2, damaged 1, seal matches, and a note)"
+    },
+    {
+      "check": "the weight on the bill, changed after signing",
+      "outcome": "refused",
+      "reason": "pickup: inner transaction D87E0B2F8AFA5E23880A9E485CC5ED4A014171A60C659AFC6DEAA95DB263B136: the stamp carries a different root"
+    },
+    {
+      "check": "a delivery that does not show its exceptions",
+      "outcome": "refused",
+      "reason": "the delivery record must show its pickup root and its exceptions"
+    },
+    {
+      "check": "the pickup co-sign, offered as the delivery",
+      "outcome": "refused",
+      "reason": "delivery: inner transaction D87E0B2F8AFA5E23880A9E485CC5ED4A014171A60C659AFC6DEAA95DB263B136: the stamp carries a different root"
+    },
+    {
+      "check": "a delivery record that points at the wrong pickup root",
+      "outcome": "refused",
+      "reason": "the delivery record points at a different pickup root"
+    },
+    {
+      "check": "a delivery signed by someone else than the receiver named",
+      "outcome": "refused",
+      "reason": "delivery: not signed by r9wxQx1ru5DMGrkYcHneEpoit4sEujL65Q"
+    },
+    {
+      "check": "USDOT number, VIN and seal, against the signed root",
+      "outcome": "verified",
+      "reason": "USDOT number, VIN and seal are as signed at pickup, 2026-12-24T20:34:22Z"
+    },
+    {
+      "check": "a different seal on the doors",
+      "outcome": "refused",
+      "reason": "the seal_number on the truck is not the one signed at pickup"
+    },
+    {
+      "check": "a bill rewritten to match that seal",
+      "outcome": "refused",
+      "reason": "field 'usdot' does not match the root"
+    },
+    {
+      "check": "the bank's look at the bill the shipper holds",
+      "outcome": "verified",
+      "reason": "the original order bill, held by rPecLhPzuCm94vAGGQmNj9rWaAKouq7Vhw"
+    },
+    {
+      "check": "a stranger takes the bank's offer",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    },
+    {
+      "check": "the holder at ledger 764096 was the shipper",
+      "outcome": "verified",
+      "reason": "rPecLhPzuCm94vAGGQmNj9rWaAKouq7Vhw held it at ledger 764096"
+    },
+    {
+      "check": "the holder at ledger 764100 was the bank",
+      "outcome": "verified",
+      "reason": "r9wxQx1ru5DMGrkYcHneEpoit4sEujL65Q held it at ledger 764100"
+    },
+    {
+      "check": "the holder at ledger 764106 was the receiver",
+      "outcome": "verified",
+      "reason": "rGgMHc99Jm3jhfDsQEEnipHM4FbfKz27xE held it at ledger 764106"
+    },
+    {
+      "check": "the shipper, said to hold it after passing it on",
+      "outcome": "refused",
+      "reason": "at ledger 764100 the holder was r9wxQx1ru5DMGrkYcHneEpoit4sEujL65Q"
+    },
+    {
+      "check": "a past holder endorses it again",
+      "outcome": "refused",
+      "reason": "tecNO_ENTRY (in a ledger, fee charged)"
+    },
+    {
+      "check": "a second bill for the same freight",
+      "outcome": "refused",
+      "reason": "the order bill is a duplicate: the carrier issued an earlier one for this freight, E6F5E2045B6E4EF2ADCDB23A9161B1B0E58DE332003016818CC1569192378BBE"
+    },
+    {
+      "check": "delivery to someone who does not hold the bill",
+      "outcome": "refused",
+      "reason": "Batch 23D82D81651CE90CCB32DD241F146DC74B90FFCB7EC010057BAD90F90554B1E9 was validated but applied nothing: inner transaction A21E39FE851BF40AC2C7F9E8417083576507D53BD27E8BA2DFD88AEA937E1887 was not found (txnNotFound)"
+    },
+    {
+      "check": "checking that delivery afterwards",
+      "outcome": "refused",
+      "reason": "release: the Batch landed but recorded nothing: inner transaction A21E39FE851BF40AC2C7F9E8417083576507D53BD27E8BA2DFD88AEA937E1887 was not found (txnNotFound)"
+    },
+    {
+      "check": "delivery of an order bill without its surrender",
+      "outcome": "refused",
+      "reason": "release: it holds 2 inner transactions, not 3"
+    },
+    {
+      "check": "the same delivery, passed off as a straight bill",
+      "outcome": "refused",
+      "reason": "the bill is not shown to be a bill of type 'straight'"
+    },
+    {
+      "check": "the receiver's look at the Batch before approving it",
+      "outcome": "verified",
+      "reason": "a delivery co-sign and the surrender of the bill, all or nothing"
+    },
+    {
+      "check": "the same Batch with a payment hidden in it",
+      "outcome": "refused",
+      "reason": "it holds 4 inner transactions, not 3"
+    },
+    {
+      "check": "the same Batch with a memo of its own, outside the stamps",
+      "outcome": "refused",
+      "reason": "the Batch itself carries Memos"
+    },
+    {
+      "check": "a Batch whose approval would be good for much longer",
+      "outcome": "refused",
+      "reason": "it expires at ledger 765124, 1000 from now, and 40 is the most allowed"
+    },
+    {
+      "check": "the driver's look at the Batch that came back",
+      "outcome": "verified",
+      "reason": "nothing but the receiver's approval was added"
+    },
+    {
+      "check": "order bill, from pickup to surrender",
+      "outcome": "verified",
+      "reason": "picked up 2026-12-24T20:35:01Z, delivered 2026-12-24T20:37:01Z, clean"
+    },
+    {
+      "check": "the bill, said to be still out after the surrender",
+      "outcome": "refused",
+      "reason": "at ledger 764126 the holder was nobody"
+    },
+    {
+      "check": "reserve items locked along the way",
+      "outcome": "verified",
+      "reason": "carrier, bill offered: 2, carrier, bill taken: 0, receiver, holding the bill: 1, receiver, bill surrendered: 0"
+    }
+  ]
+}

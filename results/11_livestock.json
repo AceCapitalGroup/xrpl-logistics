@@ -1,0 +1,280 @@
+{
+  "name": "11_livestock",
+  "network": "testnet",
+  "note": "Every name, number and document in this run is fake.",
+  "wallets": {
+    "seller": "r9DTHkBCjYTA8kiGWSey7QN1t7KLeMU6Sv",
+    "driver_a": "rMN51pBpjSDRcDS5PL3LD1ajQi1iGtb5zB",
+    "driver_b": "r9YVS1eajWnuaLKjN8X8JLQATGk4QGSMpR",
+    "receiver": "r9Ls21TNMK4khgMq1C4bL8gN9mfYHzTkPK",
+    "buyer": "rLJeiFGqdu8qmhq2EWVXM6ZsWdNESXeKWd"
+  },
+  "drill_seconds": {
+    "limit": 90,
+    "rest": 30
+  },
+  "hauls": [
+    {
+      "ref": "haul-32a1a7bda177",
+      "load_root": "7a5d09fd9a182cd4485232d1b71731ccb117f927d113e9da9bdaa03ea48e3359",
+      "unload_root": "bdea6e8b77c56570cf62402050f8979607e31317a4369c13ef32069ebcbd3cfb",
+      "numbers": {
+        "head_loaded": "62",
+        "head_received": "61",
+        "dead_on_arrival": "1",
+        "downers": "1",
+        "head_missing": "0",
+        "death_loss_percent": "1.61",
+        "shrink_percent": "4.68",
+        "weight_loss_percent": "6.22"
+      }
+    },
+    {
+      "ref": "haul-c88192219e5a",
+      "load_root": "f44d2f2674eb9e3cf529ac35b3470783df5ba094a03dd79eb41858fb17635a73",
+      "unload_root": "cb5802f20ececa419c4da0add2e46abc8a45afb9cffdc5a6b5d0886a480c75ca",
+      "numbers": {
+        "head_loaded": "60",
+        "head_received": "60",
+        "dead_on_arrival": "0",
+        "downers": "0",
+        "head_missing": "0",
+        "death_loss_percent": "0.00",
+        "shrink_percent": "3.75",
+        "weight_loss_percent": "3.75"
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": "haul A load: seller + driver",
+      "hash": "1004D963F81C96707B1ED79CE7C6A94A946F381DD82463B092D5A1581948F98A",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769868,
+      "link": "https://testnet.xrpl.org/transactions/1004D963F81C96707B1ED79CE7C6A94A946F381DD82463B092D5A1581948F98A"
+    },
+    {
+      "step": "haul A rest starts",
+      "hash": "2078E91877FD53548D9707DF54B236E389475834DE9ECA93425FFB9ED072E9A3",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769870,
+      "link": "https://testnet.xrpl.org/transactions/2078E91877FD53548D9707DF54B236E389475834DE9ECA93425FFB9ED072E9A3"
+    },
+    {
+      "step": "haul B load: seller + driver",
+      "hash": "AF64E28515E6D120FD3A46D06B139014CDDAB6570ADB7A21C717F9A844C5B510",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769873,
+      "link": "https://testnet.xrpl.org/transactions/AF64E28515E6D120FD3A46D06B139014CDDAB6570ADB7A21C717F9A844C5B510"
+    },
+    {
+      "step": "haul B rest starts",
+      "hash": "9C83137E22485DC0D86AABC5AC3694636835FA1AC18E0225347FC1418054489D",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769875,
+      "link": "https://testnet.xrpl.org/transactions/9C83137E22485DC0D86AABC5AC3694636835FA1AC18E0225347FC1418054489D"
+    },
+    {
+      "step": "haul B rest ends too soon",
+      "hash": "1D17EE16972D6EAE63E2091138797BEF66C759DABF014D87B02BC1D465586F36",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769877,
+      "link": "https://testnet.xrpl.org/transactions/1D17EE16972D6EAE63E2091138797BEF66C759DABF014D87B02BC1D465586F36"
+    },
+    {
+      "step": "haul A rest ends",
+      "hash": "F04B67FF70789504042F9B9AC4D6ACF81B4CFBA0085F4DE7EFDFD475F24293ED",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 769885,
+      "link": "https://testnet.xrpl.org/transactions/F04B67FF70789504042F9B9AC4D6ACF81B4CFBA0085F4DE7EFDFD475F24293ED"
+    },
+    {
+      "step": "haul A unload: feedlot + driver",
+      "hash": "2C7169A93435577D48C6578D2017F728198907494710CE3CCFEA813D2DF2ACFA",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769889,
+      "link": "https://testnet.xrpl.org/transactions/2C7169A93435577D48C6578D2017F728198907494710CE3CCFEA813D2DF2ACFA"
+    },
+    {
+      "step": "haul B unload: barn, driver, buyer",
+      "hash": "8164440C8C00AC5B9CA82AAEA91B73954655B936AB451D10C2CE8F0EE9227D7E",
+      "result": "tesSUCCESS",
+      "fee_drops": 70,
+      "ledger_index": 769906,
+      "link": "https://testnet.xrpl.org/transactions/8164440C8C00AC5B9CA82AAEA91B73954655B936AB451D10C2CE8F0EE9227D7E"
+    },
+    {
+      "step": "haul C load: seller + driver",
+      "hash": "1FC8A6A5B9076E8F060CDC4C4DC60B5DCE3BDD477B78464479B1EF1CFBDFD52E",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769919,
+      "link": "https://testnet.xrpl.org/transactions/1FC8A6A5B9076E8F060CDC4C4DC60B5DCE3BDD477B78464479B1EF1CFBDFD52E"
+    },
+    {
+      "step": "haul C unload: signed anyway",
+      "hash": "CC97168AC5B57C2B114599C09FE56122B8111C84381C43BE9A24BEB1BDAA55F0",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769923,
+      "link": "https://testnet.xrpl.org/transactions/CC97168AC5B57C2B114599C09FE56122B8111C84381C43BE9A24BEB1BDAA55F0"
+    },
+    {
+      "step": "haul C second unload: signed anyway",
+      "hash": "37D40B5667E227C3D909386464CDEF3F61CD9507B199B4D3D6877EA1FAC5E9CE",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 769932,
+      "link": "https://testnet.xrpl.org/transactions/37D40B5667E227C3D909386464CDEF3F61CD9507B199B4D3D6877EA1FAC5E9CE"
+    }
+  ],
+  "checks": [
+    {
+      "check": "haul A load: seller + driver: a driver who counted differently",
+      "outcome": "refused",
+      "reason": "the record says head_count 62, and this party counted 61"
+    },
+    {
+      "check": "haul A load: seller + driver: the driver's look before approving",
+      "outcome": "verified",
+      "reason": "the record says what this party counted, and the Batch holds no more. The weights and papers were not compared: read them"
+    },
+    {
+      "check": "haul A load: seller + driver: the Batch that came back",
+      "outcome": "verified",
+      "reason": "nothing but the driver's approval was added"
+    },
+    {
+      "check": "haul A under way, real limits",
+      "outcome": "verified",
+      "reason": "at most 0:00:08 on the truck without a rest of 5:00:00, and the limit is 28:00:00. The driver says the animals are off the truck now"
+    },
+    {
+      "check": "brand inspector: certificate number and head count",
+      "outcome": "verified",
+      "reason": "certificate number and head count are as signed at loading, 2026-12-25T01:40:32Z"
+    },
+    {
+      "check": "brand inspector: another number on the paper",
+      "outcome": "refused",
+      "reason": "brand_certificate_number: signed BRAND-TEST-A, seen BRAND-TEST-X"
+    },
+    {
+      "check": "brand inspector: two more head on the truck",
+      "outcome": "refused",
+      "reason": "head_count: signed 62, seen 64"
+    },
+    {
+      "check": "haul A unload: feedlot + driver: a driver who counted differently",
+      "outcome": "refused",
+      "reason": "the record says downers 1, and this party counted 0"
+    },
+    {
+      "check": "haul A unload: feedlot + driver: the driver's look before approving",
+      "outcome": "verified",
+      "reason": "the record says what this party counted, and the Batch holds no more. The weights and papers were not compared: read them"
+    },
+    {
+      "check": "haul A unload: feedlot + driver: the Batch that came back",
+      "outcome": "verified",
+      "reason": "nothing but the driver's approval was added"
+    },
+    {
+      "check": "haul A, both records",
+      "outcome": "verified",
+      "reason": "62 loaded, 61 alive (1 down), 1 dead, 0 missing; death loss 1.61%, shrink 4.68%"
+    },
+    {
+      "check": "haul B, signed by three",
+      "outcome": "verified",
+      "reason": "60 loaded, 60 alive (0 down), 0 dead, 0 missing; death loss 0.00%, shrink 3.75%"
+    },
+    {
+      "check": "haul A, real limits",
+      "outcome": "verified",
+      "reason": "at most 0:01:08 on the truck without a rest of 5:00:00, and the limit is 28:00:00"
+    },
+    {
+      "check": "haul B, real limits",
+      "outcome": "verified",
+      "reason": "at most 0:01:40 on the truck without a rest of 5:00:00, and the limit is 28:00:00"
+    },
+    {
+      "check": "haul A, drill limits: a full rest",
+      "outcome": "verified",
+      "reason": "at most 0:00:18 on the truck without a rest of 0:00:30, and the limit is 0:01:30"
+    },
+    {
+      "check": "haul B, drill limits: the rest was cut short",
+      "outcome": "refused",
+      "reason": "FLAGGED: 0:01:40 on the truck without a rest of 0:00:30, and the limit is 0:01:30"
+    },
+    {
+      "check": "insurer: counts only",
+      "outcome": "verified",
+      "reason": "62 loaded, 61 alive (1 down), 1 dead, 0 missing; death loss 1.61%, shrink not known without two weights"
+    },
+    {
+      "check": "a head count changed after signing",
+      "outcome": "refused",
+      "reason": "load record: field 'head_count' does not match the root"
+    },
+    {
+      "check": "the dead animal taken out after signing",
+      "outcome": "refused",
+      "reason": "unload record: field 'dead_on_arrival' does not match the root"
+    },
+    {
+      "check": "haul A's records under haul B's ref",
+      "outcome": "refused",
+      "reason": "load record: the ref is 'haul-32a1a7bda177', not 'haul-c88192219e5a'"
+    },
+    {
+      "check": "haul A, where the buyer should have signed",
+      "outcome": "refused",
+      "reason": "unload record: not signed by rLJeiFGqdu8qmhq2EWVXM6ZsWdNESXeKWd"
+    },
+    {
+      "check": "haul B, with the buyer not named",
+      "outcome": "refused",
+      "reason": "unload record: also signed by rLJeiFGqdu8qmhq2EWVXM6ZsWdNESXeKWd, not named here"
+    },
+    {
+      "check": "haul A's load record, offered as the unload record",
+      "outcome": "refused",
+      "reason": "unload record: the kind is 'livestock-load', not 'livestock-unload'"
+    },
+    {
+      "check": "brand inspector: haul A's papers again, for another load",
+      "outcome": "refused",
+      "reason": "the driver has already stamped the unloading of this haul"
+    },
+    {
+      "check": "haul C: asked to sign for the wrong load",
+      "outcome": "refused",
+      "reason": "the unload record points at a different load root"
+    },
+    {
+      "check": "haul C: an unload record with the wrong load root",
+      "outcome": "refused",
+      "reason": "the unload record points at a different load root"
+    },
+    {
+      "check": "haul C: asked to sign a second unload record",
+      "outcome": "refused",
+      "reason": "this haul already has a livestock-unload record"
+    },
+    {
+      "check": "haul C: two unload records for one haul",
+      "outcome": "refused",
+      "reason": "2 livestock-unload records exist for this haul, and there must be one"
+    }
+  ]
+}

@@ -1,0 +1,671 @@
+{
+  "name": "05_factoring",
+  "network": "testnet",
+  "note": "Every name, number and dollar in this run is fake.",
+  "wallets": {
+    "issuer": "rsp8FHkY7BPUmS3v4cUC7765VCnuKHMTeF",
+    "shipper": "rEvBQGqjZH6oMychFG1C7mQ43mVNi9r3RD",
+    "carrier": "rPkQxQ1D9rau2RsZ8TCG3VAx145fwghrMQ",
+    "receiver": "rNvDVcBisKLyGBb6nWczcWBHjbCfqmvkvx",
+    "payer": "r4dScoVQ8WzUfCN1RXezB5JU2pmScvQjFw",
+    "factor_a": "rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK",
+    "factor_b": "rsc8MsA8AKsrrGGuTpKPxTohDfyjZcR7QA",
+    "marketplace": "raX5jK5b4hxEx2VFe7R1tg571fz8U3TX7p"
+  },
+  "invoices": [
+    {
+      "ref": "job-56fe1396b6a9",
+      "invoice_root": "60d31ac09f0c5147487b0162421b4a2d622c2edd37d2198e1fd2034b40a0128d",
+      "nft_id": "00080000F988A689892F8F9F971A1C20E7405E056F6A4C435216E2FF000C3564"
+    },
+    {
+      "ref": "job-10ae43492d39",
+      "invoice_root": "837e8d00716fd8eaea0bb5063cf00e8e7e1732a2d2efe777358569d95946c6bc",
+      "nft_id": "00080000F988A689892F8F9F971A1C20E7405E056F6A4C437FE28501000C3566"
+    },
+    {
+      "ref": "job-9ebcde02cab7",
+      "invoice_root": "b162c8b54c85061efccd617e5673850f70487e8a1a1abe34495bd6a2c76f1c02",
+      "nft_id": "00080000F988A689892F8F9F971A1C20E7405E056F6A4C43ADAE2703000C3568"
+    }
+  ],
+  "steps": [
+    {
+      "step": "issuer sets Default Ripple",
+      "hash": "B82C92CE248DEECF9A6D508485F41EDB53DE186259F20B08AFBBC384481076B8",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800106,
+      "link": "https://testnet.xrpl.org/transactions/B82C92CE248DEECF9A6D508485F41EDB53DE186259F20B08AFBBC384481076B8"
+    },
+    {
+      "step": "issuer allows locking",
+      "hash": "247AB3FBB7AE45B87F10DBFAA795864EF24CB6D939B1717DB15B2870CDB4E3DD",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800108,
+      "link": "https://testnet.xrpl.org/transactions/247AB3FBB7AE45B87F10DBFAA795864EF24CB6D939B1717DB15B2870CDB4E3DD"
+    },
+    {
+      "step": "carrier opens a trust line",
+      "hash": "582AB79A5AC5E3ECDEC3C7821E511274D08B48FBD9B8A882B33CB9CD93943E40",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800110,
+      "link": "https://testnet.xrpl.org/transactions/582AB79A5AC5E3ECDEC3C7821E511274D08B48FBD9B8A882B33CB9CD93943E40"
+    },
+    {
+      "step": "payer opens a trust line",
+      "hash": "7193E3C5D824D74C54CAA9BC5676ECE3618899BFEFCCBE50FA6C4EDED8BFD706",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800112,
+      "link": "https://testnet.xrpl.org/transactions/7193E3C5D824D74C54CAA9BC5676ECE3618899BFEFCCBE50FA6C4EDED8BFD706"
+    },
+    {
+      "step": "factor_a opens a trust line",
+      "hash": "B62B6905BF38D7D5B602D26FC4B49DB065CD9828C3E4C347CFB6C67758E8E14E",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800114,
+      "link": "https://testnet.xrpl.org/transactions/B62B6905BF38D7D5B602D26FC4B49DB065CD9828C3E4C347CFB6C67758E8E14E"
+    },
+    {
+      "step": "factor_b opens a trust line",
+      "hash": "D093747C51C641F65CEA17621D6A0C98EE9E2E9666E7C94B41B4BA77A0CE8734",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800116,
+      "link": "https://testnet.xrpl.org/transactions/D093747C51C641F65CEA17621D6A0C98EE9E2E9666E7C94B41B4BA77A0CE8734"
+    },
+    {
+      "step": "marketplace opens a trust line",
+      "hash": "234B60E9EF46CEB8E3DEBE79363567862E67C0B9478A1A309B671C3B4043D635",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800118,
+      "link": "https://testnet.xrpl.org/transactions/234B60E9EF46CEB8E3DEBE79363567862E67C0B9478A1A309B671C3B4043D635"
+    },
+    {
+      "step": "issuer funds payer with 5000",
+      "hash": "38DCAD541444ED7360DF7C91749B400AAA81D02016D2E2F8324672D8A09BC027",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800120,
+      "link": "https://testnet.xrpl.org/transactions/38DCAD541444ED7360DF7C91749B400AAA81D02016D2E2F8324672D8A09BC027"
+    },
+    {
+      "step": "issuer funds factor_a with 5000",
+      "hash": "B7C560B1FA07E5C1823D9051B19F74CC2EB23F4D12DC947AF7D777F609A9755C",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800122,
+      "link": "https://testnet.xrpl.org/transactions/B7C560B1FA07E5C1823D9051B19F74CC2EB23F4D12DC947AF7D777F609A9755C"
+    },
+    {
+      "step": "issuer funds factor_b with 5000",
+      "hash": "C49A58969D673A39A4888CD8104659B97DBF53A1F8C68643C84F2B146B217539",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800124,
+      "link": "https://testnet.xrpl.org/transactions/C49A58969D673A39A4888CD8104659B97DBF53A1F8C68643C84F2B146B217539"
+    },
+    {
+      "step": "1: pickup co-sign",
+      "hash": "68248651486C3B4A31BAF0C7E5D74E13006454F180F918C51A615774597BC266",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800126,
+      "link": "https://testnet.xrpl.org/transactions/68248651486C3B4A31BAF0C7E5D74E13006454F180F918C51A615774597BC266"
+    },
+    {
+      "step": "carrier stamps a delivery, alone",
+      "hash": "11DA90E6E991FE97FAA38CC7651590A6DF4A05D3F06006123A9D889356C46BB2",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800128,
+      "link": "https://testnet.xrpl.org/transactions/11DA90E6E991FE97FAA38CC7651590A6DF4A05D3F06006123A9D889356C46BB2"
+    },
+    {
+      "step": "1: delivery co-sign",
+      "hash": "CEC4F358CCB29AB39B25714DA72D969D73F062C56FF753E56A1CE9C2FB655507",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800131,
+      "link": "https://testnet.xrpl.org/transactions/CEC4F358CCB29AB39B25714DA72D969D73F062C56FF753E56A1CE9C2FB655507"
+    },
+    {
+      "step": "1: payer approves the invoice",
+      "hash": "962CA63E77EC94B034EA6EC890FF4449577A4EB2022AE04189A86368ABA2013D",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800134,
+      "link": "https://testnet.xrpl.org/transactions/962CA63E77EC94B034EA6EC890FF4449577A4EB2022AE04189A86368ABA2013D"
+    },
+    {
+      "step": "1: carrier mints the invoice NFT",
+      "hash": "B05942EAD0BD02DF2D63A2F0EB0D0BF4CA6A2A40F4889FE6EEAB47AD6EA8529C",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800137,
+      "link": "https://testnet.xrpl.org/transactions/B05942EAD0BD02DF2D63A2F0EB0D0BF4CA6A2A40F4889FE6EEAB47AD6EA8529C"
+    },
+    {
+      "step": "carrier mints a second NFT for it",
+      "hash": "A96837B1D0D719654F343E6FA83F4F804B3467D162141B6063335DD850F5B14A",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800139,
+      "link": "https://testnet.xrpl.org/transactions/A96837B1D0D719654F343E6FA83F4F804B3467D162141B6063335DD850F5B14A"
+    },
+    {
+      "step": "factor A bids 1646.50",
+      "hash": "F5BB0279AC4318842BFC0DD89D6490DDEA0F767F71C0E73D6F8735EF5CC950AA",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800147,
+      "link": "https://testnet.xrpl.org/transactions/F5BB0279AC4318842BFC0DD89D6490DDEA0F767F71C0E73D6F8735EF5CC950AA"
+    },
+    {
+      "step": "factor B bids 1665.00",
+      "hash": "F8476C8BE37273C695D4BAE7C314CE2816C9471CBCCCBB3C62B950154FE2F20F",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800149,
+      "link": "https://testnet.xrpl.org/transactions/F8476C8BE37273C695D4BAE7C314CE2816C9471CBCCCBB3C62B950154FE2F20F"
+    },
+    {
+      "step": "carrier accepts factor B's bid",
+      "hash": "A7F32CE6108DA00A955F0F7F71B5BFBB5E147D7ADA5D950FE95866430E2E3E2B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800151,
+      "link": "https://testnet.xrpl.org/transactions/A7F32CE6108DA00A955F0F7F71B5BFBB5E147D7ADA5D950FE95866430E2E3E2B"
+    },
+    {
+      "step": "carrier offers the sold NFT again",
+      "hash": "A89CB2D79EEFDC478823CB11CD0BA88816F7BC9193750689662A9430130C89D6",
+      "result": "tecNO_ENTRY",
+      "fee_drops": 10,
+      "ledger_index": 800154,
+      "link": "https://testnet.xrpl.org/transactions/A89CB2D79EEFDC478823CB11CD0BA88816F7BC9193750689662A9430130C89D6"
+    },
+    {
+      "step": "carrier takes factor A's bid as well",
+      "hash": "2D70821793BF07F26864B9E9717E97A1B70EE6914E3D3A51F9D4EB27980523DF",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 800156,
+      "link": "https://testnet.xrpl.org/transactions/2D70821793BF07F26864B9E9717E97A1B70EE6914E3D3A51F9D4EB27980523DF"
+    },
+    {
+      "step": "factor B locks a 129.50 reserve",
+      "hash": "A4AF98CBCA38888CEC0A8356B497A829A6B66088DE2D8B67BE97524BD3D8E29D",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800160,
+      "link": "https://testnet.xrpl.org/transactions/A4AF98CBCA38888CEC0A8356B497A829A6B66088DE2D8B67BE97524BD3D8E29D"
+    },
+    {
+      "step": "carrier opens the reserve early",
+      "hash": "2421ACF3D8CC83FBCC1FF55D163D909EA00772DB8E17F4FF941DF9E9D041894F",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 800163,
+      "link": "https://testnet.xrpl.org/transactions/2421ACF3D8CC83FBCC1FF55D163D909EA00772DB8E17F4FF941DF9E9D041894F"
+    },
+    {
+      "step": "notice co-signed, factor B and payer",
+      "hash": "722F91F3C691BC68BAC9F5BF0D45542E85B89CADD14D6B7ADBE4B42A04E1FE37",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800167,
+      "link": "https://testnet.xrpl.org/transactions/722F91F3C691BC68BAC9F5BF0D45542E85B89CADD14D6B7ADBE4B42A04E1FE37"
+    },
+    {
+      "step": "factor B asks 1800",
+      "hash": "FFB67B4435DE0C51D0C09B7C23E113FD4233FF0FBD5FF5F2EAE7A0EDD8C33AA0",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800172,
+      "link": "https://testnet.xrpl.org/transactions/FFB67B4435DE0C51D0C09B7C23E113FD4233FF0FBD5FF5F2EAE7A0EDD8C33AA0"
+    },
+    {
+      "step": "factor A bids 1810",
+      "hash": "F27303B1C4D4C6047DEA095C5C1FF129188DDA55D6B85B7980317782823B77A6",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800174,
+      "link": "https://testnet.xrpl.org/transactions/F27303B1C4D4C6047DEA095C5C1FF129188DDA55D6B85B7980317782823B77A6"
+    },
+    {
+      "step": "marketplace matches them, fee 10",
+      "hash": "D46DF3DBB62069E2A5F7BE5EF65F2EFBB7841A0DE5359B903E13C3D16A565F3A",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800176,
+      "link": "https://testnet.xrpl.org/transactions/D46DF3DBB62069E2A5F7BE5EF65F2EFBB7841A0DE5359B903E13C3D16A565F3A"
+    },
+    {
+      "step": "pay-and-burn with a former owner",
+      "hash": "D6D994D8DD4F607B55FA6C4B588BDE86E83B3B50C0ECC70194C773649CA86C6C",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800185,
+      "link": "https://testnet.xrpl.org/transactions/D6D994D8DD4F607B55FA6C4B588BDE86E83B3B50C0ECC70194C773649CA86C6C"
+    },
+    {
+      "step": "payer looks up the owner and pays",
+      "hash": "FD189953396240ABBFEA33490F8AA88D156EACF76CCF2CE41C20E732E4B2D937",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800196,
+      "link": "https://testnet.xrpl.org/transactions/FD189953396240ABBFEA33490F8AA88D156EACF76CCF2CE41C20E732E4B2D937"
+    },
+    {
+      "step": "2: pickup co-sign",
+      "hash": "51BEF687D1A841CD3FA4D5EDB03AF40CC265222DACAC6ABDEA6F58DF5C47D0BD",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800200,
+      "link": "https://testnet.xrpl.org/transactions/51BEF687D1A841CD3FA4D5EDB03AF40CC265222DACAC6ABDEA6F58DF5C47D0BD"
+    },
+    {
+      "step": "2: delivery co-sign",
+      "hash": "1D69275E2247BD97AC0C527A0BE4011690C6A13D58E7419C71C2A45A934B5147",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800202,
+      "link": "https://testnet.xrpl.org/transactions/1D69275E2247BD97AC0C527A0BE4011690C6A13D58E7419C71C2A45A934B5147"
+    },
+    {
+      "step": "2: payer approves the invoice",
+      "hash": "A1FFE7E6BFC11BC133E8608BC7D743EDA0D4BF894F27C972385A8874BEA31B28",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800205,
+      "link": "https://testnet.xrpl.org/transactions/A1FFE7E6BFC11BC133E8608BC7D743EDA0D4BF894F27C972385A8874BEA31B28"
+    },
+    {
+      "step": "2: carrier mints the invoice NFT",
+      "hash": "74D86DC89E28DF51D22ADB572D217C320AF9877339B736AA8516F08F9170AB63",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800208,
+      "link": "https://testnet.xrpl.org/transactions/74D86DC89E28DF51D22ADB572D217C320AF9877339B736AA8516F08F9170AB63"
+    },
+    {
+      "step": "factor A bids 892.40",
+      "hash": "3FE01B9A62AB2A48716D0D8472C0B2296EB1B4A6AEA69E98F2938248D0411ED8",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800212,
+      "link": "https://testnet.xrpl.org/transactions/3FE01B9A62AB2A48716D0D8472C0B2296EB1B4A6AEA69E98F2938248D0411ED8"
+    },
+    {
+      "step": "carrier accepts factor A's bid",
+      "hash": "27B4735DC387AFA37FFBD51A759A4BD584A7F8B1BDAB5A5FBA42F46CC73E4AEC",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800214,
+      "link": "https://testnet.xrpl.org/transactions/27B4735DC387AFA37FFBD51A759A4BD584A7F8B1BDAB5A5FBA42F46CC73E4AEC"
+    },
+    {
+      "step": "payer pays, factor A burns: Batch",
+      "hash": "754A362A5502B9887A69F55EEF9B3AB07F2DF7CA1CAEBAA9DDF074AC58BC7FE9",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800219,
+      "link": "https://testnet.xrpl.org/transactions/754A362A5502B9887A69F55EEF9B3AB07F2DF7CA1CAEBAA9DDF074AC58BC7FE9"
+    },
+    {
+      "step": "carrier collects the reserve",
+      "hash": "C8952C7552AD2D06FC7E62AAB7C30084862C710C65DC4FAAB7AAB3B389B14762",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800223,
+      "link": "https://testnet.xrpl.org/transactions/C8952C7552AD2D06FC7E62AAB7C30084862C710C65DC4FAAB7AAB3B389B14762"
+    },
+    {
+      "step": "carrier assigns every invoice to factor A",
+      "hash": "25155BCC6CD74C28F33BFA5C35FE68DD3E369AAF59D4F2D8A3BF6A9A1D2CBB36",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800225,
+      "link": "https://testnet.xrpl.org/transactions/25155BCC6CD74C28F33BFA5C35FE68DD3E369AAF59D4F2D8A3BF6A9A1D2CBB36"
+    },
+    {
+      "step": "factor A accepts",
+      "hash": "F765F926C4D0463B44CFD43AB4E8127A7F2A7B1BFA024382877C0166FE131FD4",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800232,
+      "link": "https://testnet.xrpl.org/transactions/F765F926C4D0463B44CFD43AB4E8127A7F2A7B1BFA024382877C0166FE131FD4"
+    },
+    {
+      "step": "3: pickup co-sign",
+      "hash": "C88CF8EDF229EB73251938223AB389A5BCF6A8377528982054E87432E05ED01C",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800240,
+      "link": "https://testnet.xrpl.org/transactions/C88CF8EDF229EB73251938223AB389A5BCF6A8377528982054E87432E05ED01C"
+    },
+    {
+      "step": "3: delivery co-sign",
+      "hash": "0B0BCDF468E27244760B83048FD0C4C6B0474C50E919F8C1FBF5EC463C808BA9",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800242,
+      "link": "https://testnet.xrpl.org/transactions/0B0BCDF468E27244760B83048FD0C4C6B0474C50E919F8C1FBF5EC463C808BA9"
+    },
+    {
+      "step": "3: payer approves the invoice",
+      "hash": "027D84D3DBA36AB64C0A57F2B5DDB81E52BFAAB6BE012D84FEA571C565FD8C7F",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800245,
+      "link": "https://testnet.xrpl.org/transactions/027D84D3DBA36AB64C0A57F2B5DDB81E52BFAAB6BE012D84FEA571C565FD8C7F"
+    },
+    {
+      "step": "3: carrier mints the invoice NFT, and keeps it",
+      "hash": "4100CCB53F4296B85189CD73933C10D50CB7D56016A08F96B8C6D7C82B2DFB38",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800248,
+      "link": "https://testnet.xrpl.org/transactions/4100CCB53F4296B85189CD73933C10D50CB7D56016A08F96B8C6D7C82B2DFB38"
+    },
+    {
+      "step": "3: payer pays whoever is to be paid",
+      "hash": "E96F009CB6E3512AAD7EC8DB9CB0916DFE9B6294514ACDD6FCD9E1543AEF7D6D",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800262,
+      "link": "https://testnet.xrpl.org/transactions/E96F009CB6E3512AAD7EC8DB9CB0916DFE9B6294514ACDD6FCD9E1543AEF7D6D"
+    },
+    {
+      "step": "factor A releases the carrier",
+      "hash": "1E231A0E67C2AE5F9E588B5C22439E88A7A7B547F6DD842ABA3A696E7DD3786C",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800271,
+      "link": "https://testnet.xrpl.org/transactions/1E231A0E67C2AE5F9E588B5C22439E88A7A7B547F6DD842ABA3A696E7DD3786C"
+    }
+  ],
+  "checks": [
+    {
+      "check": "an invoice whose delivery only the carrier signed",
+      "outcome": "refused",
+      "reason": "delivery record: the transaction is not an all-or-nothing Batch"
+    },
+    {
+      "check": "the same invoice, with the pickup offered as proof of delivery",
+      "outcome": "refused",
+      "reason": "delivery record: inner transaction 9ABEAF2E099AF99BE1720528AAA8887CB3361CF2677C00A505FD8FD214EDD60C: the stamp carries a different root"
+    },
+    {
+      "check": "load 1: the payer's check before it approves",
+      "outcome": "verified",
+      "reason": "picked up at 2026-12-26T04:39:52Z, delivered at 2026-12-26T04:40:11Z"
+    },
+    {
+      "check": "no NFT for this invoice yet",
+      "outcome": "verified",
+      "reason": "the carrier never minted one"
+    },
+    {
+      "check": "the registry shows both, in order",
+      "outcome": "verified",
+      "reason": "2 mints found"
+    },
+    {
+      "check": "factor A is offered the second NFT",
+      "outcome": "refused",
+      "reason": "a second NFT for this invoice: the first is 00080000F988A689892F8F9F971A1C20E7405E056F6A4C435216E2FF000C3564"
+    },
+    {
+      "check": "factor A is offered the same invoice with new salts, so with a new root",
+      "outcome": "refused",
+      "reason": "the payer has approved a different invoice for this job"
+    },
+    {
+      "check": "factor A's check before it bids",
+      "outcome": "verified",
+      "reason": "delivered, approved, unpaid, and the first NFT for this invoice, owned by rPkQxQ1D9rau2RsZ8TCG3VAx145fwghrMQ"
+    },
+    {
+      "check": "factor B's check before it bids",
+      "outcome": "verified",
+      "reason": "delivered, approved, unpaid, and the first NFT for this invoice, owned by rPkQxQ1D9rau2RsZ8TCG3VAx145fwghrMQ"
+    },
+    {
+      "check": "the best bid is factor B's",
+      "outcome": "verified",
+      "reason": "1665 from rsc8MsA8AKsrrGGuTpKPxTohDfyjZcR7QA"
+    },
+    {
+      "check": "the dollars moved in the sale",
+      "outcome": "verified",
+      "reason": "carrier +1665, factor_b -1665"
+    },
+    {
+      "check": "and the NFT moved in the same transaction",
+      "outcome": "verified",
+      "reason": "the first NFT for this invoice, owned by rsc8MsA8AKsrrGGuTpKPxTohDfyjZcR7QA"
+    },
+    {
+      "check": "carrier offers the sold NFT again",
+      "outcome": "refused",
+      "reason": "tecNO_ENTRY (in a ledger, fee charged)"
+    },
+    {
+      "check": "carrier takes factor A's bid as well",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    },
+    {
+      "check": "factor A is offered the sold invoice by the carrier",
+      "outcome": "refused",
+      "reason": "the NFT belongs to rsc8MsA8AKsrrGGuTpKPxTohDfyjZcR7QA, not to rPkQxQ1D9rau2RsZ8TCG3VAx145fwghrMQ"
+    },
+    {
+      "check": "the carrier's check of the reserve",
+      "outcome": "verified",
+      "reason": "129.5 USD locked for the carrier until 2026-12-26T04:42:33Z"
+    },
+    {
+      "check": "the same reserve, when 200 was agreed",
+      "outcome": "refused",
+      "reason": "the escrow does not hold the agreed amount"
+    },
+    {
+      "check": "carrier opens the reserve early",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    },
+    {
+      "check": "the payer's check before it signs the notice",
+      "outcome": "verified",
+      "reason": "the first NFT for this invoice, owned by rsc8MsA8AKsrrGGuTpKPxTohDfyjZcR7QA"
+    },
+    {
+      "check": "the notice",
+      "outcome": "verified",
+      "reason": "notice co-signed at 2026-12-26T04:42:02Z"
+    },
+    {
+      "check": "the payer's approval, offered as a notice",
+      "outcome": "refused",
+      "reason": "inner transaction F798621F09B396908C532D8E43A856CB74D759B68C752E5A383160846F71E47B: the stamp carries a different root"
+    },
+    {
+      "check": "factor A's check of factor B's offer",
+      "outcome": "verified",
+      "reason": "delivered, approved, unpaid, and the first NFT for this invoice, owned by rsc8MsA8AKsrrGGuTpKPxTohDfyjZcR7QA"
+    },
+    {
+      "check": "the dollars moved in the match",
+      "outcome": "verified",
+      "reason": "factor_a -1810, factor_b +1800, marketplace +10"
+    },
+    {
+      "check": "factor A owns the NFT now",
+      "outcome": "verified",
+      "reason": "the first NFT for this invoice, owned by rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK"
+    },
+    {
+      "check": "the carrier asks to be paid",
+      "outcome": "refused",
+      "reason": "the NFT belongs to rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK, not to rPkQxQ1D9rau2RsZ8TCG3VAx145fwghrMQ"
+    },
+    {
+      "check": "factor B's notice is genuine",
+      "outcome": "verified",
+      "reason": "notice co-signed at 2026-12-26T04:42:02Z"
+    },
+    {
+      "check": "factor B asks to be paid, and shows that notice",
+      "outcome": "refused",
+      "reason": "the NFT belongs to rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK, not to rsc8MsA8AKsrrGGuTpKPxTohDfyjZcR7QA"
+    },
+    {
+      "check": "paying factor B in a Batch that also burns the NFT",
+      "outcome": "refused",
+      "reason": "factor B has no NFT to burn, so the ledger applied neither half"
+    },
+    {
+      "check": "no dollars moved",
+      "outcome": "verified",
+      "reason": "payer +0, factor_b +0"
+    },
+    {
+      "check": "that Batch, offered as proof of payment",
+      "outcome": "refused",
+      "reason": "nothing was settled: inner transaction 4C6B3902D72932F6A54B45A697B29109CADAC1F12C0B99992EF6F3481850BB15 was not found (txnNotFound)"
+    },
+    {
+      "check": "factor A asks to be paid",
+      "outcome": "verified",
+      "reason": "the first NFT for this invoice, owned by rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK"
+    },
+    {
+      "check": "the payment",
+      "outcome": "verified",
+      "reason": "paid in full to the owner, rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK, at 2026-12-26T04:43:32Z"
+    },
+    {
+      "check": "factor A asks to be paid again",
+      "outcome": "refused",
+      "reason": "the payer has already sent a payment for this invoice"
+    },
+    {
+      "check": "factor A offers the paid invoice to factor B",
+      "outcome": "refused",
+      "reason": "the payer has already sent a payment for this invoice"
+    },
+    {
+      "check": "load 2: the payer's check before it approves",
+      "outcome": "verified",
+      "reason": "picked up at 2026-12-26T04:43:43Z, delivered at 2026-12-26T04:43:51Z"
+    },
+    {
+      "check": "factor A's check before it bids",
+      "outcome": "verified",
+      "reason": "delivered, approved, unpaid, and the first NFT for this invoice, owned by rPkQxQ1D9rau2RsZ8TCG3VAx145fwghrMQ"
+    },
+    {
+      "check": "the payer's check of factor A",
+      "outcome": "verified",
+      "reason": "the first NFT for this invoice, owned by rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK"
+    },
+    {
+      "check": "factor A's look at the Batch before it approves",
+      "outcome": "verified",
+      "reason": "the payment in full and the burn, nothing else"
+    },
+    {
+      "check": "a Batch whose approval would be good for much longer",
+      "outcome": "refused",
+      "reason": "it expires at ledger 801216, 999 from now, and 40 is the most allowed"
+    },
+    {
+      "check": "the settlement",
+      "outcome": "verified",
+      "reason": "paid in full and the NFT burned at 2026-12-26T04:44:42Z"
+    },
+    {
+      "check": "the dollars moved in the Batch",
+      "outcome": "verified",
+      "reason": "payer -920, factor_a +920"
+    },
+    {
+      "check": "the same Batch, offered as payment to factor B",
+      "outcome": "refused",
+      "reason": "the payment in the Batch is not the one agreed"
+    },
+    {
+      "check": "the NFT of the closed invoice, still claimed by factor A",
+      "outcome": "refused",
+      "reason": "the NFT was burned: this invoice is closed"
+    },
+    {
+      "check": "minting the closed invoice again",
+      "outcome": "refused",
+      "reason": "already minted for this invoice: 00080000F988A689892F8F9F971A1C20E7405E056F6A4C437FE28501000C3566"
+    },
+    {
+      "check": "the reserve reached the carrier",
+      "outcome": "verified",
+      "reason": "carrier +129.5"
+    },
+    {
+      "check": "before: is a standing assignment in force?",
+      "outcome": "refused",
+      "reason": "no standing assignment is in force"
+    },
+    {
+      "check": "offered, and not yet accepted",
+      "outcome": "refused",
+      "reason": "no standing assignment is in force"
+    },
+    {
+      "check": "the standing assignment, checked by a payer",
+      "outcome": "verified",
+      "reason": "every invoice of this carrier is assigned to rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK"
+    },
+    {
+      "check": "the carrier assigns everything to factor B as well",
+      "outcome": "refused",
+      "reason": "already assigned to rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK"
+    },
+    {
+      "check": "load 3: the payer's check before it approves",
+      "outcome": "verified",
+      "reason": "picked up at 2026-12-26T04:45:51Z, delivered at 2026-12-26T04:45:53Z"
+    },
+    {
+      "check": "the carrier asks to be paid for its own invoice",
+      "outcome": "refused",
+      "reason": "every invoice of this carrier is assigned to rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK: pay rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK, not rPkQxQ1D9rau2RsZ8TCG3VAx145fwghrMQ"
+    },
+    {
+      "check": "factor B's check before it bids",
+      "outcome": "refused",
+      "reason": "every invoice of this carrier is assigned to rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK"
+    },
+    {
+      "check": "factor A asks to be paid",
+      "outcome": "verified",
+      "reason": "assigned to rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK by the carrier's standing assignment"
+    },
+    {
+      "check": "the payment went to factor A, under the assignment",
+      "outcome": "verified",
+      "reason": "paid in full to the factor under the standing assignment, rETG5ixN23rNtQCPKYC2RT7M8SnNQRbbBK, at 2026-12-26T04:47:01Z"
+    },
+    {
+      "check": "after the release: is a standing assignment in force?",
+      "outcome": "refused",
+      "reason": "no standing assignment is in force"
+    }
+  ]
+}

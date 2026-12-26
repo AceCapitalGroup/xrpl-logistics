@@ -1,0 +1,639 @@
+{
+  "name": "06_identity",
+  "network": "testnet",
+  "note": "Every name, number and document in this run is fake.",
+  "wallets": {
+    "carrier": "rpwjiHnWtcFdteuHg3YegE6yNCZfLBGByb",
+    "broker": "rw76gbELcoAJPptMmknTA5pNFjDjzttxzr",
+    "outsider": "rN78gFK4wqKzhavzFXExwSt2p6r3B2RAGC",
+    "insurer": "rEAUyYDhhubLDCkbPE2r7SPWUidbHD1dmb",
+    "authority": "rUHHAGx1djJrQudgwbZAAVCVE1RrRcjoPJ",
+    "factor": "rJWEg2Keq3QHVgVFnep8NakjT7G8QGY81Y",
+    "surety": "rU39EQPVz75zp2J4kc94RqQXLVxutCqHgv"
+  },
+  "domain_id": "B977691FA28E9CE04C0C26BC7F045749C0869F7E9B9930002C914618DAA21C38",
+  "tender_ref": "load-15951c06c106",
+  "tender_root": "1e699eb042ba13fb30e540c73336fbe6100f75de865f555ff645dee01220d5c5",
+  "tender_ledger": 800623,
+  "authority_deleted_in_ledger": 800626,
+  "result_codes": {
+    "the carrier pays, showing both credentials": "tesSUCCESS",
+    "the carrier pays and shows no credential": "tecNO_PERMISSION",
+    "the carrier pays and shows one of the two": "tecNO_PERMISSION",
+    "the carrier pays and shows one too many": "tecNO_PERMISSION",
+    "the outsider pays with nothing to show": "tecNO_PERMISSION",
+    "the outsider pays and shows the carrier's credentials": "tecBAD_CREDENTIALS",
+    "the carrier pays and shows a deleted credential": "tecBAD_CREDENTIALS",
+    "a payment that shows an expired credential": "tecEXPIRED"
+  },
+  "objects_owned": {
+    "insurer, credential not yet accepted": 1,
+    "insurer, credential accepted": 0,
+    "broker, with both gates": 2,
+    "carrier, with three credentials and a DID": 4,
+    "carrier, with everything taken apart": 0
+  },
+  "public_fields": {
+    "Credential": {
+      "CredentialType": "insurer.insured.v1",
+      "Expiration": 859352601,
+      "Flags": 65536,
+      "Issuer": "rEAUyYDhhubLDCkbPE2r7SPWUidbHD1dmb",
+      "IssuerNode": "0",
+      "LedgerEntryType": "Credential",
+      "PreviousTxnID": "3380D891C5C9B4C054D177C179E232280E8C775DF774BDD2EB7E68F3C19845BB",
+      "PreviousTxnLgrSeq": 800580,
+      "Subject": "rpwjiHnWtcFdteuHg3YegE6yNCZfLBGByb",
+      "SubjectNode": "0",
+      "URI": "xrpl-logistics/v1/evidence/ae446908f1d24ebf6d65cb375705c9fa9537a85c0c0eaf1fe1fe3aa85b0ff369",
+      "index": "84C652EC12A4127D8F5D7E0EC9E56B77A7B9DE4DE029C63BBE01B1C8F4FED076"
+    },
+    "DID": {
+      "Account": "rpwjiHnWtcFdteuHg3YegE6yNCZfLBGByb",
+      "Data": "8497E8058B77D1ACB34F754D1519B8C629D099EB83A3D563151E97EFD9BAE469",
+      "Flags": 0,
+      "LedgerEntryType": "DID",
+      "OwnerNode": "0",
+      "PreviousTxnID": "7F3400BB789ECC357AEECC938A3B4528A8ABAB168F83BF87DE00639B33136375",
+      "PreviousTxnLgrSeq": 800620,
+      "URI": "https://example-carrier.example/company-profile.json",
+      "index": "30B1C4EDC63D986DFF83B6750E638C6D300CEF5951A42B1A1F163CD91804648D"
+    }
+  },
+  "steps": [
+    {
+      "step": "insurer issues a credential",
+      "hash": "1CC85EBB3643A39AA20AE6A04B16A92BD414CD6B9EB954423DC25B398B20B91D",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800578,
+      "link": "https://testnet.xrpl.org/transactions/1CC85EBB3643A39AA20AE6A04B16A92BD414CD6B9EB954423DC25B398B20B91D"
+    },
+    {
+      "step": "carrier accepts from the insurer",
+      "hash": "3380D891C5C9B4C054D177C179E232280E8C775DF774BDD2EB7E68F3C19845BB",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800580,
+      "link": "https://testnet.xrpl.org/transactions/3380D891C5C9B4C054D177C179E232280E8C775DF774BDD2EB7E68F3C19845BB"
+    },
+    {
+      "step": "authority issues a credential",
+      "hash": "25CDB78F238E2F36B2F8A2B8C850E3BC74357FB5C5942C130AF81DD4138518C7",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800583,
+      "link": "https://testnet.xrpl.org/transactions/25CDB78F238E2F36B2F8A2B8C850E3BC74357FB5C5942C130AF81DD4138518C7"
+    },
+    {
+      "step": "carrier accepts from the authority",
+      "hash": "84B9B7D5FAD4B300F8B4DCCD636C93A7C9A240B249D5BDD9580A72CAED86A565",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800585,
+      "link": "https://testnet.xrpl.org/transactions/84B9B7D5FAD4B300F8B4DCCD636C93A7C9A240B249D5BDD9580A72CAED86A565"
+    },
+    {
+      "step": "factor issues a credential",
+      "hash": "840D0D31CBC8600D0E1711AAC0E755261C986B1FBB8E16D853D7DDE7F2C8B808",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800587,
+      "link": "https://testnet.xrpl.org/transactions/840D0D31CBC8600D0E1711AAC0E755261C986B1FBB8E16D853D7DDE7F2C8B808"
+    },
+    {
+      "step": "carrier accepts from the factor",
+      "hash": "E70C142844927EBF85708C3A75558F2D68529F859955917EFBF224CAF3E30F8B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800589,
+      "link": "https://testnet.xrpl.org/transactions/E70C142844927EBF85708C3A75558F2D68529F859955917EFBF224CAF3E30F8B"
+    },
+    {
+      "step": "outsider vouches for itself",
+      "hash": "BB84B0F58B6B16D92E06D75BCC69A2D5A35325E0B9C8FA9325F05C4518AD3550",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800596,
+      "link": "https://testnet.xrpl.org/transactions/BB84B0F58B6B16D92E06D75BCC69A2D5A35325E0B9C8FA9325F05C4518AD3550"
+    },
+    {
+      "step": "broker makes a Permissioned Domain",
+      "hash": "28D9E12A1D937C9EF16CBEC954B8F85881F27B8E625EF21964D12664752B5E96",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800598,
+      "link": "https://testnet.xrpl.org/transactions/28D9E12A1D937C9EF16CBEC954B8F85881F27B8E625EF21964D12664752B5E96"
+    },
+    {
+      "step": "broker lists credentials it wants",
+      "hash": "8D5E95AA4232CA7444E0347DAFC22252A60CF51C91F9B3A2C02BCD7B3E2AAD2A",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800601,
+      "link": "https://testnet.xrpl.org/transactions/8D5E95AA4232CA7444E0347DAFC22252A60CF51C91F9B3A2C02BCD7B3E2AAD2A"
+    },
+    {
+      "step": "broker closes its account to others",
+      "hash": "BA4C1B5CFA81816D6E82F83B19AEF75B735C5CD291663F5BAFE0C59DA09E2E13",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800603,
+      "link": "https://testnet.xrpl.org/transactions/BA4C1B5CFA81816D6E82F83B19AEF75B735C5CD291663F5BAFE0C59DA09E2E13"
+    },
+    {
+      "step": "carrier pays, showing both",
+      "hash": "82015E3A55584784140D4121A5DEC6FC07637272DF4DFBAB3BEF87985B088F59",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800605,
+      "link": "https://testnet.xrpl.org/transactions/82015E3A55584784140D4121A5DEC6FC07637272DF4DFBAB3BEF87985B088F59"
+    },
+    {
+      "step": "carrier pays, showing none",
+      "hash": "340FDCC19FE4A7B84F2A5EBC57BD3B292D1E4C8234F9268BACC30549C6361F89",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 800607,
+      "link": "https://testnet.xrpl.org/transactions/340FDCC19FE4A7B84F2A5EBC57BD3B292D1E4C8234F9268BACC30549C6361F89"
+    },
+    {
+      "step": "carrier pays, showing one",
+      "hash": "385C8733B97C56A462D87E4569CEF99CCC28967A4E4EEF951CFEB8F9683D7A89",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 800609,
+      "link": "https://testnet.xrpl.org/transactions/385C8733B97C56A462D87E4569CEF99CCC28967A4E4EEF951CFEB8F9683D7A89"
+    },
+    {
+      "step": "carrier pays, showing three",
+      "hash": "BF75059C8DF43A87CC06A0A59BA45BBE58E36BC4161D40AC128A4AA2066FD942",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 800611,
+      "link": "https://testnet.xrpl.org/transactions/BF75059C8DF43A87CC06A0A59BA45BBE58E36BC4161D40AC128A4AA2066FD942"
+    },
+    {
+      "step": "outsider pays, showing none",
+      "hash": "BC7A4E81A4E65DF53C18CC1F4A81F292E650B31FECAEEC7C05EB8D7D481A2C94",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 800613,
+      "link": "https://testnet.xrpl.org/transactions/BC7A4E81A4E65DF53C18CC1F4A81F292E650B31FECAEEC7C05EB8D7D481A2C94"
+    },
+    {
+      "step": "outsider pays with borrowed IDs",
+      "hash": "A5E095FA4502DD5337BD003C1397FEC19ECF368ED7FC84FD982FE202C45FAEDB",
+      "result": "tecBAD_CREDENTIALS",
+      "fee_drops": 10,
+      "ledger_index": 800615,
+      "link": "https://testnet.xrpl.org/transactions/A5E095FA4502DD5337BD003C1397FEC19ECF368ED7FC84FD982FE202C45FAEDB"
+    },
+    {
+      "step": "carrier names its website",
+      "hash": "3E047735EE10CEE11437F9C048ACE111BEDD67CF086DACDC8CCE2C2459E2CF73",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800617,
+      "link": "https://testnet.xrpl.org/transactions/3E047735EE10CEE11437F9C048ACE111BEDD67CF086DACDC8CCE2C2459E2CF73"
+    },
+    {
+      "step": "carrier sets its DID",
+      "hash": "7F3400BB789ECC357AEECC938A3B4528A8ABAB168F83BF87DE00639B33136375",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800620,
+      "link": "https://testnet.xrpl.org/transactions/7F3400BB789ECC357AEECC938A3B4528A8ABAB168F83BF87DE00639B33136375"
+    },
+    {
+      "step": "tender co-signed",
+      "hash": "097D9033D8CDA0FFF88ABBD58C3D288866DD97BF54EACC8422470B0FF461FA7A",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800623,
+      "link": "https://testnet.xrpl.org/transactions/097D9033D8CDA0FFF88ABBD58C3D288866DD97BF54EACC8422470B0FF461FA7A"
+    },
+    {
+      "step": "authority deletes its credential",
+      "hash": "8577984D3F12B7BE4CF93EC9E466E135944F871102B15278022823EA8025E2D9",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800626,
+      "link": "https://testnet.xrpl.org/transactions/8577984D3F12B7BE4CF93EC9E466E135944F871102B15278022823EA8025E2D9"
+    },
+    {
+      "step": "carrier pays, one ID deleted",
+      "hash": "C5015CB20596889D8D0E015CEBA6A874351B3529E531106480FFB932A23FF0CC",
+      "result": "tecBAD_CREDENTIALS",
+      "fee_drops": 10,
+      "ledger_index": 800633,
+      "link": "https://testnet.xrpl.org/transactions/C5015CB20596889D8D0E015CEBA6A874351B3529E531106480FFB932A23FF0CC"
+    },
+    {
+      "step": "carrier signs one more record",
+      "hash": "F602A2AC2DE51B444680A775BFFB9D05321EA45E29776F946BBF464E86C30E94",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800636,
+      "link": "https://testnet.xrpl.org/transactions/F602A2AC2DE51B444680A775BFFB9D05321EA45E29776F946BBF464E86C30E94"
+    },
+    {
+      "step": "insurer deletes its credential",
+      "hash": "805FA4BEEB89FACE35CAEEE9FD450363D067041BBF93C3AF41762C437E627EF1",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800639,
+      "link": "https://testnet.xrpl.org/transactions/805FA4BEEB89FACE35CAEEE9FD450363D067041BBF93C3AF41762C437E627EF1"
+    },
+    {
+      "step": "factor deletes its credential",
+      "hash": "174C35F7CAD0A912E8DA9FEFD4DD61013E972B4F3E2795944FD68BE6F630D75A",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800642,
+      "link": "https://testnet.xrpl.org/transactions/174C35F7CAD0A912E8DA9FEFD4DD61013E972B4F3E2795944FD68BE6F630D75A"
+    },
+    {
+      "step": "carrier takes its website off",
+      "hash": "5A14BE32F8E4018F87AA6DAE3FF87645EF4D47D70388775EA483322B79F42C4A",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800644,
+      "link": "https://testnet.xrpl.org/transactions/5A14BE32F8E4018F87AA6DAE3FF87645EF4D47D70388775EA483322B79F42C4A"
+    },
+    {
+      "step": "carrier deletes its DID",
+      "hash": "9F2858CA7257C39A5A3E99856849F66237A7FC3F8B405782051E6A426DA2C843",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800646,
+      "link": "https://testnet.xrpl.org/transactions/9F2858CA7257C39A5A3E99856849F66237A7FC3F8B405782051E6A426DA2C843"
+    },
+    {
+      "step": "insurer vouches for 30 seconds",
+      "hash": "774CBC3CE9AFD61A9CD01D56347F11B9DB0B7FFCFAE74845A4C76D40C3A1285B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800649,
+      "link": "https://testnet.xrpl.org/transactions/774CBC3CE9AFD61A9CD01D56347F11B9DB0B7FFCFAE74845A4C76D40C3A1285B"
+    },
+    {
+      "step": "outsider accepts it",
+      "hash": "E0F95C44CB3AFD6488A99FFFF957D55C5C0BE05B43A3D6AD2E9F885E70E88F0B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800651,
+      "link": "https://testnet.xrpl.org/transactions/E0F95C44CB3AFD6488A99FFFF957D55C5C0BE05B43A3D6AD2E9F885E70E88F0B"
+    },
+    {
+      "step": "outsider pays, credential expired",
+      "hash": "4EC347009A4BB41AA7B670D924937B16C936C17E2E5F794CA3838DEABDF767CF",
+      "result": "tecEXPIRED",
+      "fee_drops": 10,
+      "ledger_index": 800664,
+      "link": "https://testnet.xrpl.org/transactions/4EC347009A4BB41AA7B670D924937B16C936C17E2E5F794CA3838DEABDF767CF"
+    },
+    {
+      "step": "broker_authority credential issued to the broker",
+      "hash": "5A92EBD5C0D7AECE2E1FE9A790C25120158DE11F8D6ACBB42DD4826CA8728E8B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800666,
+      "link": "https://testnet.xrpl.org/transactions/5A92EBD5C0D7AECE2E1FE9A790C25120158DE11F8D6ACBB42DD4826CA8728E8B"
+    },
+    {
+      "step": "broker accepts the broker_authority credential",
+      "hash": "79C3E52EB6A33B065E5970CA5F6741179CE6310C975D8DF513DAD17FF9397570",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800668,
+      "link": "https://testnet.xrpl.org/transactions/79C3E52EB6A33B065E5970CA5F6741179CE6310C975D8DF513DAD17FF9397570"
+    },
+    {
+      "step": "bond credential issued to the broker",
+      "hash": "9634C4596C45E84B2EE884B8BE98854F2BDDCE736D925AEB6027A8825A05E5BA",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800670,
+      "link": "https://testnet.xrpl.org/transactions/9634C4596C45E84B2EE884B8BE98854F2BDDCE736D925AEB6027A8825A05E5BA"
+    },
+    {
+      "step": "broker accepts the bond credential",
+      "hash": "CEBE27328BA176D50B0372473270FA5DCEEB3C37FCB7ECD1CADA9FB5CAEC7D97",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800672,
+      "link": "https://testnet.xrpl.org/transactions/CEBE27328BA176D50B0372473270FA5DCEEB3C37FCB7ECD1CADA9FB5CAEC7D97"
+    },
+    {
+      "step": "surety deletes the bond credential",
+      "hash": "5DA42ED8E9D08C730985BC297712EFEB6FDCD84F852FAE072BCBF9FAF7C77F6B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800675,
+      "link": "https://testnet.xrpl.org/transactions/5DA42ED8E9D08C730985BC297712EFEB6FDCD84F852FAE072BCBF9FAF7C77F6B"
+    }
+  ],
+  "checks": [
+    {
+      "check": "the insurer's credential, before the carrier accepts it",
+      "outcome": "refused",
+      "reason": "no good insurer credential in ledger 800578 (rEAUyYDhhubLDCkbPE2r7SPWUidbHD1dmb: issued, but not accepted by the account)"
+    },
+    {
+      "check": "vouched for by the insurer",
+      "outcome": "verified",
+      "reason": "vouched for by insurer as of 2026-12-26T05:03:32Z"
+    },
+    {
+      "check": "vouched for by the authority",
+      "outcome": "verified",
+      "reason": "vouched for by authority as of 2026-12-26T05:03:51Z"
+    },
+    {
+      "check": "vouched for by the factor",
+      "outcome": "verified",
+      "reason": "vouched for by factor as of 2026-12-26T05:04:01Z"
+    },
+    {
+      "check": "all three, right now",
+      "outcome": "verified",
+      "reason": "vouched for by insurer, authority, factor as of 2026-12-26T05:04:12Z"
+    },
+    {
+      "check": "the USDOT number, against the evidence of the insurer",
+      "outcome": "verified",
+      "reason": "1 field(s) match the root"
+    },
+    {
+      "check": "the USDOT number, against the evidence of the authority",
+      "outcome": "verified",
+      "reason": "1 field(s) match the root"
+    },
+    {
+      "check": "the USDOT number, against the evidence of the factor",
+      "outcome": "verified",
+      "reason": "1 field(s) match the root"
+    },
+    {
+      "check": "the carrier on the booking, by USDOT and MC number",
+      "outcome": "verified",
+      "reason": "USDOT number 0000000 and MC 000000, as a carrier, vouched for by insurer, authority, factor as of 2026-12-26T05:04:13Z"
+    },
+    {
+      "check": "a booking with another USDOT number",
+      "outcome": "refused",
+      "reason": "the insurer evidence is about USDOT number 0000000, not 0000001"
+    },
+    {
+      "check": "a booking with another MC number",
+      "outcome": "refused",
+      "reason": "the authority evidence is about MC 000000, not MC 000001"
+    },
+    {
+      "check": "the same number, against evidence it was not in",
+      "outcome": "refused",
+      "reason": "field 'usdot' does not match the root"
+    },
+    {
+      "check": "an outsider that vouches for itself",
+      "outcome": "refused",
+      "reason": "no good insurer credential in ledger 800596 (rEAUyYDhhubLDCkbPE2r7SPWUidbHD1dmb: no such credential)"
+    },
+    {
+      "check": "the same outsider, on a list that names it",
+      "outcome": "refused",
+      "reason": "no good insurer credential in ledger 800596 (rN78gFK4wqKzhavzFXExwSt2p6r3B2RAGC: an account cannot vouch for itself)"
+    },
+    {
+      "check": "the carrier, for a broker that trusts another insurer",
+      "outcome": "refused",
+      "reason": "no good insurer credential in ledger 800596 (rN78gFK4wqKzhavzFXExwSt2p6r3B2RAGC: no such credential)"
+    },
+    {
+      "check": "the carrier, for a broker with an empty list",
+      "outcome": "refused",
+      "reason": "no good insurer credential in ledger 800596 (the list of trusted issuers is empty)"
+    },
+    {
+      "check": "the carrier is a member of the domain",
+      "outcome": "verified",
+      "reason": "a member as of 2026-12-26T05:04:31Z, by saw-authority.carrier.v2"
+    },
+    {
+      "check": "the outsider as a member",
+      "outcome": "refused",
+      "reason": "not a member in ledger 800598: none of the 2 accepted credentials is good"
+    },
+    {
+      "check": "the domain, taken for the outsider's own",
+      "outcome": "refused",
+      "reason": "the domain belongs to rw76gbELcoAJPptMmknTA5pNFjDjzttxzr, not to rN78gFK4wqKzhavzFXExwSt2p6r3B2RAGC"
+    },
+    {
+      "check": "the carrier pays and shows no credential",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION"
+    },
+    {
+      "check": "the carrier pays and shows one of the two",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION"
+    },
+    {
+      "check": "the carrier pays and shows one too many",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION"
+    },
+    {
+      "check": "the outsider pays with nothing to show",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION"
+    },
+    {
+      "check": "the outsider pays and shows the carrier's credentials",
+      "outcome": "refused",
+      "reason": "tecBAD_CREDENTIALS"
+    },
+    {
+      "check": "the account and the site name each other",
+      "outcome": "verified",
+      "reason": "example-carrier.example and the account name each other as of 2026-12-26T05:05:30Z"
+    },
+    {
+      "check": "a file that lists another account",
+      "outcome": "refused",
+      "reason": "the site's file does not list this account"
+    },
+    {
+      "check": "a file that lists the account but names no network",
+      "outcome": "refused",
+      "reason": "the site's file lists this account, but not for testnet"
+    },
+    {
+      "check": "the same file, served from www.",
+      "outcome": "refused",
+      "reason": "the account names 'example-carrier.example', not 'www.example-carrier.example'"
+    },
+    {
+      "check": "an account the file lists, that names no site",
+      "outcome": "refused",
+      "reason": "the account names no website"
+    },
+    {
+      "check": "the profile the DID names",
+      "outcome": "verified",
+      "reason": "the DID names this profile as of 2026-12-26T05:05:40Z"
+    },
+    {
+      "check": "a profile with a changed USDOT number",
+      "outcome": "refused",
+      "reason": "the profile is not the one the DID names"
+    },
+    {
+      "check": "the tender, co-signed by both",
+      "outcome": "verified",
+      "reason": "co-signed by 2 accounts at 2026-12-26T05:05:50Z"
+    },
+    {
+      "check": "the carrier was vouched for when it signed",
+      "outcome": "verified",
+      "reason": "signed at 2026-12-26T05:05:50Z, when the carrier was vouched for by insurer, authority, factor"
+    },
+    {
+      "check": "the authority credential, one ledger before the deletion",
+      "outcome": "verified",
+      "reason": "vouched for by authority as of 2026-12-26T05:05:52Z"
+    },
+    {
+      "check": "the authority credential, in the ledger of the deletion",
+      "outcome": "refused",
+      "reason": "no good authority credential in ledger 800626 (rUHHAGx1djJrQudgwbZAAVCVE1RrRcjoPJ: no such credential)"
+    },
+    {
+      "check": "the carrier, right now",
+      "outcome": "refused",
+      "reason": "no good authority credential in ledger 800630 (rUHHAGx1djJrQudgwbZAAVCVE1RrRcjoPJ: no such credential)"
+    },
+    {
+      "check": "the carrier pays and shows a deleted credential",
+      "outcome": "refused",
+      "reason": "tecBAD_CREDENTIALS"
+    },
+    {
+      "check": "the tender signed before the deletion",
+      "outcome": "verified",
+      "reason": "signed at 2026-12-26T05:05:50Z, when the carrier was vouched for by insurer, authority, factor"
+    },
+    {
+      "check": "that record, as a signature alone",
+      "outcome": "verified",
+      "reason": "stamped by rpwjiHnWtcFdteuHg3YegE6yNCZfLBGByb at 2026-12-26T05:06:30Z"
+    },
+    {
+      "check": "that record, signed after the deletion",
+      "outcome": "refused",
+      "reason": "signed by the carrier, but no good authority credential in ledger 800636 (rUHHAGx1djJrQudgwbZAAVCVE1RrRcjoPJ: no such credential)"
+    },
+    {
+      "check": "a gap: still a member of the domain",
+      "outcome": "verified",
+      "reason": "a member as of 2026-12-26T05:06:30Z, by insurer.insured.v1"
+    },
+    {
+      "check": "a gap: the website link still holds",
+      "outcome": "verified",
+      "reason": "example-carrier.example and the account name each other as of 2026-12-26T05:06:30Z"
+    },
+    {
+      "check": "a gap: the DID still names the profile",
+      "outcome": "verified",
+      "reason": "the DID names this profile as of 2026-12-26T05:06:30Z"
+    },
+    {
+      "check": "the insurer credential, one ledger before the deletion",
+      "outcome": "verified",
+      "reason": "vouched for by insurer as of 2026-12-26T05:06:32Z"
+    },
+    {
+      "check": "the insurer credential, in the ledger of the deletion",
+      "outcome": "refused",
+      "reason": "no good insurer credential in ledger 800639 (rEAUyYDhhubLDCkbPE2r7SPWUidbHD1dmb: no such credential)"
+    },
+    {
+      "check": "a member of the domain, with both credentials gone",
+      "outcome": "refused",
+      "reason": "not a member in ledger 800639: none of the 2 accepted credentials is good"
+    },
+    {
+      "check": "the factor credential, one ledger before the deletion",
+      "outcome": "verified",
+      "reason": "vouched for by factor as of 2026-12-26T05:06:42Z"
+    },
+    {
+      "check": "the factor credential, in the ledger of the deletion",
+      "outcome": "refused",
+      "reason": "no good factor credential in ledger 800642 (rJWEg2Keq3QHVgVFnep8NakjT7G8QGY81Y: no such credential)"
+    },
+    {
+      "check": "the website link, with one side gone",
+      "outcome": "refused",
+      "reason": "the account names no website"
+    },
+    {
+      "check": "the profile, with the DID gone",
+      "outcome": "refused",
+      "reason": "the account has no DID in ledger 800646"
+    },
+    {
+      "check": "the first tender, with nothing left of the binding",
+      "outcome": "verified",
+      "reason": "signed at 2026-12-26T05:05:50Z, when the carrier was vouched for by insurer, authority, factor"
+    },
+    {
+      "check": "the short credential, in time",
+      "outcome": "verified",
+      "reason": "vouched for by insurer as of 2026-12-26T05:07:12Z"
+    },
+    {
+      "check": "the short credential, after its end date",
+      "outcome": "refused",
+      "reason": "no good insurer credential in ledger 800661 (rEAUyYDhhubLDCkbPE2r7SPWUidbHD1dmb: expired at 2026-12-26T05:07:31Z)"
+    },
+    {
+      "check": "a payment that shows an expired credential",
+      "outcome": "refused",
+      "reason": "tecEXPIRED"
+    },
+    {
+      "check": "the short credential, swept away by that failed payment",
+      "outcome": "refused",
+      "reason": "no good insurer credential in ledger 800664 (rEAUyYDhhubLDCkbPE2r7SPWUidbHD1dmb: no such credential)"
+    },
+    {
+      "check": "the broker on the rate confirmation, by USDOT and MC number",
+      "outcome": "verified",
+      "reason": "USDOT number 0000002 and MC 000002, as a broker, vouched for by broker_authority, bond as of 2026-12-26T05:08:20Z"
+    },
+    {
+      "check": "the broker, taken for the carrier's company",
+      "outcome": "refused",
+      "reason": "the broker_authority evidence is about USDOT number 0000002, not 0000000"
+    },
+    {
+      "check": "the broker, with the carrier's MC number",
+      "outcome": "refused",
+      "reason": "the broker_authority evidence is about MC 000002, not MC 000000"
+    },
+    {
+      "check": "the broker, showing nothing of its bond",
+      "outcome": "refused",
+      "reason": "nothing was shown of the evidence behind the bond credential"
+    },
+    {
+      "check": "the broker, in the ledger where its bond credential ends",
+      "outcome": "refused",
+      "reason": "no good bond credential in ledger 800675 (rU39EQPVz75zp2J4kc94RqQXLVxutCqHgv: no such credential)"
+    }
+  ]
+}

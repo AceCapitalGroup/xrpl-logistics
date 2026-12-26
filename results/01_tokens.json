@@ -1,0 +1,184 @@
+{
+  "name": "01_tokens",
+  "network": "testnet",
+  "note": "The token in this run is a test token. It is worth nothing.",
+  "wallets": {
+    "issuer": "rKMYRWXp2K9XrBRqYgjxTd64umYi9ZtNeQ",
+    "broker": "rsE4hBk1eBcRcCnnDeHxjdCXDupgpHE7ec",
+    "carrier": "rfXPYKHjxThGsRh6Z9QgaBHVbX5ZN476Er",
+    "issuer_without_locking": "rf97o6ZvBUA2KdenvL46KxzVTZT6bT7Stf"
+  },
+  "balances": {
+    "before the escrow": {
+      "broker": "1000",
+      "carrier": "0"
+    },
+    "while it is locked": {
+      "broker": "750",
+      "carrier": "0"
+    },
+    "after the escrow": {
+      "broker": "750",
+      "carrier": "250"
+    },
+    "while the second is locked": {
+      "broker": "650",
+      "carrier": "250"
+    },
+    "after the cancel": {
+      "broker": "750",
+      "carrier": "250"
+    }
+  },
+  "steps": [
+    {
+      "step": "issuer sets Default Ripple",
+      "hash": "47831E2A8FA4595D0672F1EEFFF5F300181A5FCABDB33CCA895231CB18855142",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764894,
+      "link": "https://testnet.xrpl.org/transactions/47831E2A8FA4595D0672F1EEFFF5F300181A5FCABDB33CCA895231CB18855142"
+    },
+    {
+      "step": "issuer allows locking",
+      "hash": "7E1C1999AF4D25F70DD1B2FFE7BC9E90C3C34CFAB1EC92E33283200BD9C2CD2B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764896,
+      "link": "https://testnet.xrpl.org/transactions/7E1C1999AF4D25F70DD1B2FFE7BC9E90C3C34CFAB1EC92E33283200BD9C2CD2B"
+    },
+    {
+      "step": "broker opens a trust line",
+      "hash": "DF233DDC8913B994217D27E4E0796D02EE5B3212AEE7B409B2C62B98D027484C",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764898,
+      "link": "https://testnet.xrpl.org/transactions/DF233DDC8913B994217D27E4E0796D02EE5B3212AEE7B409B2C62B98D027484C"
+    },
+    {
+      "step": "carrier opens a trust line",
+      "hash": "EA0E4AB795ED36A1C92AE9C24E4911224A3EC7C2781A472BD0D3C174D437093C",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764900,
+      "link": "https://testnet.xrpl.org/transactions/EA0E4AB795ED36A1C92AE9C24E4911224A3EC7C2781A472BD0D3C174D437093C"
+    },
+    {
+      "step": "issuer pays the broker 1000",
+      "hash": "92BDE054CA42063E3978BF80E3687905EE05955CE95F2593156F5A599DDD265C",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764902,
+      "link": "https://testnet.xrpl.org/transactions/92BDE054CA42063E3978BF80E3687905EE05955CE95F2593156F5A599DDD265C"
+    },
+    {
+      "step": "broker locks 250 on a code",
+      "hash": "59E731F9526D3B53E7F73712FB8DA8B9D3F3889C51C7C345486EEB608243AE3D",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764904,
+      "link": "https://testnet.xrpl.org/transactions/59E731F9526D3B53E7F73712FB8DA8B9D3F3889C51C7C345486EEB608243AE3D"
+    },
+    {
+      "step": "a wrong code",
+      "hash": "7346E88D5B149764CE3EC964BC43BFEEC7A8980DD3004CFB4CD5A44D51B108AE",
+      "result": "tecCRYPTOCONDITION_ERROR",
+      "fee_drops": 375,
+      "ledger_index": 764906,
+      "link": "https://testnet.xrpl.org/transactions/7346E88D5B149764CE3EC964BC43BFEEC7A8980DD3004CFB4CD5A44D51B108AE"
+    },
+    {
+      "step": "carrier opens it with the code",
+      "hash": "D8D6D64191AD0A046309F5A2A435E9987B7BA740C2E4F8FD165842F016B66FF7",
+      "result": "tesSUCCESS",
+      "fee_drops": 375,
+      "ledger_index": 764908,
+      "link": "https://testnet.xrpl.org/transactions/D8D6D64191AD0A046309F5A2A435E9987B7BA740C2E4F8FD165842F016B66FF7"
+    },
+    {
+      "step": "broker locks 100 for a moment",
+      "hash": "F85FFF1A83162223AE6A50810070AF7534B955DE908AF0BA9F42B895A79B05BD",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764910,
+      "link": "https://testnet.xrpl.org/transactions/F85FFF1A83162223AE6A50810070AF7534B955DE908AF0BA9F42B895A79B05BD"
+    },
+    {
+      "step": "broker cancels it",
+      "hash": "CF46CB92F2FA2157F8D54A83AB803F63919B3D9351F94833E6FA95437DB1FF89",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764920,
+      "link": "https://testnet.xrpl.org/transactions/CF46CB92F2FA2157F8D54A83AB803F63919B3D9351F94833E6FA95437DB1FF89"
+    },
+    {
+      "step": "second issuer sets Default Ripple only",
+      "hash": "256FB2143AD86495DE6EF0708E66AFF376C255F04A1EDAE18BD004F5AFBFECDC",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764923,
+      "link": "https://testnet.xrpl.org/transactions/256FB2143AD86495DE6EF0708E66AFF376C255F04A1EDAE18BD004F5AFBFECDC"
+    },
+    {
+      "step": "broker opens a line to it",
+      "hash": "89E69044EC911343E2B471D3FE2829BBD3F6DF628E8ADC8F81E6139A9C63137D",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764925,
+      "link": "https://testnet.xrpl.org/transactions/89E69044EC911343E2B471D3FE2829BBD3F6DF628E8ADC8F81E6139A9C63137D"
+    },
+    {
+      "step": "second issuer pays the broker 50",
+      "hash": "D60787AB59B327039663CFC45A871597BD974A43349E48E3D5F840F4870E047E",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 764927,
+      "link": "https://testnet.xrpl.org/transactions/D60787AB59B327039663CFC45A871597BD974A43349E48E3D5F840F4870E047E"
+    },
+    {
+      "step": "an escrow of a token without locking",
+      "hash": "812F7F488C6253159027367357F39CF6D86BA5B89C9767D8073147C71D1C4E6D",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 764929,
+      "link": "https://testnet.xrpl.org/transactions/812F7F488C6253159027367357F39CF6D86BA5B89C9767D8073147C71D1C4E6D"
+    }
+  ],
+  "checks": [
+    {
+      "check": "balances before the escrow",
+      "outcome": "verified",
+      "reason": "broker 1000, carrier 0"
+    },
+    {
+      "check": "balances while it is locked",
+      "outcome": "verified",
+      "reason": "broker 750, carrier 0"
+    },
+    {
+      "check": "a wrong code",
+      "outcome": "refused",
+      "reason": "tecCRYPTOCONDITION_ERROR (in a ledger, fee charged)"
+    },
+    {
+      "check": "balances after the escrow",
+      "outcome": "verified",
+      "reason": "broker 750, carrier 250"
+    },
+    {
+      "check": "balances while the second is locked",
+      "outcome": "verified",
+      "reason": "broker 650, carrier 250"
+    },
+    {
+      "check": "balances after the cancel",
+      "outcome": "verified",
+      "reason": "broker 750, carrier 250"
+    },
+    {
+      "check": "an escrow of a token without locking",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    }
+  ]
+}

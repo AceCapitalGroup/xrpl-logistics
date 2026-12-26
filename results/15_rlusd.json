@@ -1,0 +1,149 @@
+{
+  "name": "15_rlusd",
+  "network": "testnet",
+  "note": "Testnet RLUSD is worth nothing. Every name and number in this run is fake. The lock depends on a switch the issuer controls.",
+  "wallets": {
+    "broker": "rptp9Vzu79q6Tm7zFXQf2CnhAhKRvgYyBi",
+    "carrier": "r9cyfH61PpWAXEvWfiiEREK6QNT2DrJotC",
+    "arbiter": "rpe161qdgQ9fF4jBuzWJfGWT7Hwt1ks4SX",
+    "holdback": "rhTSqCWxb3g65kCEdkVeYYri75CaVqStgX"
+  },
+  "issuer": "rpcFL7MzZvGYFCihoUx9nrhhgAp4nSDdvG",
+  "currency": "524C555344000000000000000000000000000000",
+  "issuer_rules": {
+    "locking": true,
+    "clawback": true
+  },
+  "steps": [
+    {
+      "step": "broker opens a trust line to RLUSD",
+      "hash": "848312246922230848AAD3C38E593170D2140FFFD4E6B3843AB2AD1A8594B32B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800416,
+      "link": "https://testnet.xrpl.org/transactions/848312246922230848AAD3C38E593170D2140FFFD4E6B3843AB2AD1A8594B32B"
+    },
+    {
+      "step": "broker buys 13 RLUSD from the pool",
+      "hash": "FDB5CAA8CA9566C1E4C8F299A5B2C1E4105E8830723FF7DB726453F957E4A9A6",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800418,
+      "link": "https://testnet.xrpl.org/transactions/FDB5CAA8CA9566C1E4C8F299A5B2C1E4105E8830723FF7DB726453F957E4A9A6"
+    },
+    {
+      "step": "carrier opens a trust line to RLUSD",
+      "hash": "9E265F36B8FB77F2681190A81CFFF487835E342A0D1B0EB66C161F690A063DDB",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800420,
+      "link": "https://testnet.xrpl.org/transactions/9E265F36B8FB77F2681190A81CFFF487835E342A0D1B0EB66C161F690A063DDB"
+    },
+    {
+      "step": "broker locks 10 RLUSD",
+      "hash": "4DF1E53181080A4059728C418350E39E651163733A9ACD31B3B59C4F9296CF58",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800422,
+      "link": "https://testnet.xrpl.org/transactions/4DF1E53181080A4059728C418350E39E651163733A9ACD31B3B59C4F9296CF58"
+    },
+    {
+      "step": "carrier tries a wrong code",
+      "hash": "FEA81CA0A6FF6C7D7A8DF2BB71362CC57D28C2246BBE2DF012A77E15BB6C26BD",
+      "result": "tecCRYPTOCONDITION_ERROR",
+      "fee_drops": 375,
+      "ledger_index": 800425,
+      "link": "https://testnet.xrpl.org/transactions/FEA81CA0A6FF6C7D7A8DF2BB71362CC57D28C2246BBE2DF012A77E15BB6C26BD"
+    },
+    {
+      "step": "carrier opens the lock with the dock's code",
+      "hash": "BFC95B19F2C02B1FFE143A7018252A55A65D09AB7CB7995079DABCF5A10D934C",
+      "result": "tesSUCCESS",
+      "fee_drops": 375,
+      "ledger_index": 800427,
+      "link": "https://testnet.xrpl.org/transactions/BFC95B19F2C02B1FFE143A7018252A55A65D09AB7CB7995079DABCF5A10D934C"
+    },
+    {
+      "step": "holdback opens a trust line to RLUSD",
+      "hash": "F13738E18F9A75DFAEDF0A396CB6E69E46A3B40F7673D9A7E6327E21C49E8E76",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800429,
+      "link": "https://testnet.xrpl.org/transactions/F13738E18F9A75DFAEDF0A396CB6E69E46A3B40F7673D9A7E6327E21C49E8E76"
+    },
+    {
+      "step": "holdback sets its signer list",
+      "hash": "8C2304F3485A77E09C7A0AE3C8E37DE4B9336B1B1E308700D818452A0A3EDC81",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800431,
+      "link": "https://testnet.xrpl.org/transactions/8C2304F3485A77E09C7A0AE3C8E37DE4B9336B1B1E308700D818452A0A3EDC81"
+    },
+    {
+      "step": "holdback switches off its master key",
+      "hash": "BAAF6CE7AFD1C56914BBB41C3C11CD422BCDDEF2C6298688187F9CC0A639C84B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800433,
+      "link": "https://testnet.xrpl.org/transactions/BAAF6CE7AFD1C56914BBB41C3C11CD422BCDDEF2C6298688187F9CC0A639C84B"
+    },
+    {
+      "step": "broker pays the holdback 2 RLUSD",
+      "hash": "BC78B24E16C85D431EB5C733F9BFB3C23BCB6372D0BC3D1ED7643137B2602DAA",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800435,
+      "link": "https://testnet.xrpl.org/transactions/BC78B24E16C85D431EB5C733F9BFB3C23BCB6372D0BC3D1ED7643137B2602DAA"
+    },
+    {
+      "step": "broker and carrier release it",
+      "hash": "963BF955CC7AD1D0C6D7E98695DBDF85D23CA3AD13246CFF923E9B271EE94D16",
+      "result": "tesSUCCESS",
+      "fee_drops": 30,
+      "ledger_index": 800437,
+      "link": "https://testnet.xrpl.org/transactions/963BF955CC7AD1D0C6D7E98695DBDF85D23CA3AD13246CFF923E9B271EE94D16"
+    }
+  ],
+  "checks": [
+    {
+      "check": "the broker holds the RLUSD",
+      "outcome": "verified",
+      "reason": "13 RLUSD"
+    },
+    {
+      "check": "the lock, checked by the carrier",
+      "outcome": "verified",
+      "reason": "10 524C555344000000000000000000000000000000 locked until 2026-12-26T05:55:11Z"
+    },
+    {
+      "check": "the same lock, said to hold 11",
+      "outcome": "refused",
+      "reason": "the amount is {'currency': '524C555344000000000000000000000000000000', 'issuer': 'rpcFL7MzZvGYFCihoUx9nrhhgAp4nSDdvG', 'value': '10'}, not the agreed one"
+    },
+    {
+      "check": "carrier tries a wrong code",
+      "outcome": "refused",
+      "reason": "tecCRYPTOCONDITION_ERROR (in a ledger, fee charged)"
+    },
+    {
+      "check": "10 RLUSD paid to the carrier",
+      "outcome": "verified",
+      "reason": "10 524C555344000000000000000000000000000000 paid to r9cyfH61PpWAXEvWfiiEREK6QNT2DrJotC at 2026-12-26T04:55:32Z"
+    },
+    {
+      "check": "the carrier holds it",
+      "outcome": "verified",
+      "reason": "10 RLUSD"
+    },
+    {
+      "check": "the holdback account, with 2 RLUSD in it",
+      "outcome": "verified",
+      "reason": "2 524C555344000000000000000000000000000000, and any two of the three can move it"
+    },
+    {
+      "check": "the release, signed by the broker and the carrier",
+      "outcome": "verified",
+      "reason": "2 524C555344000000000000000000000000000000 released to r9cyfH61PpWAXEvWfiiEREK6QNT2DrJotC, signed by r9cyfH61PpWAXEvWfiiEREK6QNT2DrJotC and rptp9Vzu79q6Tm7zFXQf2CnhAhKRvgYyBi"
+    }
+  ]
+}

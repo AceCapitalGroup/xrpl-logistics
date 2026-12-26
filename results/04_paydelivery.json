@@ -1,0 +1,568 @@
+{
+  "name": "04_paydelivery",
+  "network": "testnet",
+  "note": "The token is a test token, worth nothing. Every name and number is fake.",
+  "wallets": {
+    "issuer": "rNQbGe1mcaVwp6nnzxjsrtY3hFwstKkQAL",
+    "broker": "rKdZMrCUKSRCsc9F6kZ5KKnEPjAnJcBp5B",
+    "carrier": "rMHXA8m9Z6iUTYnMeLAPvf9d2KaBDcNAGE",
+    "driver": "rncAS4992oo9fJrxGr3gEASUTNGu82FrKH",
+    "shipper_dock": "r3enxo4u7bfbicYGUTErf5d9ZqQkPL8QMa",
+    "receiver_dock": "rYQh8essjXGTLL5kT2FmdYmGVRYefYjMY",
+    "arbiter": "rBJrSh5an9QBeAbiHyQVJSH1rm9WFeHshJ",
+    "holdback": "rUdiVytMAqgAnGAo54mSfYRm2SZgXB7Dmz",
+    "broker_pay": "rWAP2gV6R1mLLKzvWc3sqp9cjpBEpiEZN",
+    "carrier_pay": "r4yqPqZg7YG81wTuR6aNAQ54puu4tYF2k5"
+  },
+  "jobs": [
+    "job-1f5c7b091caf",
+    "job-4cee10029dbe",
+    "job-8847ba486b05",
+    "job-d01b3d3e2173"
+  ],
+  "balances": {
+    "broker": "5400",
+    "carrier": "4600",
+    "holdback": "0"
+  },
+  "measured": {
+    "objects_reserved_while_locked": 2,
+    "objects_reserved_after": 0,
+    "ledger_seconds_from_delivery_to_pay": 10,
+    "owner_reserve_xrp": 0.2,
+    "objects_the_holdback_account_keeps": 2,
+    "load_with_separate_steps": {
+      "transactions": 8,
+      "fees_drops": 910
+    },
+    "load_with_one_delivery_batch": {
+      "transactions": 7,
+      "fees_drops": 910
+    },
+    "holdback_account_set_up": {
+      "transactions": 3,
+      "fees_drops": 30
+    }
+  },
+  "steps": [
+    {
+      "step": "issuer sets Default Ripple",
+      "hash": "07EDD9E47840D6A3ACE628D9A5BF8137CCAF8BD088AEE8C20F19C716C3213A31",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800049,
+      "link": "https://testnet.xrpl.org/transactions/07EDD9E47840D6A3ACE628D9A5BF8137CCAF8BD088AEE8C20F19C716C3213A31"
+    },
+    {
+      "step": "issuer allows locking",
+      "hash": "010E997EE9C737DF4673F26FC23522438DECA68E7A849FFF26D8ECE0CDE311BD",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800051,
+      "link": "https://testnet.xrpl.org/transactions/010E997EE9C737DF4673F26FC23522438DECA68E7A849FFF26D8ECE0CDE311BD"
+    },
+    {
+      "step": "broker opens a trust line",
+      "hash": "B4C31E3040FA3C145DF5C8CDCE5333EE95B44B29882325A0E7709D4C498DBE71",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800053,
+      "link": "https://testnet.xrpl.org/transactions/B4C31E3040FA3C145DF5C8CDCE5333EE95B44B29882325A0E7709D4C498DBE71"
+    },
+    {
+      "step": "carrier opens a trust line",
+      "hash": "56FE2B6A6180BEA6A915755649D9F222A8485CAFC9700CCB4DF1A87B7559C1C9",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800055,
+      "link": "https://testnet.xrpl.org/transactions/56FE2B6A6180BEA6A915755649D9F222A8485CAFC9700CCB4DF1A87B7559C1C9"
+    },
+    {
+      "step": "issuer pays the broker 10000",
+      "hash": "8C5099FCDF7CCE304EAC18DBF9106DD2ED80E93DFCD73CBF09A265E83CDC5D29",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800057,
+      "link": "https://testnet.xrpl.org/transactions/8C5099FCDF7CCE304EAC18DBF9106DD2ED80E93DFCD73CBF09A265E83CDC5D29"
+    },
+    {
+      "step": "holdback opens a trust line",
+      "hash": "07F18ABB005916A862C154A1771E2C347906455D4E1D86F866170E10C03CD33E",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800059,
+      "link": "https://testnet.xrpl.org/transactions/07F18ABB005916A862C154A1771E2C347906455D4E1D86F866170E10C03CD33E"
+    },
+    {
+      "step": "holdback sets its signer list",
+      "hash": "1398BA481B691F3E4208122D7B055832920E965F5E10AC6C98DFFFC7BC8B6D33",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800061,
+      "link": "https://testnet.xrpl.org/transactions/1398BA481B691F3E4208122D7B055832920E965F5E10AC6C98DFFFC7BC8B6D33"
+    },
+    {
+      "step": "holdback switches off its master key",
+      "hash": "897420B87133AD24D6FF689E1D7756E6D016ADF7D35FB899BBF9411207ED4560",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800063,
+      "link": "https://testnet.xrpl.org/transactions/897420B87133AD24D6FF689E1D7756E6D016ADF7D35FB899BBF9411207ED4560"
+    },
+    {
+      "step": "broker pays the holdback 200",
+      "hash": "49F9086F7C45F8FB1B3CA0B6CE2AA1A7066457B596E596531ED04AFBDE5ADF2B",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800066,
+      "link": "https://testnet.xrpl.org/transactions/49F9086F7C45F8FB1B3CA0B6CE2AA1A7066457B596E596531ED04AFBDE5ADF2B"
+    },
+    {
+      "step": "broker locks 500 for fuel",
+      "hash": "C8F680B222800B19A92BA7389D10324C464E61DA9C1F7E8704F6319194180C4E",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800069,
+      "link": "https://testnet.xrpl.org/transactions/C8F680B222800B19A92BA7389D10324C464E61DA9C1F7E8704F6319194180C4E"
+    },
+    {
+      "step": "broker locks 1300 for linehaul",
+      "hash": "0A5142740F3C14D4615AAD3DE53DB9717D6BDF9A7421EF5EBC7C527B5352539C",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800071,
+      "link": "https://testnet.xrpl.org/transactions/0A5142740F3C14D4615AAD3DE53DB9717D6BDF9A7421EF5EBC7C527B5352539C"
+    },
+    {
+      "step": "pickup co-signed",
+      "hash": "AB99B21A2D8145CADE67F6E311C72A0FB290806170D48AD1FC00449D22BE1E66",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800074,
+      "link": "https://testnet.xrpl.org/transactions/AB99B21A2D8145CADE67F6E311C72A0FB290806170D48AD1FC00449D22BE1E66"
+    },
+    {
+      "step": "driver opens the fuel lock",
+      "hash": "3CC26959DFBEC59BF77AF7B54E88481297478D2F6C76F6681A8D8078CF76DFBA",
+      "result": "tesSUCCESS",
+      "fee_drops": 375,
+      "ledger_index": 800077,
+      "link": "https://testnet.xrpl.org/transactions/3CC26959DFBEC59BF77AF7B54E88481297478D2F6C76F6681A8D8078CF76DFBA"
+    },
+    {
+      "step": "delivery co-signed",
+      "hash": "F3D362EC049CEC40E796DAD736FFAB40BD42EAB02533F21DD4568462A13B015E",
+      "result": "tesSUCCESS",
+      "fee_drops": 50,
+      "ledger_index": 800079,
+      "link": "https://testnet.xrpl.org/transactions/F3D362EC049CEC40E796DAD736FFAB40BD42EAB02533F21DD4568462A13B015E"
+    },
+    {
+      "step": "carrier opens the linehaul lock",
+      "hash": "8178A91FE5211A44FB770A7A4E494A2FBB4A2FB60063B12175EF327F93DBE269",
+      "result": "tesSUCCESS",
+      "fee_drops": 375,
+      "ledger_index": 800082,
+      "link": "https://testnet.xrpl.org/transactions/8178A91FE5211A44FB770A7A4E494A2FBB4A2FB60063B12175EF327F93DBE269"
+    },
+    {
+      "step": "broker locks 1300, load two",
+      "hash": "12F37B53F880D8F92DA12E04D6D550BD84A4553811A7ED7DB4CF3C8589F84852",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800087,
+      "link": "https://testnet.xrpl.org/transactions/12F37B53F880D8F92DA12E04D6D550BD84A4553811A7ED7DB4CF3C8589F84852"
+    },
+    {
+      "step": "Batch with a wrong code: no pay, no stamps",
+      "hash": "488C6635F8FDC896F29299715C1D4AFA7B697B5967830644AD5092A3E230F81D",
+      "result": "tesSUCCESS",
+      "fee_drops": 425,
+      "ledger_index": 800089,
+      "link": "https://testnet.xrpl.org/transactions/488C6635F8FDC896F29299715C1D4AFA7B697B5967830644AD5092A3E230F81D"
+    },
+    {
+      "step": "Batch: two stamps and the linehaul",
+      "hash": "E3147F303DDF9E771FE0D7B4D4C2FB8742034AD13B086E02106B5B194D090E72",
+      "result": "tesSUCCESS",
+      "fee_drops": 425,
+      "ledger_index": 800096,
+      "link": "https://testnet.xrpl.org/transactions/E3147F303DDF9E771FE0D7B4D4C2FB8742034AD13B086E02106B5B194D090E72"
+    },
+    {
+      "step": "broker locks 1300, load three",
+      "hash": "D45E80766E39B35635886F721956E47489ADB2C3643DC266F8C6107BAA55BE4D",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800100,
+      "link": "https://testnet.xrpl.org/transactions/D45E80766E39B35635886F721956E47489ADB2C3643DC266F8C6107BAA55BE4D"
+    },
+    {
+      "step": "Batch with a bad stamp: no pay, no stamps",
+      "hash": "68F78E66DDAB5E4112C94379E8476D35D3C5D2671DB776832639C55E1B3C8822",
+      "result": "tesSUCCESS",
+      "fee_drops": 425,
+      "ledger_index": 800102,
+      "link": "https://testnet.xrpl.org/transactions/68F78E66DDAB5E4112C94379E8476D35D3C5D2671DB776832639C55E1B3C8822"
+    },
+    {
+      "step": "a stranger opens the lock with that code",
+      "hash": "4681D33A099301DCD896622D856B6E7A8A1520E73C9A3537238BC320E7A2884C",
+      "result": "tesSUCCESS",
+      "fee_drops": 375,
+      "ledger_index": 800106,
+      "link": "https://testnet.xrpl.org/transactions/4681D33A099301DCD896622D856B6E7A8A1520E73C9A3537238BC320E7A2884C"
+    },
+    {
+      "step": "broker locks 1300, load four",
+      "hash": "59CFD2096064110FEEA0CA2DE990998637FB1799F4837A4C4DC3E7A28A8DD1DD",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800108,
+      "link": "https://testnet.xrpl.org/transactions/59CFD2096064110FEEA0CA2DE990998637FB1799F4837A4C4DC3E7A28A8DD1DD"
+    },
+    {
+      "step": "carrier tries a wrong code",
+      "hash": "4F5A3AE66FB65E6120CA9D3F46105AB2AE7644F3C1E75F5EFF040A605CAD8496",
+      "result": "tecCRYPTOCONDITION_ERROR",
+      "fee_drops": 375,
+      "ledger_index": 800111,
+      "link": "https://testnet.xrpl.org/transactions/4F5A3AE66FB65E6120CA9D3F46105AB2AE7644F3C1E75F5EFF040A605CAD8496"
+    },
+    {
+      "step": "carrier tries to cancel early",
+      "hash": "EFACE50B3689D27D978B39A6F34A7CC340D44489816559A8290128F649CD4F8D",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 800113,
+      "link": "https://testnet.xrpl.org/transactions/EFACE50B3689D27D978B39A6F34A7CC340D44489816559A8290128F649CD4F8D"
+    },
+    {
+      "step": "broker tries to take it back early",
+      "hash": "72F838ED52566541F1FD2042B1CA8C4D15308A9AD22358D2511ACB2A9B5977AD",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 10,
+      "ledger_index": 800115,
+      "link": "https://testnet.xrpl.org/transactions/72F838ED52566541F1FD2042B1CA8C4D15308A9AD22358D2511ACB2A9B5977AD"
+    },
+    {
+      "step": "carrier uses the right code too late",
+      "hash": "05E458311D9CACB14835BF6A87C26685AEC833FFEB5148A047310807D80C4DE9",
+      "result": "tecNO_PERMISSION",
+      "fee_drops": 375,
+      "ledger_index": 800138,
+      "link": "https://testnet.xrpl.org/transactions/05E458311D9CACB14835BF6A87C26685AEC833FFEB5148A047310807D80C4DE9"
+    },
+    {
+      "step": "broker takes the money back",
+      "hash": "5A1CDD372540B60CBE72124EA1986DF7C8125A9CFE3FAA5FAC7B68321ED2683A",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800140,
+      "link": "https://testnet.xrpl.org/transactions/5A1CDD372540B60CBE72124EA1986DF7C8125A9CFE3FAA5FAC7B68321ED2683A"
+    },
+    {
+      "step": "broker's payment account opens a trust line",
+      "hash": "80F55D95AF8006D50FB1AA5A6F5CCA7F5381645686CF39D0840865B3D2C6D367",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800142,
+      "link": "https://testnet.xrpl.org/transactions/80F55D95AF8006D50FB1AA5A6F5CCA7F5381645686CF39D0840865B3D2C6D367"
+    },
+    {
+      "step": "carrier's payment account opens a trust line",
+      "hash": "165D7516DA3260338C43EED029062BC4885336515664A3D798FBBD954AB89E16",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800144,
+      "link": "https://testnet.xrpl.org/transactions/165D7516DA3260338C43EED029062BC4885336515664A3D798FBBD954AB89E16"
+    },
+    {
+      "step": "the payment account is funded from outside",
+      "hash": "F3886350AD9DB41EB899819578001B8C6F76D7DAB24280E61745EAAC5C48E292",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800146,
+      "link": "https://testnet.xrpl.org/transactions/F3886350AD9DB41EB899819578001B8C6F76D7DAB24280E61745EAAC5C48E292"
+    },
+    {
+      "step": "a private lock of 1300",
+      "hash": "B815CD8E104E06E09FD4C7DE45BDE8EEF0AD547154C4A8C945AF9AA1301B94C2",
+      "result": "tesSUCCESS",
+      "fee_drops": 10,
+      "ledger_index": 800148,
+      "link": "https://testnet.xrpl.org/transactions/B815CD8E104E06E09FD4C7DE45BDE8EEF0AD547154C4A8C945AF9AA1301B94C2"
+    },
+    {
+      "step": "the carrier's payment account opens the lock with the code",
+      "hash": "4DC182820F2C6E1CD72EBFB41663E2FA4938852EBBBBF487090F3854325F1549",
+      "result": "tesSUCCESS",
+      "fee_drops": 375,
+      "ledger_index": 800151,
+      "link": "https://testnet.xrpl.org/transactions/4DC182820F2C6E1CD72EBFB41663E2FA4938852EBBBBF487090F3854325F1549"
+    },
+    {
+      "step": "broker and carrier release 150",
+      "hash": "9402F9DFFB42CF09CAB1FB40FC55FDFC57C369C09381838FC843281690BE82B2",
+      "result": "tesSUCCESS",
+      "fee_drops": 30,
+      "ledger_index": 800154,
+      "link": "https://testnet.xrpl.org/transactions/9402F9DFFB42CF09CAB1FB40FC55FDFC57C369C09381838FC843281690BE82B2"
+    },
+    {
+      "step": "arbiter and carrier release 50",
+      "hash": "A04BFA72A78CCBC09DEEB85DB332B979B8EFE5E69F23549BD755ECA13FE01F8E",
+      "result": "tesSUCCESS",
+      "fee_drops": 30,
+      "ledger_index": 800157,
+      "link": "https://testnet.xrpl.org/transactions/A04BFA72A78CCBC09DEEB85DB332B979B8EFE5E69F23549BD755ECA13FE01F8E"
+    }
+  ],
+  "checks": [
+    {
+      "check": "the empty account, checked before anyone pays in",
+      "outcome": "verified",
+      "reason": "0 USD, and any two of the three can move it"
+    },
+    {
+      "check": "the same account, said to hold 200 already",
+      "outcome": "refused",
+      "reason": "it holds 0 USD, not 200"
+    },
+    {
+      "check": "the holdback account, with 200 in it",
+      "outcome": "verified",
+      "reason": "200 USD, and any two of the three can move it"
+    },
+    {
+      "check": "the holdback account, with another arbiter named",
+      "outcome": "refused",
+      "reason": "the signer list is not two of exactly these three parties"
+    },
+    {
+      "check": "an ordinary account offered as a holdback",
+      "outcome": "refused",
+      "reason": "the account's own master key still works"
+    },
+    {
+      "check": "broker locks 500 for fuel, checked by the carrier",
+      "outcome": "verified",
+      "reason": "500 USD locked until 2026-12-26T05:36:51Z"
+    },
+    {
+      "check": "broker locks 1300 for linehaul, checked by the carrier",
+      "outcome": "verified",
+      "reason": "1300 USD locked until 2026-12-26T05:37:00Z"
+    },
+    {
+      "check": "the fuel lock, offered as the linehaul lock",
+      "outcome": "refused",
+      "reason": "its memo is for something else: {'kind': 'fuel-lock', 'ref': 'job-1f5c7b091caf', 'root': '52ecaf832e3468abe5c9f36334e4c29f62bc768d6ec25ea7983a602c5b188333'}"
+    },
+    {
+      "check": "a lock on a condition the dock did not give out",
+      "outcome": "refused",
+      "reason": "it does not open on the dock's condition"
+    },
+    {
+      "check": "a lock that ends before the truck can get there",
+      "outcome": "refused",
+      "reason": "the code stops working at 2026-12-26T05:37:00Z, which is too early"
+    },
+    {
+      "check": "pickup, co-signed by dock and driver",
+      "outcome": "verified",
+      "reason": "co-signed by 2 accounts at 2026-12-26T04:37:12Z"
+    },
+    {
+      "check": "fuel money, paid to the carrier",
+      "outcome": "verified",
+      "reason": "500 USD paid to rMHXA8m9Z6iUTYnMeLAPvf9d2KaBDcNAGE at 2026-12-26T04:37:22Z"
+    },
+    {
+      "check": "delivery, co-signed by dock and driver",
+      "outcome": "verified",
+      "reason": "co-signed by 2 accounts at 2026-12-26T04:37:30Z"
+    },
+    {
+      "check": "linehaul, paid to the carrier",
+      "outcome": "verified",
+      "reason": "1300 USD paid to rMHXA8m9Z6iUTYnMeLAPvf9d2KaBDcNAGE at 2026-12-26T04:37:40Z"
+    },
+    {
+      "check": "the fuel payment, offered as proof of the linehaul payment",
+      "outcome": "refused",
+      "reason": "it opened a different escrow"
+    },
+    {
+      "check": "the linehaul payment, offered for another job",
+      "outcome": "refused",
+      "reason": "its memo is for something else: {'kind': 'linehaul-lock', 'ref': 'job-1f5c7b091caf', 'root': '52ecaf832e3468abe5c9f36334e4c29f62bc768d6ec25ea7983a602c5b188333'}"
+    },
+    {
+      "check": "the linehaul lock, checked again after it was opened",
+      "outcome": "refused",
+      "reason": "the escrow is no longer open"
+    },
+    {
+      "check": "broker locks 1300, load two, checked by the carrier",
+      "outcome": "verified",
+      "reason": "1300 USD locked until 2026-12-26T05:37:42Z"
+    },
+    {
+      "check": "the driver's look at a Batch with a wrong code",
+      "outcome": "refused",
+      "reason": "the code in it does not open the escrow"
+    },
+    {
+      "check": "Batch with a wrong code: no pay, no stamps",
+      "outcome": "refused",
+      "reason": "Batch 488C6635F8FDC896F29299715C1D4AFA7B697B5967830644AD5092A3E230F81D was validated but applied nothing: inner transaction DA20E5E00095CC2B7302FEFD3DA5752FFAEC36F0A0CA40082AAA3BEAEF876AE5 was not found (txnNotFound)"
+    },
+    {
+      "check": "that Batch, offered as proof of delivery",
+      "outcome": "refused",
+      "reason": "the ledger says tesSUCCESS but the Batch did nothing: inner transaction DA20E5E00095CC2B7302FEFD3DA5752FFAEC36F0A0CA40082AAA3BEAEF876AE5 was not found (txnNotFound)"
+    },
+    {
+      "check": "a Batch with a payment by the driver hidden in it",
+      "outcome": "refused",
+      "reason": "the Batch holds 4 transactions, not 3"
+    },
+    {
+      "check": "the driver's look at the real Batch",
+      "outcome": "verified",
+      "reason": "two delivery stamps and the release, nothing else"
+    },
+    {
+      "check": "a Batch whose approval would be good for much longer",
+      "outcome": "refused",
+      "reason": "it expires at ledger 801093, 999 from now, and 40 is the most allowed"
+    },
+    {
+      "check": "delivery and payment, from one hash",
+      "outcome": "verified",
+      "reason": "delivery co-signed and 1300 USD paid in one ledger at 2026-12-26T04:38:21Z"
+    },
+    {
+      "check": "the same Batch, said to be signed by the shipper's dock",
+      "outcome": "refused",
+      "reason": "inner transaction 1 is not the agreed AccountSet"
+    },
+    {
+      "check": "the same Batch, offered for another job",
+      "outcome": "refused",
+      "reason": "inner transaction 1 is not the agreed AccountSet"
+    },
+    {
+      "check": "broker locks 1300, load three, checked by the carrier",
+      "outcome": "verified",
+      "reason": "1300 USD locked until 2026-12-26T05:38:22Z"
+    },
+    {
+      "check": "Batch with a bad stamp: no pay, no stamps",
+      "outcome": "refused",
+      "reason": "Batch 68F78E66DDAB5E4112C94379E8476D35D3C5D2671DB776832639C55E1B3C8822 was validated but applied nothing: inner transaction A25FC23B0C33FECC67368864DDAD8F35499404659435B112C4B9BC91F1B08ACF was not found (txnNotFound)"
+    },
+    {
+      "check": "the carrier was paid all the same",
+      "outcome": "verified",
+      "reason": "1300 USD paid to rMHXA8m9Z6iUTYnMeLAPvf9d2KaBDcNAGE at 2026-12-26T04:38:52Z"
+    },
+    {
+      "check": "that payment, offered as proof of delivery",
+      "outcome": "refused",
+      "reason": "the transaction is of type EscrowFinish, not Batch"
+    },
+    {
+      "check": "broker locks 1300, load four, checked by the carrier",
+      "outcome": "verified",
+      "reason": "1300 USD locked until 2026-12-26T04:40:22Z"
+    },
+    {
+      "check": "carrier tries a wrong code",
+      "outcome": "refused",
+      "reason": "tecCRYPTOCONDITION_ERROR (in a ledger, fee charged)"
+    },
+    {
+      "check": "carrier tries to cancel early",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    },
+    {
+      "check": "broker tries to take it back early",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    },
+    {
+      "check": "the lock, checked again once its time has passed",
+      "outcome": "refused",
+      "reason": "the code stops working at 2026-12-26T04:40:22Z, which is too early"
+    },
+    {
+      "check": "carrier uses the right code too late",
+      "outcome": "refused",
+      "reason": "tecNO_PERMISSION (in a ledger, fee charged)"
+    },
+    {
+      "check": "the private lock, checked by the carrier",
+      "outcome": "verified",
+      "reason": "1300 USD locked until 2026-12-26T05:41:00Z"
+    },
+    {
+      "check": "the payment record ties the lock to this load",
+      "outcome": "verified",
+      "reason": "the payment record ties this lock to load job-4cd853a28739"
+    },
+    {
+      "check": "the same record, offered for another load",
+      "outcome": "refused",
+      "reason": "the payment record is for another load"
+    },
+    {
+      "check": "nothing the shipper knows is on the lock",
+      "outcome": "verified",
+      "reason": "the lock names two payment accounts, a random label and the payment record's root"
+    },
+    {
+      "check": "the lock, looked up by the load's own root and ref",
+      "outcome": "refused",
+      "reason": "its memo is for something else: {'kind': 'payment', 'ref': 'pay-a404824cdc810cd1', 'root': '7fe8813aee28363134d34a20213c9b92172238d9ca8c78a2ab88394f347ccc79'}"
+    },
+    {
+      "check": "1300 paid, on the private terms",
+      "outcome": "verified",
+      "reason": "1300 USD paid to r4yqPqZg7YG81wTuR6aNAQ54puu4tYF2k5 at 2026-12-26T04:41:12Z"
+    },
+    {
+      "check": "broker and carrier release 150",
+      "outcome": "verified",
+      "reason": "150 USD released to rMHXA8m9Z6iUTYnMeLAPvf9d2KaBDcNAGE, signed by rKdZMrCUKSRCsc9F6kZ5KKnEPjAnJcBp5B and rMHXA8m9Z6iUTYnMeLAPvf9d2KaBDcNAGE"
+    },
+    {
+      "check": "the arbiter alone tries to take the rest",
+      "outcome": "refused",
+      "reason": "tefBAD_QUORUM (in no ledger, no fee)"
+    },
+    {
+      "check": "whoever made the account tries its old key",
+      "outcome": "refused",
+      "reason": "tefMASTER_DISABLED (in no ledger, no fee)"
+    },
+    {
+      "check": "arbiter and carrier release 50",
+      "outcome": "verified",
+      "reason": "50 USD released to rMHXA8m9Z6iUTYnMeLAPvf9d2KaBDcNAGE, signed by rBJrSh5an9QBeAbiHyQVJSH1rm9WFeHshJ and rMHXA8m9Z6iUTYnMeLAPvf9d2KaBDcNAGE"
+    },
+    {
+      "check": "that release, said to be signed by the broker",
+      "outcome": "refused",
+      "reason": "signed by rBJrSh5an9QBeAbiHyQVJSH1rm9WFeHshJ, rMHXA8m9Z6iUTYnMeLAPvf9d2KaBDcNAGE, not by the parties named"
+    },
+    {
+      "check": "every dollar is with the broker or the carrier",
+      "outcome": "verified",
+      "reason": "broker 5400, carrier 4600, holdback 0"
+    }
+  ]
+}
